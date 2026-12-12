@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Podsumowanie kanału Public na JoMesh — 12.12.2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f2f6f6; --panel:#ffffff; --panel2:#e8f0ef; --ink:#12242f; --muted:#5b6f79;
+    --line:#d3dfdd; --teal:#0d7a74; --teal-soft:#d9efec; --amber:#c47f08; --amber-soft:#fbeecd;
+    --red:#b4452f; --shadow:0 18px 44px rgba(18,52,61,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b161d; --panel:#12222c; --panel2:#182c38; --ink:#e8f1f2; --muted:#9db4bc;
+      --line:#27404d; --teal:#3ec6bb; --teal-soft:#173a3d; --amber:#f0b84a; --amber-soft:#3a2f16;
+      --red:#ff9a7a; --shadow:0 18px 44px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Archivo",system-ui,sans-serif; line-height:1.55;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:var(--teal); text-underline-offset:3px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px 72px}
+  /* ---------- hero ---------- */
+  header.hero{padding:38px 0 8px}
+  .meta-row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;
+    font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--muted)}
+  .live-dot{width:9px;height:9px;border-radius:50%;background:var(--teal);display:inline-block;margin-right:6px}
+  h1{font-size:clamp(2rem,5.4vw,3.6rem);line-height:1.04;letter-spacing:-.02em;margin:14px 0 12px;font-weight:800;max-width:16ch}
+  h1 .accent{color:var(--teal)}
+  .lede{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(1.08rem,2.4vw,1.3rem);line-height:1.55;color:var(--ink);max-width:62ch;margin:0}
+  .lede strong{font-weight:600}
+  .hero-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;align-items:start;margin-top:8px}
+  .mesh-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 18px 12px;box-shadow:var(--shadow)}
+  .mesh-card figcaption{font-family:"IBM Plex Mono",monospace;font-size:.75rem;color:var(--muted);margin-top:6px;line-height:1.5}
+  .mesh-card svg{width:100%;height:auto;display:block}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0 8px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+  .stat .num{font-size:2rem;font-weight:800;letter-spacing:-.02em;line-height:1}
+  .stat .lab{font-family:"IBM Plex Mono",monospace;font-size:.74rem;color:var(--muted);margin-top:7px;line-height:1.45}
+  .peak{margin:12px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+  .peak-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.92rem}
+  .peak-head b{font-weight:700}
+  .peak-head span{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--muted)}
+  .peak-bar{height:14px;border-radius:7px;background:var(--panel2);margin-top:12px;overflow:hidden;display:flex}
+  .peak-bar .hot{background:var(--amber);width:46.9%}
+  .peak-bar .rest{background:var(--teal);opacity:.45;flex:1}
+  .peak-note{font-size:.86rem;color:var(--muted);margin:9px 0 0}
+  /* ---------- toggle + nav ---------- */
+  .toolbar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);
+    backdrop-filter:blur(10px);padding:14px 0 12px;margin-top:26px;border-bottom:1px solid var(--line)}
+  .toolbar-inner{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+  .seg{display:inline-flex;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:4px}
+  .seg button{appearance:none;border:0;background:transparent;color:var(--muted);font:inherit;font-weight:600;
+    font-size:.92rem;padding:9px 18px;min-height:40px;border-radius:999px;cursor:pointer;transition:background .18s,color .18s}
+  .seg button[aria-pressed="true"]{background:var(--panel);color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+  nav.topics{display:flex;flex-wrap:wrap;gap:8px}
+  nav.topics a{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid var(--line);
+    border-radius:999px;background:var(--panel);color:var(--ink);text-decoration:none;font-size:.88rem;font-weight:600}
+  nav.topics a:hover{border-color:var(--teal);color:var(--teal)}
+  /* ---------- short view ---------- */
+  #shortView{display:none;margin-top:26px}
+  body.short #shortView{display:block}
+  body.short #longView{display:none}
+  .short-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .short-list li{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+  .short-list h3{margin:0 0 6px;font-size:1.08rem}
+  .short-list .who{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--teal);margin:0 0 8px;line-height:1.6}
+  .short-list p{margin:0;color:var(--muted)}
+  /* ---------- topics ---------- */
+  section.topic{margin-top:44px;scroll-margin-top:110px}
+  .topic-head{display:flex;gap:18px;align-items:flex-start}
+  .topic-no{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.95rem;color:var(--bg);
+    background:var(--teal);border-radius:12px;padding:10px 12px;line-height:1;flex:none;margin-top:4px}
+  .topic-no.amber{background:var(--amber)}
+  h2{font-size:clamp(1.45rem,3.4vw,2rem);line-height:1.15;letter-spacing:-.015em;margin:0;font-weight:800}
+  .topic-sub{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--muted);margin-top:7px;line-height:1.6}
+  .topic-body{margin:18px 0 0 calc(0px);display:grid;grid-template-columns:1fr 290px;gap:28px;align-items:start}
+  .topic-body .prose p{margin:0 0 15px;font-family:"Source Serif 4",Georgia,serif;font-size:1.07rem;line-height:1.68}
+  .topic-body .prose p:last-child{margin-bottom:0}
+  .callout{background:var(--amber-soft);border-radius:16px;padding:18px 20px}
+  .callout.teal{background:var(--teal-soft)}
+  .callout h4{margin:0 0 8px;font-family:"IBM Plex Mono",monospace;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
+  .callout.teal h4{color:var(--teal)}
+  .callout p{margin:0;font-size:.95rem;line-height:1.6}
+  .callout ul{margin:0;padding-left:18px;font-size:.93rem;line-height:1.65}
+  .who-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+  .who-chips span{font-family:"IBM Plex Mono",monospace;font-size:.76rem;background:var(--panel);
+    border:1px solid var(--line);border-radius:999px;padding:6px 11px}
+  /* timeline */
+  .timeline{margin-top:48px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px 28px 10px}
+  .timeline h2{font-size:1.35rem}
+  .tl{list-style:none;margin:20px 0 0;padding:0}
+  .tl li{display:grid;grid-template-columns:76px 22px 1fr;gap:12px;position:relative;padding-bottom:20px}
+  .tl li::before{content:"";position:absolute;left:86px;top:20px;bottom:-2px;width:2px;background:var(--line)}
+  .tl li:last-child::before{display:none}
+  .tl time{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.9rem;color:var(--teal);text-align:right;padding-top:1px}
+  .tl .dot{width:13px;height:13px;border-radius:50%;background:var(--panel);border:3px solid var(--teal);margin-top:4px;justify-self:center;position:relative;z-index:1}
+  .tl li.hot .dot{border-color:var(--amber)}
+  .tl li.hot time{color:var(--amber)}
+  .tl p{margin:0;font-size:.97rem}
+  .tl p b{font-weight:700}
+  .tl p span{color:var(--muted)}
+  /* side threads + activity */
+  .two-col{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;margin-top:48px;align-items:start}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px 28px}
+  .card h2{font-size:1.35rem;margin-bottom:6px}
+  .card .sub{color:var(--muted);font-size:.92rem;margin:0 0 16px}
+  .side-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .side-list li{font-size:.96rem;line-height:1.6;padding-left:20px;position:relative}
+  .side-list li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:2px;background:var(--teal)}
+  .bars{display:grid;gap:14px;margin-top:6px}
+  .bar-row .bar-lab{display:flex;justify-content:space-between;gap:12px;font-size:.92rem;margin-bottom:5px}
+  .bar-row .bar-lab b{font-weight:600;overflow-wrap:anywhere}
+  .bar-row .bar-lab span{font-family:"IBM Plex Mono",monospace;color:var(--muted);flex:none}
+  .bar-track{height:10px;border-radius:5px;background:var(--panel2);overflow:hidden}
+  .bar-fill{height:100%;background:var(--teal);border-radius:5px}
+  .bar-row:first-child .bar-fill{background:var(--amber)}
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:22px;
+    display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;color:var(--muted);font-size:.9rem}
+  footer a{font-weight:600}
+  .src-links{display:flex;flex-wrap:wrap;gap:8px 20px}
+  .src-links a{display:inline-flex;align-items:center;min-height:36px}
+  @media (max-width:820px){
+    .hero-grid,.topic-body,.two-col{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .mesh-card{order:2}
+    .tl li{grid-template-columns:60px 20px 1fr}
+    .tl li::before{left:69px}
+    .card,.timeline{padding:22px 20px}
+    .toolbar{margin-top:18px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="meta-row">
+      <span><span class="live-dot"></span>Kanał Public · JoMesh</span>
+      <span>sobota, 12 grudnia 2026</span>
+      <span>00:04–18:15</span>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1>Nowy repeater na Helu <span class="accent">i debata o regionach</span></h1>
+        <p class="lede">Rozwinięte podsumowanie dnia na kanale <strong>Public</strong>: <strong>399 wiadomości od 78 nadawców</strong>. Dzień zdominowały dwie sprawy — uruchomienie repeatera na Helu, słyszanego od Pucka po Elbląg, oraz najdłuższa debata dnia o tym, czy regiony MeshCore w ogóle są potrzebne. Pomiędzy nimi: nadawanie z pokładu samolotu do Tromsø i pierwszy śnieg raportowany z połowy kraju.</p>
+      </div>
+      <figure class="mesh-card" style="margin:0">
+        <svg viewBox="0 0 360 230" role="img" aria-label="Schemat sieci węzłów MeshCore z wyróżnionym węzłem na Helu">
+          <g stroke="var(--line)" stroke-width="1.6">
+            <line x1="70" y1="60" x2="150" y2="110"/><line x1="70" y1="60" x2="185" y2="42"/>
+            <line x1="185" y1="42" x2="285" y2="70"/><line x1="150" y1="110" x2="185" y2="42"/>
+            <line x1="150" y1="110" x2="240" y2="140"/><line x1="285" y1="70" x2="240" y2="140"/>
+            <line x1="150" y1="110" x2="105" y2="180"/><line x1="240" y1="140" x2="105" y2="180"/>
+            <line x1="240" y1="140" x2="310" y2="185"/><line x1="70" y1="60" x2="105" y2="180"/>
+            <line x1="185" y1="42" x2="240" y2="140"/>
+          </g>
+          <g stroke="var(--amber)" stroke-width="2.4">
+            <line x1="285" y1="70" x2="150" y2="110"/><line x1="285" y1="70" x2="310" y2="185"/>
+          </g>
+          <g fill="var(--panel)" stroke="var(--teal)" stroke-width="2.4">
+            <circle cx="70" cy="60" r="8"/><circle cx="185" cy="42" r="8"/>
+            <circle cx="150" cy="110" r="10"/><circle cx="240" cy="140" r="8"/>
+            <circle cx="105" cy="180" r="8"/><circle cx="310" cy="185" r="8"/>
+          </g>
+          <circle cx="285" cy="70" r="17" fill="none" stroke="var(--amber)" stroke-width="1.6" opacity=".55"/>
+          <circle cx="285" cy="70" r="26" fill="none" stroke="var(--amber)" stroke-width="1.2" opacity=".3"/>
+          <circle cx="285" cy="70" r="9" fill="var(--amber)"/>
+          <text x="285" y="34" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="600" fill="var(--amber)">HEL_RPT</text>
+          <text x="150" y="136" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--muted)">Trójmiasto</text>
+          <text x="70" y="44" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--muted)">Rumia</text>
+          <text x="310" y="212" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--muted)">Elbląg</text>
+        </svg>
+        <figcaption>Schemat, nie mapa: nowy węzeł na Helu otworzył ścieżkę nad wodą, która — zdaniem RED-01 SOLAR-YAGI — „kosi” od Pucka po Elbląg.</figcaption>
+      </figure>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="num">399</div><div class="lab">wiadomości<br>00:04–18:15</div></div>
+      <div class="stat"><div class="num">78</div><div class="lab">nadawców<br>w ciągu dnia</div></div>
+      <div class="stat"><div class="num">187</div><div class="lab">wiadomości w szczycie<br>12:00–15:00</div></div>
+      <div class="stat"><div class="num">87</div><div class="lab">wiadomości najaktywniejszego<br>RED-01 SOLAR-YAGI</div></div>
+    </div>
+    <div class="peak">
+      <div class="peak-head"><b>Ruch skupił się w południe</b><span>12:00–15:00 · 187 z 399 · 47% dnia</span></div>
+      <div class="peak-bar" role="img" aria-label="187 z 399 wiadomości, czyli 47 procent, pojawiło się między 12:00 a 15:00">
+        <div class="hot"></div><div class="rest"></div>
+      </div>
+      <p class="peak-note">Prawie połowa dziennego ruchu przypadła na trzy godziny — to wtedy toczyła się debata o regionach i lot do Tromsø.</p>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="toolbar-inner">
+      <div class="seg" role="group" aria-label="Wybór wersji podsumowania">
+        <button id="btnShort" aria-pressed="false">Krótka wersja</button>
+        <button id="btnLong" aria-pressed="true">Rozwinięta</button>
+      </div>
+      <nav class="topics" aria-label="Tematy dnia">
+        <a href="#hel">Hel</a>
+        <a href="#regiony">Regiony</a>
+        <a href="#tromso">Tromsø</a>
+        <a href="#snieg">Śnieg</a>
+        <a href="#markowcowa">Markowcowa</a>
+        <a href="#os-czasu">Oś czasu</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ===== krótka wersja ===== -->
+  <div id="shortView">
+    <ul class="short-list">
+      <li>
+        <h3>Nowy RPT na Helu</h3>
+        <p class="who">GWE_RUM_G4 · RED-01 SOLAR-YAGI · ArchEnemy_GDA i inni</p>
+        <p>Słyszany w Trójmieście i okolicach, uznany za strategiczny, ale to instalacja próbna i może zniknąć; właściciel nieznany.</p>
+      </li>
+      <li>
+        <h3>Regiony MeshCore</h3>
+        <p class="who">RED-01 SOLAR-YAGI · CG_medzik · CCH DiVeR 🏠 · BlueBitHomev4 · SP2GTI-M5</p>
+        <p>Spór, czy regiony są potrzebne — bez konsensusu.</p>
+      </li>
+      <li>
+        <h3>Śnieg i pogoda</h3>
+        <p class="who">RED-01 SOLAR-YAGI · 🍉4R8U5_SenseCAP · ArchEnemy_GDA i inni</p>
+        <p>Raporty m.in. z Gdańska i Gdyni, Rzeszowa, Lublina i Mielca.</p>
+      </li>
+      <li>
+        <h3>Lot do Tromsø</h3>
+        <p class="who">WU_Xiao☠️ · CG_medzik · ⚓koszmar-ny · RED-01 SOLAR-YAGI</p>
+        <p>Nadawanie z samolotu LO491 i zapowiedź próby wieczorem z Tromsø.</p>
+      </li>
+      <li>
+        <h3>Gęstość RPT i Markowcowa</h3>
+        <p class="who">GWE_RUM_G4 · ⚓koszmar-ny · RED-01 SOLAR-YAGI · ArchEnemy_GDA</p>
+        <p>Pomysł RPT na Markowcowej w Rumii i kwestia zgody miasta, bez rozstrzygnięcia.</p>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ===== rozwinięta ===== -->
+  <div id="longView">
+
+    <section class="topic" id="hel">
+      <div class="topic-head">
+        <div class="topic-no amber">01</div>
+        <div>
+          <h2>Nowy repeater na Helu — temat dnia</h2>
+          <div class="topic-sub">od 9:44 · wątek wracał po południu · instalacja próbna</div>
+        </div>
+      </div>
+      <div class="topic-body">
+        <div class="prose">
+          <p>Zaczęło się o 9:44, gdy RED-01 SOLAR-YAGI ogłosił, że omawiany dzień wcześniej RPT na Helu już działa. Sam słyszał go na Żabiance przy sygnale ok. −11 (pomagała antena kierunkowa), a potem raportował odbiór m.in. w Gdańsku bezpośrednio z odbicia (−9), w Sopocie (−7,5), Oliwie i Połchowie. GWE_RUM_G4 doniósł, że z Rumi Hel łączy się przez Białą Rzekę (7 hopów), a ❌GDA 0️⃣0️⃣7️⃣ odebrał go bezpośrednio w Rekcinie. GKS-Ravek-WK-Bot🤖 i igor-GND🐳 pytali, kto go postawił i na jakiej wysokości — właściciel pozostał nieznany, GKW_Granda tylko zgadywał, że to pomysł Artura. O 11:58 ArchEnemy_GDA ostudził entuzjazm: HEL_RPT działa na próbę, w miejscu dostępnym dla każdego, więc może zniknąć w każdej chwili.</p>
+          <p>Po południu wątek wrócił: 🍉4R8U5_SenseCAP zauważył, że Adam_HF2AR doleciał do niego na Przymorze właśnie przez Hel — nowa ścieżka. RED-01 SOLAR-YAGI ocenił, że Hel „kosi” od Pucka po Elbląg dzięki brakowi przeszkód terenowych, usprawnia komunikację z Gdynią i odciąża ELB. igor-GND🐳 zaproponował, że przydałby się jeszcze węzeł na Wysoczyźnie Elbląskiej od strony Zalewu. GWE_RUM_G4 zastrzegł, że wszystko zależy od tego, czy Hel zostanie na stałe, a GKW_SP2BRO przypomniał wczorajszy pomysł instalacji przy Fokarium.</p>
+          <div class="who-chips">
+            <span>RED-01 SOLAR-YAGI</span><span>GWE_RUM_G4</span><span>ArchEnemy_GDA</span>
+            <span>igor-GND🐳</span><span>🍉4R8U5_SenseCAP</span><span>❌GDA 0️⃣0️⃣7️⃣</span>
+          </div>
+        </div>
+        <aside class="callout">
+          <h4>Raporty odbioru</h4>
+          <ul>
+            <li>Żabianka: ok. −11 (antena kierunkowa)</li>
+            <li>Gdańsk: −9, bezpośrednio z odbicia</li>
+            <li>Sopot: −7,5 · także Oliwa i Połchowo</li>
+            <li>Rumia: przez Białą Rzekę, 7 hopów</li>
+            <li>Rekcin: odbiór bezpośredni</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="topic" id="regiony">
+      <div class="topic-head">
+        <div class="topic-no">02</div>
+        <div>
+          <h2>Regiony MeshCore — najdłuższa debata</h2>
+          <div class="topic-sub">13:11–14:57 · bez konsensusu</div>
+        </div>
+      </div>
+      <div class="topic-body">
+        <div class="prose">
+          <p>Zaczęło się niewinnie: Gwe_koleczkowo_2 pytał, jaki region obowiązuje i czy są ograniczenia regionalne. RED-01 SOLAR-YAGI odpowiedział wprost, żeby regiony olać, bo wiele RPT i tak ich nie ma ustawionych. Przeciwnego zdania byli CCH DiVeR 🏠 i CG_medzik: regiony są potrzebne, żeby lokalny ruch zostawał lokalnie i boty nie zalewały sieci; CG_medzik dodał, że potrzebna jest też ambitna opieka nad własnymi RPT, inaczej „snują się bajki”. SP2GTI-M5 (RPT włączony od 15 dni) dopytywał o podstawy — czy wiadomość z Gdańska do Poznania dojdzie przy ustawionym regionie. RED-01 tłumaczył różnicę między przekazywaniem pakietu dalej a lokalnym rozgłoszeniem: flood i tak przechodzi przez wszystkie RPT, a region decyduje głównie o tym, który węzeł nada go lokalnie. BlueBitHomev4 pytał, czy sama liczba hopów nie ogranicza zasięgu i jaki region ustawić dla Koleczkowa — konkretnej odpowiedzi nie dostał, tylko link do opisu regionów: <a href="https://diver.net.pl/meshcore-regiony">diver.net.pl/meshcore-regiony</a>.</p>
+          <p>W tle pojawił się wątek CG Strzemyka: GKW_Granda domagał się zrobienia z nim porządku, bo „sieje jak nawiedzony”, a CG_medzik nazwał go szkodnikiem wysyłającym tylko adverty, który jest wycinany blokadą. RED-01 dodał, że ktoś skompilował własny soft i nadaje co 2 minuty. Debata skończyła się bez konsensusu — CG_medzik podsumował, że właśnie po to jest dyskusja i promowanie dobrych rozwiązań, a RED-01, że najpierw trzeba zbudować sieć, bo do poprawy jest dużo.</p>
+          <div class="who-chips">
+            <span>RED-01 SOLAR-YAGI</span><span>CG_medzik</span><span>CCH DiVeR 🏠</span>
+            <span>BlueBitHomev4</span><span>SP2GTI-M5</span><span>Gwe_koleczkowo_2</span>
+          </div>
+        </div>
+        <aside class="callout teal">
+          <h4>Dwa obozy</h4>
+          <p><b>„Olać regiony”</b> — wiele RPT i tak ich nie ma; najpierw zbudować sieć.<br><br>
+          <b>„Regiony są potrzebne”</b> — lokalny ruch ma zostawać lokalnie, a boty nie mogą zalewać sieci.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="topic" id="tromso">
+      <div class="topic-head">
+        <div class="topic-no">03</div>
+        <div>
+          <h2>Lot do Tromsø</h2>
+          <div class="topic-sub">12:10–12:27 · LO491 · ok. 38 000 stóp</div>
+        </div>
+      </div>
+      <div class="topic-body">
+        <div class="prose">
+          <p>WU_Xiao☠️ nadawał z pokładu samolotu LO491 na wysokości ok. 38 000 stóp. Słyszeli go m.in. w Tczewie (Smerfetka Gtc 🇵🇱), Gdyni (🇵🇱FX) i Grudziądzu (CG_medzik — tylko 1 hop). Sam widział ok. 17 nieznanych RPT, a ⚓koszmar-ny potwierdził lot na swoim odbiorniku ADS-B. Były żarty o pakowaniu prezentów u Mikołaja, a WU_Xiao☠️ zapowiedział, że wieczorem spróbuje nadać już z Tromsø.</p>
+          <div class="who-chips">
+            <span>WU_Xiao☠️</span><span>CG_medzik</span><span>⚓koszmar-ny</span>
+            <span>Smerfetka Gtc 🇵🇱</span><span>🇵🇱FX</span>
+          </div>
+        </div>
+        <aside class="callout teal">
+          <h4>Z pokładu</h4>
+          <p>Ok. 17 nieznanych RPT widzianych z samolotu; odbiór potwierdzony w Tczewie, Gdyni i Grudziądzu (1 hop).</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="topic" id="snieg">
+      <div class="topic-head">
+        <div class="topic-no">04</div>
+        <div>
+          <h2>Śnieg i pogoda</h2>
+          <div class="topic-sub">od północy przez cały ranek</div>
+        </div>
+      </div>
+      <div class="topic-body">
+        <div class="prose">
+          <p>Śnieg przewijał się od północy (🍉4R8U5_SenseCAP: pierwszy śnieg jego RPT; ArchEnemy_GDA: śnieg lepszy od deszczu dla RPT) przez cały ranek. Raporty napływały z Rzeszowa (PL-RZ-KENAJ®️, PL-RZ--MORGOWA🇵🇱), Lublina, Chełma, Mielca (MichaelC7: biało i ślisko), Tczewa i Trójmiasta. ash TC1 🐵 pytał o sytuację na obwodnicy Trójmiasta, ale jasnej odpowiedzi nie było. White_Wolf_GDN wrzucił zdjęcie: <a href="https://ibb.co/4gdV623f">ibb.co/4gdV623f</a>.</p>
+          <div class="who-chips">
+            <span>🍉4R8U5_SenseCAP</span><span>ArchEnemy_GDA</span><span>PL-RZ-KENAJ®️</span>
+            <span>MichaelC7</span><span>ash TC1 🐵</span><span>White_Wolf_GDN</span>
+          </div>
+        </div>
+        <aside class="callout">
+          <h4>Skąd raportowano</h4>
+          <p>Gdańsk i Gdynia, Tczew, Rzeszów, Lublin, Chełm i Mielec (tam: biało i ślisko).</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="topic" id="markowcowa">
+      <div class="topic-head">
+        <div class="topic-no">05</div>
+        <div>
+          <h2>Gęstość RPT i Markowcowa</h2>
+          <div class="topic-sub">17:40–18:15 · bez rozstrzygnięcia</div>
+        </div>
+      </div>
+      <div class="topic-body">
+        <div class="prose">
+          <p>⚓koszmar-ny zapytał, jaki jest problem z dużą liczbą RPT. GWE_RUM_G4: żaden, o ile można liczyć na cudzy, stale działający węzeł widoczny przez companion. RED-01 SOLAR-YAGI był sceptyczny wobec stawiania RPT co kilometr, gdy sąsiada widać na +10 dB — najpierw trzeba wycisnąć, co się da z companiona, a dopiero potem stawiać RPT. Rozmawiano o Białej Rzece, która „robi tu robotę”, i o tym, że gdyby padła, przejmie ją Kriss. RED-01 rzucił, że Białą Rzekę dałby na Markowcową w Rumii i wtedy RPT GWE_RUM_G4 byłby zbędny — „albo jeden porządny strategiczny, albo syf i zawalona sieć”. GWE_RUM_G4 odbił piłkę: kto niby ma ten RPT na Markowcowej postawić? ⚓koszmar-ny: tajniacko albo dogadać się z miastem, trzeba by napisać pismo. RED-01 ostrzegał, że instalację na wieży bez zgody zdejmą wandale albo służby, CCH DiVeR 🏠 radził się dogadać, a ArchEnemy_GDA zamknął temat: urzędnicy unikają problemów i na pisemną zgodę bez znajomości by nie liczył.</p>
+          <div class="who-chips">
+            <span>GWE_RUM_G4</span><span>⚓koszmar-ny</span><span>RED-01 SOLAR-YAGI</span>
+            <span>ArchEnemy_GDA</span><span>CCH DiVeR 🏠</span>
+          </div>
+        </div>
+        <aside class="callout">
+          <h4>Punkt sporny</h4>
+          <p>Jeden porządny, strategiczny RPT czy gęsta sieć mniejszych? I czy miasto Rumia zgodzi się na instalację na Markowcowej — zdania sceptyczne.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="timeline" id="os-czasu">
+      <h2>Oś czasu dnia</h2>
+      <ul class="tl">
+        <li><time>00:04</time><span class="dot"></span><p><b>Pierwsze wiadomości dnia</b> <span>— nocne rozmowy i pierwsze raporty o śniegu.</span></p></li>
+        <li class="hot"><time>09:44</time><span class="dot"></span><p><b>HEL_RPT działa</b> <span>— RED-01 SOLAR-YAGI ogłasza uruchomienie repeatera na Helu.</span></p></li>
+        <li><time>11:58</time><span class="dot"></span><p><b>Instalacja próbna</b> <span>— ArchEnemy_GDA: Hel może zniknąć w każdej chwili.</span></p></li>
+        <li class="hot"><time>12:10</time><span class="dot"></span><p><b>Nadawanie z LO491</b> <span>— WU_Xiao☠️ z pokładu samolotu do Tromsø, ok. 38 000 stóp.</span></p></li>
+        <li class="hot"><time>13:11</time><span class="dot"></span><p><b>Debata o regionach</b> <span>— prawie dwie godziny sporu, bez konsensusu (do 14:57).</span></p></li>
+        <li><time>17:40</time><span class="dot"></span><p><b>Gęstość RPT i Markowcowa</b> <span>— czy stawiać węzeł w Rumii i czy miasto się zgodzi.</span></p></li>
+        <li><time>18:15</time><span class="dot"></span><p><b>Koniec zakresu tego podsumowania</b> <span>— 399 wiadomości, 78 nadawców.</span></p></li>
+      </ul>
+    </section>
+
+    <div class="two-col">
+      <section class="card">
+        <h2>Wątki poboczne</h2>
+        <p class="sub">Mniejsze rozmowy, które przewijały się między głównymi tematami.</p>
+        <ul class="side-list">
+          <li>W nocy Smerfetka Gtc 🇵🇱, Luk_GD_T-Echo 🇵🇱 i 🇵🇱ELB_xiao_Michal rozmawiali o pracy w handlu, grypie żołądkowej i 70. urodzinach teściowej.</li>
+          <li>Rano OM0AJA - Jozef🏡☀️ (Słowak) i 👾MeshCorian👾 gadali o morsowaniu w mauzerze z wodą i lodem.</li>
+          <li>🇵🇱FX raportował „oprogramowanie 19 i 13 sąsiadów”, ale na pytania CG_medzika o nowy firmware nie chciał komentować.</li>
+          <li>⚓koszmar-ny pytał o maszt VHF w Chwaszczynie i możliwość wstawienia tam MeshCore — bez odpowiedzi.</li>
+          <li>RED-01 SOLAR-YAGI zgłaszał, że przestały mu wychodzić wiadomości prywatne (PW), choć do Gdyni łączność działała.</li>
+          <li>PL-KGR-LIP²🚶‍♂️🛻 chwalił się bigosem.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Najaktywniejsi</h2>
+        <p class="sub">Liczba wiadomości w zakresie 00:04–18:15.</p>
+        <div class="bars">
+          <div class="bar-row"><div class="bar-lab"><b>RED-01 SOLAR-YAGI</b><span>87</span></div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div>
+          <div class="bar-row"><div class="bar-lab"><b>CG_medzik</b><span>30</span></div><div class="bar-track"><div class="bar-fill" style="width:34.5%"></div></div></div>
+          <div class="bar-row"><div class="bar-lab"><b>WU_Xiao☠️</b><span>27</span></div><div class="bar-track"><div class="bar-fill" style="width:31%"></div></div></div>
+          <div class="bar-row"><div class="bar-lab"><b>GWE_RUM_G4</b><span>20</span></div><div class="bar-track"><div class="bar-fill" style="width:23%"></div></div></div>
+          <div class="bar-row"><div class="bar-lab"><b>CCH DiVeR 🏠</b><span>18</span></div><div class="bar-track"><div class="bar-fill" style="width:20.7%"></div></div></div>
+          <div class="bar-row"><div class="bar-lab"><b>⚓koszmar-ny</b><span>17</span></div><div class="bar-track"><div class="bar-fill" style="width:19.5%"></div></div></div>
+        </div>
+        <p class="sub" style="margin:18px 0 0">Sam RED-01 SOLAR-YAGI napisał ponad jedną piątą wszystkich wiadomości dnia i był obecny w każdym głównym wątku.</p>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <div>Zakres: 12.12.2026, 00:04–18:15 · wieczorne podsumowanie ok. 20:54 obejmie wiadomości od 18:15.</div>
+    <div class="src-links">
+      <a href="https://jomesh.com/#/channels/Public">Kanał Public na JoMesh ↗</a>
+      <a href="https://diver.net.pl/meshcore-regiony">Regiony MeshCore ↗</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+  (function(){
+    var btnShort = document.getElementById('btnShort');
+    var btnLong = document.getElementById('btnLong');
+    function setView(short){
+      document.body.classList.toggle('short', short);
+      btnShort.setAttribute('aria-pressed', short ? 'true' : 'false');
+      btnLong.setAttribute('aria-pressed', short ? 'false' : 'true');
+    }
+    btnShort.addEventListener('click', function(){ setView(true); });
+    btnLong.addEventListener('click', function(){ setView(false); });
+  })();
+</script>
+</body>
+</html>
