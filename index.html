@@ -138,7 +138,12 @@
   .main-tabs{position:sticky;top:0;z-index:20;margin:0 -20px;padding:10px 20px;
     background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);
     border-bottom:1px solid var(--line)}
-  .main-tabs-inner{display:flex;align-items:center;justify-content:flex-end;gap:14px}
+  .main-tabs-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .bmc-wrap{display:flex;align-items:center;flex:none;min-height:44px}
+  .bmc-wrap a{min-width:0!important;height:44px!important;padding:0 16px!important;
+    font-size:21px!important;line-height:44px!important;border-radius:999px!important}
+  .bmc-wrap a img{height:25px!important;width:auto!important;margin-bottom:0!important}
+  .bmc-wrap a span{font-size:21px!important;margin-left:5px!important}
   .wordmark{display:flex;align-items:center;gap:14px;margin:0;
     font-family:"IBM Plex Mono",monospace;font-weight:600;
     font-size:clamp(1.9rem,5vw,2.9rem);line-height:1.05;letter-spacing:-.035em;color:var(--ink)}
@@ -149,7 +154,7 @@
   .seg.main button[aria-selected="true"]{background:var(--panel);color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.12)}
   .tab-count{font-family:"IBM Plex Mono",monospace;font-size:.74rem;font-weight:600;line-height:1;
     background:var(--teal-soft);color:var(--teal);border-radius:999px;padding:4px 8px}
-  .toolbar{top:61px}
+  .toolbar{top:65px}
   section.topic{scroll-margin-top:176px}
   body.archive #reportView{display:none}
   #archiveView{display:none;padding-top:22px}
@@ -208,8 +213,15 @@
     padding:26px 20px;text-align:center;color:var(--muted)}
   .no-results.show{display:block}
   @media (max-width:560px){
-    .seg.main{flex:1}
-    .seg.main button{flex:1;justify-content:center;padding:10px 12px}
+    .main-tabs{padding:8px 14px}
+    .main-tabs-inner{gap:8px;flex-wrap:nowrap}
+    .bmc-wrap{min-height:40px}
+    .bmc-wrap a{height:40px!important;padding:0 11px!important;font-size:17px!important;line-height:40px!important}
+    .bmc-wrap a img{height:21px!important}
+    .bmc-wrap a span{font-size:17px!important;margin-left:4px!important}
+    .seg.main{flex:1;min-width:0}
+    .seg.main button{flex:1;justify-content:center;padding:10px 7px;font-size:.85rem;gap:5px;white-space:nowrap}
+    .tab-count{padding:3px 6px}
     .day-card{grid-template-columns:74px 1fr;gap:14px;padding:18px}
     .date-tile .d{font-size:1.75rem}
     .archive-stats .stat{padding:13px 14px}
@@ -232,6 +244,9 @@
 
   <nav class="main-tabs" aria-label="Główne zakładki">
     <div class="main-tabs-inner">
+      <div class="bmc-wrap">
+        <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="sq2mtg" data-color="#FFDD00" data-emoji="☕" data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff"></script>
+      </div>
       <div class="seg main" role="tablist" aria-label="Raport dnia i archiwum">
         <button id="tabReport" role="tab" aria-selected="true" aria-controls="reportView">Raport dnia</button>
         <button id="tabArchive" role="tab" aria-selected="false" aria-controls="archiveView">Archiwum <span class="tab-count" id="archiveCount">1</span></button>
