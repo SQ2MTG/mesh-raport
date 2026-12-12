@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>Podsumowanie kanału Public na JoMesh — 12.12.2026</title>
+<title>Podsumowanie kanału Public na JoMesh — raport dnia i archiwum</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -133,6 +133,85 @@
   footer a{font-weight:600}
   .src-links{display:flex;flex-wrap:wrap;gap:8px 20px}
   .src-links a{display:inline-flex;align-items:center;min-height:36px}
+  /* ---------- główne zakładki: raport / archiwum ---------- */
+  .main-tabs{position:sticky;top:0;z-index:20;margin:0 -20px;padding:10px 20px;
+    background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line)}
+  .main-tabs-inner{display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .brand{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:var(--muted);white-space:nowrap}
+  .brand b{color:var(--ink)}
+  .seg.main button{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;font-size:.95rem}
+  .seg.main button[aria-selected="true"]{background:var(--panel);color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+  .tab-count{font-family:"IBM Plex Mono",monospace;font-size:.74rem;font-weight:600;line-height:1;
+    background:var(--teal-soft);color:var(--teal);border-radius:999px;padding:4px 8px}
+  .toolbar{top:61px}
+  section.topic{scroll-margin-top:176px}
+  body.archive #reportView{display:none}
+  #archiveView{display:none;padding-top:36px}
+  body.archive #archiveView{display:block}
+  /* ---------- archiwum ---------- */
+  .archive-head h2{font-size:clamp(2rem,5vw,3.2rem);max-width:18ch}
+  .archive-head h2 .accent{color:var(--teal)}
+  .archive-lede{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(1.05rem,2.3vw,1.25rem);
+    line-height:1.55;max-width:62ch;margin:12px 0 0}
+  .archive-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 6px}
+  .archive-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:22px}
+  .archive-search{flex:1 1 280px;max-width:460px}
+  .archive-search input{width:100%;min-height:46px;border:1px solid var(--line);border-radius:999px;
+    background:var(--panel);color:var(--ink);font:inherit;font-size:.95rem;padding:11px 18px}
+  .archive-search input::placeholder{color:var(--muted)}
+  .archive-search input:focus{outline:2px solid var(--teal);outline-offset:2px;border-color:transparent}
+  .archive-count{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:var(--muted)}
+  .month-group{margin-top:34px}
+  .month-head{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--line);padding-bottom:10px}
+  .month-head h3{margin:0;font-size:1.25rem;font-weight:800;letter-spacing:-.01em}
+  .month-head span{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--muted)}
+  .day-list{display:grid;gap:14px;margin-top:16px}
+  .day-card{display:grid;grid-template-columns:104px 1fr;gap:22px;background:var(--panel);
+    border:1px solid var(--line);border-radius:20px;padding:22px;scroll-margin-top:90px}
+  .day-card[hidden],.month-group[hidden]{display:none}
+  .date-tile{background:var(--panel2);border-radius:16px;text-align:center;padding:16px 8px 14px;align-self:start}
+  .date-tile .d{font-size:2.3rem;font-weight:800;line-height:1;letter-spacing:-.02em}
+  .date-tile .m{font-family:"IBM Plex Mono",monospace;font-size:.78rem;font-weight:600;
+    text-transform:uppercase;letter-spacing:.08em;color:var(--teal);margin-top:7px}
+  .date-tile .wd{font-size:.82rem;color:var(--muted);margin-top:4px}
+  .day-top{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+  .badge-now{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.07em;
+    text-transform:uppercase;background:var(--amber-soft);color:var(--amber);border-radius:999px;padding:5px 10px}
+  .day-meta{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--muted);line-height:1.6}
+  .day-title{font-size:1.4rem;font-weight:800;letter-spacing:-.015em;line-height:1.2;margin:8px 0 0}
+  .day-summary{font-family:"Source Serif 4",Georgia,serif;font-size:1.04rem;line-height:1.6;margin:10px 0 0;max-width:66ch}
+  .day-stats{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:16px}
+  .day-stats div{font-size:.92rem;color:var(--muted)}
+  .day-stats b{color:var(--ink);font-size:1.05rem}
+  .day-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+  .btn-open{appearance:none;border:0;cursor:pointer;font:inherit;font-weight:700;font-size:.94rem;
+    background:var(--teal);color:var(--bg);border-radius:999px;padding:12px 20px;min-height:44px}
+  .btn-open:hover{filter:brightness(1.08)}
+  details.day-topics{margin-top:16px;border-top:1px solid var(--line);padding-top:6px}
+  details.day-topics summary{cursor:pointer;font-weight:700;font-size:.95rem;min-height:40px;
+    display:flex;align-items:center;gap:8px;list-style:none}
+  details.day-topics summary::-webkit-details-marker{display:none}
+  details.day-topics summary::after{content:"▾";color:var(--teal);font-size:.85rem}
+  details.day-topics[open] summary::after{content:"▴"}
+  details.day-topics ul{list-style:none;margin:6px 0 4px;padding:0;display:grid;gap:10px}
+  details.day-topics li{font-size:.95rem;line-height:1.6;padding-left:20px;position:relative;color:var(--muted)}
+  details.day-topics li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:2px;background:var(--teal)}
+  details.day-topics li b{color:var(--ink)}
+  details.day-topics li time{font-family:"IBM Plex Mono",monospace;font-size:.82rem;font-weight:600;color:var(--teal)}
+  .no-results{display:none;margin-top:22px;border:1px dashed var(--line);border-radius:16px;
+    padding:26px 20px;text-align:center;color:var(--muted)}
+  .no-results.show{display:block}
+  @media (max-width:560px){
+    .brand{display:none}
+    .seg.main{flex:1}
+    .seg.main button{flex:1;justify-content:center;padding:10px 12px}
+    .day-card{grid-template-columns:74px 1fr;gap:14px;padding:18px}
+    .date-tile .d{font-size:1.75rem}
+    .archive-stats .stat{padding:13px 14px}
+    .archive-stats .stat .num{font-size:1.45rem}
+    .day-title{font-size:1.22rem}
+  }
   @media (max-width:820px){
     .hero-grid,.topic-body,.two-col{grid-template-columns:1fr}
     .stats{grid-template-columns:repeat(2,1fr)}
@@ -147,6 +226,17 @@
 <body>
 <div class="wrap">
 
+  <nav class="main-tabs" aria-label="Główne zakładki">
+    <div class="main-tabs-inner">
+      <span class="brand"><span class="live-dot"></span><b>Kanał Public</b> · JoMesh</span>
+      <div class="seg main" role="tablist" aria-label="Raport dnia i archiwum">
+        <button id="tabReport" role="tab" aria-selected="true" aria-controls="reportView">Raport dnia</button>
+        <button id="tabArchive" role="tab" aria-selected="false" aria-controls="archiveView">Archiwum <span class="tab-count" id="archiveCount">1</span></button>
+      </div>
+    </div>
+  </nav>
+
+  <div id="reportView" role="tabpanel" aria-labelledby="tabReport">
   <header class="hero">
     <div class="meta-row">
       <span><span class="live-dot"></span>Kanał Public · JoMesh</span>
@@ -443,10 +533,88 @@
       </section>
     </div>
   </div>
+  </div><!-- /reportView -->
+
+  <!-- ===== archiwum =====
+       Zapisy dzienne: nowy dzień dopisz jako kolejny <article class="day-card">
+       na górze listy właściwego miesiąca (nowy miesiąc = nowa sekcja .month-group
+       nad poprzednią). Licznik zakładki, statystyki archiwum i wyszukiwarka
+       działają same na podstawie kart i atrybutu data-messages. -->
+  <section id="archiveView" role="tabpanel" aria-labelledby="tabArchive">
+    <div class="archive-head">
+      <div class="meta-row"><span>Archiwum · kanał Public · JoMesh</span></div>
+      <h2>Archiwum <span class="accent">raportów dziennych</span></h2>
+      <p class="archive-lede">Każdy dzień na kanale trafia tu jako osobny zapis — z liczbą wiadomości i nadawców, głównymi tematami i osią czasu. Bieżący dzień jest na górze, starsze poniżej, pogrupowane miesiącami.</p>
+    </div>
+
+    <div class="archive-stats">
+      <div class="stat"><div class="num" id="statDays">1</div><div class="lab">dzień<br>w archiwum</div></div>
+      <div class="stat"><div class="num" id="statMessages">530</div><div class="lab">wiadomości<br>we wszystkich zapisach</div></div>
+      <div class="stat"><div class="num">12.12</div><div class="lab">pierwszy zapis<br>12 grudnia 2026</div></div>
+    </div>
+
+    <div class="archive-tools">
+      <div class="archive-search">
+        <input id="archiveSearch" type="search" placeholder="Szukaj: temat, osoba, data…" aria-label="Szukaj w archiwum" />
+      </div>
+      <span class="archive-count" id="archiveResultCount">1 zapis</span>
+    </div>
+
+    <section class="month-group" aria-label="Grudzień 2026">
+      <div class="month-head"><h3>Grudzień 2026</h3><span class="month-count">1 dzień</span></div>
+      <div class="day-list">
+
+        <article class="day-card" id="dzien-2026-12-12" data-date="2026-12-12" data-messages="530">
+          <div class="date-tile" aria-hidden="true">
+            <div class="d">12</div>
+            <div class="m">gru 2026</div>
+            <div class="wd">sobota</div>
+          </div>
+          <div>
+            <div class="day-top">
+              <span class="badge-now">Bieżący dzień</span>
+              <span class="day-meta">sobota, 12 grudnia 2026 · 00:04–21:15 · aktualizacja 21:17</span>
+            </div>
+            <h3 class="day-title">Nowy repeater na Helu i debata o regionach</h3>
+            <p class="day-summary">Uruchomienie HEL_RPT, słyszanego od Pucka po Elbląg, oraz najdłuższa debata dnia o regionach MeshCore. Do tego nadawanie z pokładu samolotu do Tromsø, pierwszy śnieg w połowie kraju, a wieczorem ogłoszenie raportu dobowego i testy zasięgu sięgające 28 hopów.</p>
+            <div class="day-stats">
+              <div><b>530</b> wiadomości</div>
+              <div><b>94</b> nadawców</div>
+              <div>szczyt <b>12:00–15:00</b> (187)</div>
+              <div>najaktywniejszy <b>RED-01 SOLAR-YAGI</b> (125)</div>
+            </div>
+            <div class="who-chips">
+              <span>Hel / HEL_RPT</span><span>Regiony MeshCore</span><span>Lot do Tromsø</span>
+              <span>Śnieg i drogi</span><span>Markowcowa</span><span>Raport dobowy</span><span>Testy zasięgu</span>
+            </div>
+            <div class="day-actions">
+              <button class="btn-open js-open-report" type="button">Otwórz raport dnia →</button>
+            </div>
+            <details class="day-topics">
+              <summary>Tematy dnia (7)</summary>
+              <ul>
+                <li><time>09:44</time> <b>Nowy repeater na Helu</b> — RED-01 SOLAR-YAGI, GWE_RUM_G4, ArchEnemy_GDA i inni raportowali zasięgi; instalacja próbna, wieczorem wyjaśniona zagadka odbioru w Pruszczu.</li>
+                <li><time>12:10</time> <b>Lot do Tromsø</b> — WU_Xiao☠️ nadawał z pokładu LO491; słyszeli go m.in. Smerfetka Gtc 🇵🇱, 🇵🇱FX i CG_medzik.</li>
+                <li><time>13:11</time> <b>Regiony MeshCore</b> — RED-01 SOLAR-YAGI przeciw regionom, CCH DiVeR 🏠 i CG_medzik za; debata bez konsensusu, w tle nadajnik CG Strzemyka.</li>
+                <li><b>Śnieg i śliskie drogi</b> — raporty z Rzeszowa, Lublina, Chełma, Mielca, Tczewa i Trójmiasta; ok. 10 cm śniegu pod Gorlicami, lodowisko Żuławki–Mikoszewo.</li>
+                <li><time>17:40</time> <b>Gęstość RPT i Markowcowa</b> — strategiczne węzły kontra gęsta sieć, zgoda miasta Rumia i argument łączności kryzysowej.</li>
+                <li><time>18:45</time> <b>Raport dobowy</b> — SQ2MTG T-Deck ogłosił stronę raportu; pozytywny odbiór i żarty z drobnych przekręceń AI.</li>
+                <li><b>Testy zasięgu wieczorem</b> — 🫪KrissW🫪 odebrany m.in. w Lublinie, Przemyślu i Zamościu; Woyt przez 21 hopów, AdiS 🪶 przez 28 hopów do Zamościa.</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <div class="no-results" id="archiveNoResults">Brak zapisów pasujących do wyszukiwania. Spróbuj innej frazy, np. nazwy tematu albo nadawcy.</div>
+  </section>
 
   <footer>
     <div>Zakres: sobota, 12.12.2026, 00:04–21:15 · Ostatnia aktualizacja: 21:17 (Europe/Warsaw) · źródło: kanał Public na JoMesh.</div>
     <div class="src-links">
+      <a href="#archiwum" id="footerArchive">Archiwum raportów</a>
       <a href="https://jomesh.com/#/channels/Public">Kanał Public na JoMesh ↗</a>
       <a href="https://diver.net.pl/meshcore-regiony">Regiony MeshCore ↗</a>
     </div>
@@ -455,6 +623,7 @@
 
 <script>
   (function(){
+    /* --- krótka / rozwinięta wersja raportu --- */
     var btnShort = document.getElementById('btnShort');
     var btnLong = document.getElementById('btnLong');
     function setView(short){
@@ -464,6 +633,91 @@
     }
     btnShort.addEventListener('click', function(){ setView(true); });
     btnLong.addEventListener('click', function(){ setView(false); });
+
+    /* --- główne zakładki: raport dnia / archiwum --- */
+    var tabReport = document.getElementById('tabReport');
+    var tabArchive = document.getElementById('tabArchive');
+    function setTab(archive, updateHash){
+      document.body.classList.toggle('archive', archive);
+      tabReport.setAttribute('aria-selected', archive ? 'false' : 'true');
+      tabArchive.setAttribute('aria-selected', archive ? 'true' : 'false');
+      if (updateHash){
+        try { history.replaceState(null, '', archive ? '#archiwum' : '#raport'); } catch (e) {}
+      }
+    }
+    tabReport.addEventListener('click', function(){ setTab(false, true); window.scrollTo({top:0}); });
+    tabArchive.addEventListener('click', function(){ setTab(true, true); window.scrollTo({top:0}); });
+    [tabReport, tabArchive].forEach(function(tab){
+      tab.addEventListener('keydown', function(ev){
+        if (ev.key !== 'ArrowLeft' && ev.key !== 'ArrowRight') return;
+        var other = tab === tabReport ? tabArchive : tabReport;
+        other.focus();
+        other.click();
+      });
+    });
+    document.querySelectorAll('.js-open-report').forEach(function(btn){
+      btn.addEventListener('click', function(){ setTab(false, true); window.scrollTo({top:0}); });
+    });
+    var footerArchive = document.getElementById('footerArchive');
+    if (footerArchive){
+      footerArchive.addEventListener('click', function(ev){
+        ev.preventDefault(); setTab(true, true); window.scrollTo({top:0});
+      });
+    }
+    function applyHash(){
+      var h = window.location.hash || '';
+      if (h === '#archiwum'){ setTab(true, false); }
+      else if (h.indexOf('#dzien-') === 0){
+        setTab(true, false);
+        var el = document.getElementById(h.slice(1));
+        if (el) el.scrollIntoView();
+      }
+      else if (h === '#raport'){ setTab(false, false); }
+    }
+    window.addEventListener('hashchange', applyHash);
+    applyHash();
+
+    /* --- archiwum: liczniki i wyszukiwarka --- */
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.day-card'));
+    function plural(n, one, few, many){
+      if (n === 1) return one;
+      var d = n % 10, h = n % 100;
+      if (d >= 2 && d <= 4 && (h < 12 || h > 14)) return few;
+      return many;
+    }
+    var totalMessages = cards.reduce(function(sum, card){
+      return sum + (parseInt(card.getAttribute('data-messages'), 10) || 0);
+    }, 0);
+    document.getElementById('archiveCount').textContent = cards.length;
+    document.getElementById('statDays').textContent = cards.length;
+    document.getElementById('statMessages').textContent = totalMessages.toLocaleString('pl-PL');
+    document.querySelectorAll('.month-group').forEach(function(group){
+      var n = group.querySelectorAll('.day-card').length;
+      var label = group.querySelector('.month-count');
+      if (label) label.textContent = n + ' ' + plural(n, 'dzień', 'dni', 'dni');
+    });
+
+    var search = document.getElementById('archiveSearch');
+    var resultCount = document.getElementById('archiveResultCount');
+    var noResults = document.getElementById('archiveNoResults');
+    function filterArchive(){
+      var q = (search.value || '').trim().toLowerCase();
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = !q || card.textContent.toLowerCase().indexOf(q) !== -1 ||
+          (card.getAttribute('data-date') || '').indexOf(q) !== -1;
+        card.hidden = !match;
+        if (match) visible++;
+      });
+      document.querySelectorAll('.month-group').forEach(function(group){
+        var any = Array.prototype.some.call(group.querySelectorAll('.day-card'), function(c){ return !c.hidden; });
+        group.hidden = !any;
+      });
+      resultCount.textContent = visible + ' ' + plural(visible, 'zapis', 'zapisy', 'zapisów');
+      noResults.classList.toggle('show', visible === 0);
+    }
+    search.addEventListener('input', filterArchive);
+    filterArchive();
   })();
 </script>
 <script data-goatcounter="https://sq2mtg.goatcounter.com/count"
