@@ -253,7 +253,7 @@
       </div>
       <div class="seg main" role="tablist" aria-label="Raport dnia i archiwum">
         <button id="tabReport" role="tab" aria-selected="true" aria-controls="reportView">Raport dnia</button>
-        <button id="tabArchive" role="tab" aria-selected="false" aria-controls="archiveView">Archiwum <span class="tab-count" id="archiveCount">0</span></button>
+        <button id="tabArchive" role="tab" aria-selected="false" aria-controls="archiveView">Archiwum <span class="tab-count" id="archiveCount">1</span></button>
       </div>
     </div>
   </nav>
@@ -563,37 +563,79 @@
   </div><!-- /reportView -->
 
   <!-- ===== archiwum =====
-       Tylko wcześniejsze dni: bieżący dzień jest wyłącznie w zakładce
-       „Raport dnia” i nie ma karty w archiwum. Gdy dzień przestanie być
-       bieżący, dopisz go jako <article class="day-card"> na górze listy
-       właściwego miesiąca (nowy miesiąc = nowa sekcja .month-group nad
-       poprzednią) i usuń pusty stan #archiveEmpty. Licznik zakładki,
-       statystyki archiwum i wyszukiwarka działają same na podstawie kart
-       i atrybutu data-messages. -->
+       Archiwum zawiera zapisy WSZYSTKICH dni, włącznie z najnowszym /
+       bieżącym dniem z zakładki „Raport dnia”. Przy każdej aktualizacji
+       raportu aktualizuj też kartę bieżącego dnia (liczby, zakres godzin,
+       tematy), a nowy dzień dopisz jako <article class="day-card"> na górze
+       listy właściwego miesiąca (nowy miesiąc = nowa sekcja .month-group
+       nad poprzednią), zdejmując badge „Najnowszy dzień” z poprzedniej
+       karty. Licznik zakładki, statystyki archiwum i wyszukiwarka działają
+       same na podstawie kart i atrybutu data-messages. -->
   <section id="archiveView" role="tabpanel" aria-labelledby="tabArchive">
     <div class="archive-head">
       <div class="meta-row"><span>Archiwum · kanał Public · JoMesh</span></div>
       <h2>Archiwum <span class="accent">raportów dziennych</span></h2>
-      <p class="archive-lede">Wcześniejsze dni na kanale trafiają tu jako osobne zapisy — z liczbą wiadomości i nadawców, głównymi tematami i osią czasu, pogrupowane miesiącami. Najnowszy dzień znajdziesz w zakładce „Raport dnia”.</p>
+      <p class="archive-lede">Każdy dzień na kanale trafia tu jako osobny zapis — z liczbą wiadomości i nadawców oraz głównymi tematami, pogrupowany miesiącami. Najnowszy dzień jest też w zakładce „Raport dnia” w pełnej wersji.</p>
     </div>
 
     <div class="archive-stats">
-      <div class="stat"><div class="num" id="statDays">0</div><div class="lab">dni<br>w archiwum</div></div>
-      <div class="stat"><div class="num" id="statMessages">0</div><div class="lab">wiadomości<br>we wszystkich zapisach</div></div>
-      <div class="stat"><div class="num">—</div><div class="lab">pierwszy zapis<br>brak wcześniejszych dni</div></div>
+      <div class="stat"><div class="num" id="statDays">1</div><div class="lab">dni<br>w archiwum</div></div>
+      <div class="stat"><div class="num" id="statMessages">572</div><div class="lab">wiadomości<br>we wszystkich zapisach</div></div>
+      <div class="stat"><div class="num">12.12</div><div class="lab">pierwszy zapis<br>grudzień 2026</div></div>
     </div>
 
     <div class="archive-tools">
       <div class="archive-search">
-        <input id="archiveSearch" type="search" placeholder="Szukaj: temat, osoba, data…" aria-label="Szukaj w archiwum" disabled />
+        <input id="archiveSearch" type="search" placeholder="Szukaj: temat, osoba, data…" aria-label="Szukaj w archiwum" />
       </div>
-      <span class="archive-count" id="archiveResultCount">0 zapisów</span>
+      <span class="archive-count" id="archiveResultCount">1 zapis</span>
     </div>
 
-    <div class="no-results show" id="archiveEmpty">
-      <p style="margin:0 0 16px">W archiwum nie ma jeszcze wcześniejszych dni.<br>Najnowszy raport znajdziesz w zakładce „Raport dnia”.</p>
-      <button class="btn-open js-open-report" type="button">Otwórz raport dnia →</button>
-    </div>
+    <section class="month-group" aria-label="Grudzień 2026">
+      <div class="month-head">
+        <h3>Grudzień 2026</h3>
+        <span class="month-count">1 dzień</span>
+      </div>
+      <div class="day-list">
+        <article class="day-card" id="dzien-2026-12-12" data-date="2026-12-12 12.12.2026 12 grudnia 2026 sobota" data-messages="572">
+          <div class="date-tile" aria-hidden="true">
+            <div class="d">12</div>
+            <div class="m">gru</div>
+            <div class="wd">sobota</div>
+          </div>
+          <div>
+            <div class="day-top">
+              <span class="badge-now">Najnowszy dzień</span>
+              <span class="day-meta">sobota, 12 grudnia 2026 · 00:04–23:07 · ostatnia aktualizacja: 23:47 (Europe/Warsaw)</span>
+            </div>
+            <h3 class="day-title">Nowy repeater na Helu i debata o regionach</h3>
+            <p class="day-summary">Dzień zdominowały uruchomienie repeatera na Helu, słyszanego od Pucka po Elbląg, oraz najdłuższa debata dnia o tym, czy regiony MeshCore w ogóle są potrzebne. Pomiędzy nimi: nadawanie z pokładu samolotu do Tromsø, pierwszy śnieg raportowany z połowy kraju, a wieczorem ogłoszenie raportu dobowego, wyjaśnienie zagadki odbioru Helu w Pruszczu i testy zasięgu sięgające 28 hopów.</p>
+            <div class="day-stats">
+              <div><b>572</b> wiadomości</div>
+              <div><b>101</b> nadawców</div>
+              <div>Najaktywniejszy: <b>RED-01 SOLAR-YAGI</b> (129)</div>
+              <div>Szczyt ruchu: <b>12:00–15:00</b> (187)</div>
+            </div>
+            <div class="day-actions">
+              <button class="btn-open js-open-report" type="button">Otwórz raport dnia →</button>
+            </div>
+            <details class="day-topics">
+              <summary>Tematy dnia (8)</summary>
+              <ul>
+                <li><time>09:44</time> <b>Nowy repeater na Helu</b> — RED-01 SOLAR-YAGI, GWE_RUM_G4, ❌GDA 0️⃣0️⃣7️⃣, ArchEnemy_GDA i inni raportowali zasięgi; HEL_RPT działa na próbę i może zniknąć, a wieczorem ArchEnemy_GDA wyjaśnił zagadkę rzekomego bezpośredniego odbioru w Pruszczu.</li>
+                <li><time>13:11</time> <b>Regiony MeshCore</b> — RED-01 SOLAR-YAGI przeciw regionom, CCH DiVeR 🏠 i CG_medzik za; debata bez konsensusu, w tle problem nadajnika CG Strzemyka.</li>
+                <li><time>12:10</time> <b>Lot do Tromsø</b> — WU_Xiao☠️ nadawał z pokładu LO491; słyszeli go m.in. Smerfetka Gtc 🇵🇱, 🇵🇱FX i CG_medzik.</li>
+                <li><b>Śnieg i śliskie drogi</b> — raporty m.in. z Rzeszowa, Lublina, Chełma, Mielca, Tczewa i Trójmiasta; wieczorem PL-KGR-LIP²🚶‍♂️🛻 donosił o ok. 10 cm śniegu pod Gorlicami, a igor-GND🐳 o lodowisku na drodze Żuławki–Mikoszewo.</li>
+                <li><time>17:40</time> <b>Gęstość RPT i Markowcowa</b> — ⚓koszmar-ny, GWE_RUM_G4, RED-01 SOLAR-YAGI, CCH DiVeR 🏠 i ArchEnemy_GDA dyskutowali o strategicznych węzłach i zgodzie miasta; GKW_SP2BRO podpowiedział argument łączności kryzysowej dla mieszkańców.</li>
+                <li><time>18:45</time> <b>Raport dobowy</b> — SQ2MTG T-Deck ogłosił stronę raportu; RED-01 SOLAR-YAGI, ❌GDA 0️⃣0️⃣7️⃣ i GKW_SP2BRO chwalili pomysł, żartując też z drobnych przekręceń AI.</li>
+                <li><b>Testy zasięgu wieczorem</b> — 🫪KrissW🫪 odebrano m.in. w Lublinie, Przemyślu i Zamościu; test Woyta dotarł przez 21 hopów, a AdiS 🪶 aż 28 hopów do Zamościa (SP8JAC).</li>
+                <li><b>Późny wieczór</b> — igor-GND🐳 podejrzewał, że Hel „umarł”, RED-01 SOLAR-YAGI tłumaczył to wyczerpanym airtime'em; dyskutowano o antenach ATK10/ATK20, a testy GKW_SP2BRO z Home Assistant odbierano m.in. w Ostródzie (5 hopów), Rumii i Pucku (6 hopów).</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+      </div>
+    </section>
 
     <div class="no-results" id="archiveNoResults">Brak zapisów pasujących do wyszukiwania. Spróbuj innej frazy, np. nazwy tematu albo nadawcy.</div>
   </section>
@@ -669,8 +711,8 @@
         try { history.replaceState(null, '', archive ? '#archiwum' : '#raport'); } catch (e) {}
       }
     }
-    tabReport.addEventListener('click', function(){ setTab(false, true); window.scrollTo({top:0}); });
-    tabArchive.addEventListener('click', function(){ setTab(true, true); window.scrollTo({top:0}); });
+    tabReport.addEventListener('click', function(){ setTab(false, true); window.scrollTo({top:0, behavior:'instant'}); });
+    tabArchive.addEventListener('click', function(){ setTab(true, true); window.scrollTo({top:0, behavior:'instant'}); });
     [tabReport, tabArchive].forEach(function(tab){
       tab.addEventListener('keydown', function(ev){
         if (ev.key !== 'ArrowLeft' && ev.key !== 'ArrowRight') return;
@@ -680,12 +722,12 @@
       });
     });
     document.querySelectorAll('.js-open-report').forEach(function(btn){
-      btn.addEventListener('click', function(){ setTab(false, true); window.scrollTo({top:0}); });
+      btn.addEventListener('click', function(){ setTab(false, true); window.scrollTo({top:0, behavior:'instant'}); });
     });
     var footerArchive = document.getElementById('footerArchive');
     if (footerArchive){
       footerArchive.addEventListener('click', function(ev){
-        ev.preventDefault(); setTab(true, true); window.scrollTo({top:0});
+        ev.preventDefault(); setTab(true, true); window.scrollTo({top:0, behavior:'instant'});
       });
     }
     function applyHash(){
