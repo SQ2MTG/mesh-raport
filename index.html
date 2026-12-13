@@ -241,6 +241,22 @@
     .card,.timeline{padding:22px 20px}
     .toolbar{margin-top:18px}
   }
+
+  /* przełącznik krótka/rozwinięta w kartach archiwum */
+  .day-toggle{display:inline-flex;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:3px;margin-top:16px}
+  .day-toggle button{appearance:none;border:0;background:transparent;color:var(--muted);font:inherit;font-weight:600;font-size:.88rem;padding:8px 16px;min-height:38px;border-radius:999px;cursor:pointer}
+  .day-toggle button[aria-pressed="true"]{background:var(--panel);color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.12)}
+  .day-panel{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
+  .day-panel[hidden]{display:none}
+  .day-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .day-panel li{font-size:.95rem;line-height:1.6;padding-left:20px;position:relative;color:var(--muted)}
+  .day-panel li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:2px;background:var(--teal)}
+  .day-panel li b{color:var(--ink)}
+  .day-panel li time{font-family:"IBM Plex Mono",monospace;font-size:.82rem;font-weight:600;color:var(--teal)}
+  .day-panel h4{margin:18px 0 6px;font-size:1rem}
+  .day-panel h4:first-child{margin-top:0}
+  .day-panel p{margin:0 0 12px;font-family:"Source Serif 4",Georgia,serif;font-size:1rem;line-height:1.62;color:var(--ink)}
+  .day-panel p:last-child{margin-bottom:0}
 </style>
 </head>
 <body>
@@ -253,7 +269,7 @@
       </div>
       <div class="seg main" role="tablist" aria-label="Raport dnia i archiwum">
         <button id="tabReport" role="tab" aria-selected="true" aria-controls="reportView">Raport dnia</button>
-        <button id="tabArchive" role="tab" aria-selected="false" aria-controls="archiveView">Archiwum <span class="tab-count" id="archiveCount">1</span></button>
+        <button id="tabArchive" role="tab" aria-selected="false" aria-controls="archiveView">Archiwum <span class="tab-count" id="archiveCount">2</span></button>
       </div>
     </div>
   </nav>
@@ -265,12 +281,12 @@
   <div id="reportView" role="tabpanel" aria-labelledby="tabReport">
   <header class="hero">
     <div class="meta-row hero-meta">
-      <span>sobota, 12 grudnia 2026 · 00:04–23:07 · Ostatnia aktualizacja: 23:47 (Europe/Warsaw)</span>
+      <span>niedziela, 13 grudnia 2026 · 00:09–01:52 · Ostatnia aktualizacja: 02:17 (Europe/Warsaw)</span>
     </div>
     <div class="hero-grid">
       <div>
-        <h1>Nowy repeater na Helu <span class="accent">i debata o regionach</span></h1>
-        <p class="lede">Rozwinięte podsumowanie dnia na kanale <strong>Public</strong>: <strong>572 wiadomości od 101 nadawców</strong>. Dzień zdominowały dwie sprawy — uruchomienie repeatera na Helu, słyszanego od Pucka po Elbląg, oraz najdłuższa debata dnia o tym, czy regiony MeshCore w ogóle są potrzebne. Pomiędzy nimi: nadawanie z pokładu samolotu do Tromsø, pierwszy śnieg raportowany z połowy kraju, a wieczorem ogłoszenie raportu dobowego, wyjaśnienie zagadki odbioru Helu w Pruszczu i testy zasięgu sięgające 28 hopów. Późnym wieczorem Hel chwilowo ucichł przez wyczerpany airtime, a testy GKW_SP2BRO z Home Assistant odbierano m.in. w Ostródzie, Rumii i Pucku.</p>
+        <h1>Cicha noc: Hel, testy zasięgu <span class="accent">i SAMCZE</span></h1>
+        <p class="lede">Podsumowanie kanału <strong>Public</strong> na JoMesh — niedziela, 13 grudnia 2026. <strong>15 wiadomości, 00:09–01:52, 10 nadawców.</strong> Noc była cicha — ruch ograniczył się do kilku krótkich wątków technicznych i testów zasięgu: ustawień węzła na Helu, testu widoczności Kolbuszowa Astro i rozmowy SAMCZE z Wojtkiem Zalesie Górne.</p>
       </div>
       <figure class="mesh-card" style="margin:0">
         <svg viewBox="0 0 360 230" role="img" aria-label="Schemat sieci węzłów MeshCore z wyróżnionym węzłem na Helu">
@@ -293,27 +309,20 @@
           <circle cx="285" cy="70" r="17" fill="none" stroke="var(--amber)" stroke-width="1.6" opacity=".55"/>
           <circle cx="285" cy="70" r="26" fill="none" stroke="var(--amber)" stroke-width="1.2" opacity=".3"/>
           <circle cx="285" cy="70" r="9" fill="var(--amber)"/>
-          <text x="285" y="34" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="600" fill="var(--amber)">HEL_RPT</text>
+          <text x="285" y="34" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="600" fill="var(--amber)">HEL</text>
           <text x="150" y="136" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--muted)">Trójmiasto</text>
           <text x="70" y="44" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--muted)">Rumia</text>
           <text x="310" y="212" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="10.5" fill="var(--muted)">Elbląg</text>
         </svg>
-        <figcaption>Schemat, nie mapa: nowy węzeł na Helu otworzył ścieżkę nad wodą, która — zdaniem RED-01 SOLAR-YAGI — „kosi” od Pucka po Elbląg.</figcaption>
+        <figcaption>Schemat, nie mapa: węzeł na Helu (Xiao NRF, dookólna antena 5,8 dBi, 80 cm, bez filtra) łapał tej nocy sporo zakłóceń — noise floor −98 do −111.</figcaption>
       </figure>
     </div>
 
     <div class="stats">
-      <div class="stat"><div class="num">572</div><div class="lab">wiadomości<br>00:04–23:07</div></div>
-      <div class="stat"><div class="num">101</div><div class="lab">nadawców<br>w ciągu dnia</div></div>
-      <div class="stat"><div class="num">187</div><div class="lab">wiadomości w szczycie<br>12:00–15:00</div></div>
-      <div class="stat"><div class="num">129</div><div class="lab">wiadomości najaktywniejszego<br>RED-01 SOLAR-YAGI</div></div>
-    </div>
-    <div class="peak">
-      <div class="peak-head"><b>Ruch skupił się w południe</b><span>12:00–15:00 · 187 z 572 · 33% dnia</span></div>
-      <div class="peak-bar" role="img" aria-label="187 z 572 wiadomości, czyli 33 procent, pojawiło się między 12:00 a 15:00">
-        <div class="hot"></div><div class="rest"></div>
-      </div>
-      <p class="peak-note">Największy ruch był w południe: między 12:00 a 15:00 pojawiło się 187 wiadomości — ponad jedna trzecia całego dnia. To wtedy toczyła się debata o regionach i lot do Tromsø. Wieczorem, po 19:00, kanał znów wyraźnie ożył — głównie za sprawą dyskusji o raporcie dobowym i propagacji z Helu, a po 21:20 ruch stopniowo cichł.</p>
+      <div class="stat"><div class="num">15</div><div class="lab">wiadomości<br>00:09–01:52</div></div>
+      <div class="stat"><div class="num">10</div><div class="lab">nadawców<br>w ciągu nocy</div></div>
+      <div class="stat"><div class="num">3</div><div class="lab">główne wątki<br>Hel · Kolbuszowa Astro · SAMCZE</div></div>
+      <div class="stat"><div class="num">3</div><div class="lab">wiadomości najaktywniejszych<br>ArchEnemy_GDA i SAMCZE</div></div>
     </div>
   </header>
 
@@ -325,11 +334,8 @@
       </div>
       <nav class="topics" aria-label="Tematy dnia">
         <a href="#hel">Hel</a>
-        <a href="#regiony">Regiony</a>
-        <a href="#tromso">Tromsø</a>
-        <a href="#snieg">Śnieg</a>
-        <a href="#markowcowa">Markowcowa</a>
-        <a href="#wieczor">Wieczór</a>
+        <a href="#kolbuszowa">Kolbuszowa Astro</a>
+        <a href="#samcze">SAMCZE</a>
         <a href="#os-czasu">Oś czasu</a>
       </nav>
     </div>
@@ -338,225 +344,120 @@
   <!-- ===== krótka wersja ===== -->
   <div id="shortView">
     <ul class="short-list">
-      <li><h3>Nowy repeater na Helu</h3><p>RED-01 SOLAR-YAGI, GWE_RUM_G4, ❌GDA 0️⃣0️⃣7️⃣, ArchEnemy_GDA i inni raportowali zasięgi; HEL_RPT działa na próbę i może zniknąć, a wieczorem ArchEnemy_GDA wyjaśnił zagadkę rzekomego bezpośredniego odbioru w Pruszczu.</p></li>
-      <li><h3>Regiony MeshCore</h3><p>RED-01 SOLAR-YAGI przeciw regionom, CCH DiVeR 🏠 i CG_medzik za; debata bez konsensusu, w tle problem nadajnika CG Strzemyka.</p></li>
-      <li><h3>Lot do Tromsø</h3><p>WU_Xiao☠️ nadawał z pokładu LO491; słyszeli go m.in. Smerfetka Gtc 🇵🇱, 🇵🇱FX i CG_medzik.</p></li>
-      <li><h3>Śnieg i śliskie drogi</h3><p>Raporty m.in. z Rzeszowa, Lublina, Chełma, Mielca, Tczewa i Trójmiasta; wieczorem PL-KGR-LIP²🚶‍♂️🛻 donosił o ok. 10 cm śniegu pod Gorlicami, a igor-GND🐳 o lodowisku na drodze Żuławki–Mikoszewo.</p></li>
-      <li><h3>Gęstość RPT i Markowcowa</h3><p>⚓koszmar-ny, GWE_RUM_G4, RED-01 SOLAR-YAGI, CCH DiVeR 🏠 i ArchEnemy_GDA dyskutowali o strategicznych węzłach i zgodzie miasta; GKW_SP2BRO podpowiedział argument łączności kryzysowej dla mieszkańców.</p></li>
-      <li><h3>Raport dobowy</h3><p>SQ2MTG T-Deck ogłosił stronę raportu; RED-01 SOLAR-YAGI, ❌GDA 0️⃣0️⃣7️⃣ i GKW_SP2BRO chwalili pomysł, żartując też z drobnych przekręceń AI.</p></li>
-      <li><h3>Testy zasięgu wieczorem</h3><p>🫪KrissW🫪 odebrano m.in. w Lublinie, Przemyślu i Zamościu; test Woyta dotarł przez 21 hopów, a AdiS 🪶 aż 28 hopów do Zamościa (SP8JAC).</p></li>
-      <li><h3>Późny wieczór</h3><p>igor-GND🐳 podejrzewał, że Hel „umarł”, RED-01 SOLAR-YAGI tłumaczył to wyczerpanym airtime'em; dyskutowano o antenach ATK10/ATK20, a testy GKW_SP2BRO z Home Assistant odbierano m.in. w Ostródzie (5 hopów), Rumii i Pucku (6 hopów).</p></li>
+      <li><h3>Hel i zakłócenia</h3><p>ArchEnemy_GDA podał ustawienia węzła na Helu (dutycycle 50%, adv flood co 45 h, adv 0h co 120 min) i poziom szumów −98 do −111; CG_medzik dopytywał o sprzęt, a ArchEnemy_GDA wyjaśnił: Xiao NRF i dookólna antena 5,8 dBi (80 cm) bez filtra.</p></li>
+      <li><h3>Test widoczności Kolbuszowa Astro</h3><p>Potwierdzili #redbox# (Rzeszów, 3 hopy), SN3AK_CLIENT01 (Kraków) i PL-KT-BŁONIE; TasmanskyTAZ zgłosił 14 hopów.</p></li>
+      <li><h3>SAMCZE</h3><p>Przywitał się o 01:03; Wojtek Zalesie Górne odebrał go przez 12 hopów i pytał o położenie, SAMCZE odpowiadał o 3 hopach oraz węzłach Paprotka, WZ Bieniewo i nieznanym.</p></li>
+      <li><h3>Dobrej nocy</h3><p>RumburaCk² życzył OM0AJA - Jozef🏡☀️ odpoczynku i dobrej nocy.</p></li>
     </ul>
   </div>
 
   <!-- ===== rozwinięta ===== -->
   <div id="longView">
-
     <section class="topic" id="hel">
       <div class="topic-head">
         <div class="topic-no amber">01</div>
         <div>
-          <h2>Nowy repeater na Helu — temat dnia</h2>
-          <div class="topic-sub">od 9:44 · wątek wracał po południu i wieczorem · instalacja próbna</div>
+          <h2>Hel: ustawienia i zakłócenia</h2>
+          <div class="topic-sub">00:09–00:17</div>
         </div>
       </div>
       <div class="topic-body">
         <div class="prose">
-          <p>Zaczęło się o 9:44, gdy RED-01 SOLAR-YAGI ogłosił, że omawiany dzień wcześniej RPT na Helu już działa. Sam słyszał go na Żabiance przy sygnale ok. −11 (pomagała antena kierunkowa), a potem raportował odbiór m.in. w Gdańsku bezpośrednio z odbicia (−9), w Sopocie (−7,5) i Oliwie. GWE_RUM_G4 doniósł, że z Rumi Hel łączy się przez Białą Rzekę (7 hopów), a ❌GDA 0️⃣0️⃣7️⃣ odebrał go bezpośrednio w Rekcinie. GKS-Ravek-WK-Bot🤖 i igor-GND🐳 pytali, kto go postawił i na jakiej wysokości — właściciel pozostał nieznany, GKW_Granda tylko zgadywał, że to pomysł Artura. O 11:58 ArchEnemy_GDA ostudził entuzjazm: HEL_RPT działa na próbę, w miejscu dostępnym dla każdego, więc może zniknąć w każdej chwili.</p>
-          <p>Po południu wątek wrócił: 🍉4R8U5_SenseCAP zauważył, że Adam_HF2AR doleciał do niego na Przymorze właśnie przez Hel — nowa ścieżka. RED-01 SOLAR-YAGI ocenił, że Hel „kosi” od Pucka po Elbląg dzięki brakowi przeszkód terenowych, usprawnia komunikację z Gdynią i odciąża ELB. igor-GND🐳 zaproponował, że przydałby się jeszcze węzeł na Wysoczyźnie Elbląskiej od strony Zalewu. GWE_RUM_G4 zastrzegł, że wszystko zależy od tego, czy Hel zostanie na stałe, a GKW_SP2BRO przypomniał wczorajszy pomysł instalacji przy Fokarium.</p>
-          <p>Wieczorem (19:57–20:54) RED-01 SOLAR-YAGI i ❌GDA 0️⃣0️⃣7️⃣ spierali się o propagację: dlaczego Szymbark (ok. 250 m n.p.m.) nie widzi Helu bezpośrednio, a nisko położony Pruszcz rzekomo tak. RED-01 tłumaczył rolę lasu, który silnie tłumi 868 MHz, i ukształtowania terenu; ArchEnemy_GDA doprecyzował, że Hel stoi nisko, ok. 30 m n.p.m., z anteną dookólną 5,8 dBi. Zagadkę rozwiązał sam ArchEnemy_GDA o 20:27: rzekomy bezpośredni odbiór w Pruszczu pochodził z czasu, gdy o północy konfigurował tam urządzenie HEL_RPT — leżało wtedy na podłodze na osiedlu Wschód, a w Pruszczu nadal nie ma żadnego RPT. Na koniec RED-01 SOLAR-YAGI radził wydłużyć interwał advertów Helu i zastanawiał się nad jego airtime'em; ostatni advert ❌GDA 0️⃣0️⃣7️⃣ widział o 11:41, RED-01 o 13:12.</p>
-          <div class="who-chips">
-            <span>RED-01 SOLAR-YAGI</span><span>GWE_RUM_G4</span><span>ArchEnemy_GDA</span>
-            <span>igor-GND🐳</span><span>🍉4R8U5_SenseCAP</span><span>❌GDA 0️⃣0️⃣7️⃣</span>
-          </div>
+          <p>ArchEnemy_GDA doprecyzował konfigurację węzła na Helu: domyślny dutycycle 50%, adv flood co 45 godzin i adv 0h co 120 minut. Dodał, że węzeł łapie sporo zakłóceń — noise floor waha się między −98 a −111. CG_medzik pytał, na czym to stoi (companion czy repeater i jakie „flaki”), zauważając, że dobra antena zbiera więcej śmieci. ArchEnemy_GDA odpowiedział, że w środku jest Xiao NRF, a antena to dookólna 5,8 dBi o długości 80 cm, bez filtra.</p>
+          <div class="who-chips"><span>ArchEnemy_GDA</span><span>CG_medzik</span></div>
         </div>
         <aside class="callout">
-          <h4>Raporty odbioru</h4>
+          <h4>Ustawienia węzła na Helu</h4>
           <ul>
-            <li>Żabianka: ok. −11 (antena kierunkowa)</li>
-            <li>Gdańsk: −9, bezpośrednio z odbicia</li>
-            <li>Sopot: −7,5 · także Oliwa</li>
-            <li>Hel: ok. 30 m n.p.m., antena dookólna 5,8 dBi</li>
-            <li>Rumia: przez Białą Rzekę, 7 hopów</li>
-            <li>Rekcin: odbiór bezpośredni</li>
+            <li>Dutycycle: 50% (domyślny)</li>
+            <li>Adv flood: co 45 godzin</li>
+            <li>Adv 0h: co 120 minut</li>
+            <li>Noise floor: −98 do −111</li>
+            <li>Sprzęt: Xiao NRF, antena dookólna 5,8 dBi (80 cm), bez filtra</li>
           </ul>
         </aside>
       </div>
     </section>
 
-    <section class="topic" id="regiony">
+    <section class="topic" id="kolbuszowa">
       <div class="topic-head">
         <div class="topic-no">02</div>
         <div>
-          <h2>Regiony MeshCore — najdłuższa debata</h2>
-          <div class="topic-sub">13:11–14:57 · bez konsensusu</div>
+          <h2>Test widoczności Kolbuszowa Astro</h2>
+          <div class="topic-sub">00:31–00:42</div>
         </div>
       </div>
       <div class="topic-body">
         <div class="prose">
-          <p>Zaczęło się niewinnie: Gwe_koleczkowo_2 pytał, jaki region obowiązuje i czy są ograniczenia regionalne. RED-01 SOLAR-YAGI odpowiedział wprost, żeby regiony olać, bo wiele RPT i tak ich nie ma ustawionych. Przeciwnego zdania byli CCH DiVeR 🏠 i CG_medzik: regiony są potrzebne, żeby lokalny ruch zostawał lokalnie i boty nie zalewały sieci; CG_medzik dodał, że potrzebna jest też ambitna opieka nad własnymi RPT, inaczej „snują się bajki”. SP2GTI-M5 (RPT włączony od 15 dni) dopytywał o podstawy — czy wiadomość z Gdańska do Poznania dojdzie przy ustawionym regionie. RED-01 tłumaczył różnicę między przekazywaniem pakietu dalej a lokalnym rozgłoszeniem: flood i tak przechodzi przez wszystkie RPT, a region decyduje głównie o tym, który węzeł nada go lokalnie. BlueBitHomev4 pytał, czy sama liczba hopów nie ogranicza zasięgu i jaki region ustawić dla Koleczkowa — konkretnej odpowiedzi nie dostał, tylko link do opisu regionów: <a href="https://diver.net.pl/meshcore-regiony">diver.net.pl/meshcore-regiony</a>.</p>
-          <p>W tle pojawił się wątek CG Strzemyka: GKW_Granda domagał się zrobienia z nim porządku, bo „sieje jak nawiedzony”, a CG_medzik nazwał go szkodnikiem wysyłającym tylko adverty, który jest wycinany blokadą. RED-01 dodał, że ktoś skompilował własny soft i nadaje co 2 minuty. Debata skończyła się bez konsensusu — CG_medzik podsumował, że właśnie po to jest dyskusja i promowanie dobrych rozwiązań, a RED-01, że najpierw trzeba zbudować sieć, bo do poprawy jest dużo.</p>
-          <div class="who-chips">
-            <span>RED-01 SOLAR-YAGI</span><span>CG_medzik</span><span>CCH DiVeR 🏠</span>
-            <span>BlueBitHomev4</span><span>SP2GTI-M5</span><span>Gwe_koleczkowo_2</span>
-          </div>
+          <p>Kolbuszowa Astro poprosił o potwierdzenie widoczności. TasmanskyTAZ zgłosił odbiór przez 14 hopów, #redbox# potwierdził z Rzeszowa przez 3 hopy, SN3AK_CLIENT01 z Krakowa, a PL-KT-BŁONIE również potwierdził odbiór.</p>
+          <div class="who-chips"><span>Kolbuszowa Astro</span><span>TasmanskyTAZ</span><span>#redbox#</span><span>SN3AK_CLIENT01</span><span>PL-KT-BŁONIE</span></div>
         </div>
         <aside class="callout teal">
-          <h4>Dwa obozy</h4>
-          <p><b>„Olać regiony”</b> — wiele RPT i tak ich nie ma; najpierw zbudować sieć.<br><br>
-          <b>„Regiony są potrzebne”</b> — lokalny ruch ma zostawać lokalnie, a boty nie mogą zalewać sieci.</p>
+          <h4>Potwierdzenia odbioru</h4>
+          <ul>
+            <li>TasmanskyTAZ: 14 hopów</li>
+            <li>#redbox# (Rzeszów): 3 hopy</li>
+            <li>SN3AK_CLIENT01 (Kraków)</li>
+            <li>PL-KT-BŁONIE</li>
+          </ul>
         </aside>
       </div>
     </section>
 
-    <section class="topic" id="tromso">
+    <section class="topic" id="samcze">
       <div class="topic-head">
         <div class="topic-no">03</div>
         <div>
-          <h2>Lot do Tromsø</h2>
-          <div class="topic-sub">12:10–12:27 · LO491 · ok. 38 000 stóp</div>
+          <h2>SAMCZE i Wojtek Zalesie Górne</h2>
+          <div class="topic-sub">01:03–01:52</div>
         </div>
       </div>
       <div class="topic-body">
         <div class="prose">
-          <p>WU_Xiao☠️ nadawał z pokładu samolotu LO491 na wysokości ok. 38 000 stóp. Słyszeli go m.in. w Tczewie (Smerfetka Gtc 🇵🇱), Gdyni (🇵🇱FX) i Grudziądzu (CG_medzik — tylko 1 hop). Sam widział ok. 17 nieznanych RPT, a ⚓koszmar-ny potwierdził lot na swoim odbiorniku ADS-B. Były żarty o pakowaniu prezentów u Mikołaja, a WU_Xiao☠️ zapowiedział, że wieczorem spróbuje nadać już z Tromsø — do 23:07 takiej próby na kanale nie było widać.</p>
-          <div class="who-chips">
-            <span>WU_Xiao☠️</span><span>CG_medzik</span><span>⚓koszmar-ny</span>
-            <span>Smerfetka Gtc 🇵🇱</span><span>🇵🇱FX</span>
-          </div>
+          <p>SAMCZE przywitał się o 01:03. Wojtek Zalesie Górne odpowiedział, że odbiera go przez 12 hopów, i zapytał o położenie. SAMCZE napisał, że u niego są 3 hopy, a na koniec wymienił węzły Paprotka, WZ Bieniewo i nieznany.</p>
+          <div class="who-chips"><span>SAMCZE</span><span>Wojtek Zalesie Górne</span></div>
         </div>
         <aside class="callout teal">
-          <h4>Z pokładu</h4>
-          <p>Ok. 17 nieznanych RPT widzianych z samolotu; odbiór potwierdzony w Tczewie, Gdyni i Grudziądzu (1 hop).</p>
-        </aside>
-      </div>
-    </section>
-
-    <section class="topic" id="snieg">
-      <div class="topic-head">
-        <div class="topic-no">04</div>
-        <div>
-          <h2>Śnieg i śliskie drogi</h2>
-          <div class="topic-sub">od północy do 21:05</div>
-        </div>
-      </div>
-      <div class="topic-body">
-        <div class="prose">
-          <p>Śnieg przewijał się od północy (🍉4R8U5_SenseCAP: pierwszy śnieg jego RPT; ArchEnemy_GDA: śnieg lepszy od deszczu dla RPT) przez cały ranek. Raporty napływały z Rzeszowa (PL-RZ-KENAJ®️, PL-RZ--MORGOWA🇵🇱), Lublina, Chełma, Mielca (MichaelC7: biało i ślisko), Tczewa i Trójmiasta. ash TC1 🐵 pytał o sytuację na obwodnicy Trójmiasta, ale jasnej odpowiedzi nie było. White_Wolf_GDN wrzucił zdjęcie: <a href="https://ibb.co/4gdV623f">ibb.co/4gdV623f</a>.</p>
-          <p>Wieczorem PL-KGR-LIP²🚶‍♂️🛻 raportował spod Gorlic ok. 10 cm śniegu, bardzo śliskie drogi i −2°C; SVT zapowiedział jazdę w tamte okolice rano. Wcześniej wojciech555👽 i PL-KGR-LIP²🚶‍♂️🛻 potwierdzili łączność Kraków–okolice Gorlic w 4 hopach. RED-01 SOLAR-YAGI ostrzegał przed zamrożoną szklanką na ulicach, a igor-GND🐳 o 21:05 nazwał drogę powiatową Żuławki–Mikoszewo lodowiskiem, którego nikt nie posypał; SP2...Pszczółki dodał, że główne drogi są przejezdne, choć sam zakopał się pod Biedronką.</p>
-          <div class="who-chips">
-            <span>🍉4R8U5_SenseCAP</span><span>ArchEnemy_GDA</span><span>PL-RZ-KENAJ®️</span>
-            <span>MichaelC7</span><span>ash TC1 🐵</span><span>White_Wolf_GDN</span><span>PL-KGR-LIP²🚶‍♂️🛻</span><span>igor-GND🐳</span>
-          </div>
-        </div>
-        <aside class="callout">
-          <h4>Skąd raportowano</h4>
-          <p>Gdańsk i Gdynia, Tczew, Rzeszów, Lublin, Chełm i Mielec (tam: biało i ślisko). Wieczorem pod Gorlicami ok. 10 cm śniegu, bardzo śliskie drogi i −2°C; droga Żuławki–Mikoszewo to lodowisko.</p>
-        </aside>
-      </div>
-    </section>
-
-    <section class="topic" id="markowcowa">
-      <div class="topic-head">
-        <div class="topic-no">05</div>
-        <div>
-          <h2>Gęstość RPT i Markowcowa</h2>
-          <div class="topic-sub">17:40–19:48 · bez rozstrzygnięcia</div>
-        </div>
-      </div>
-      <div class="topic-body">
-        <div class="prose">
-          <p>⚓koszmar-ny zapytał, jaki jest problem z dużą ilością RPT. GWE_RUM_G4: żaden, o ile można liczyć na cudzy, stale działający węzeł widoczny przez companion. RED-01 SOLAR-YAGI był sceptyczny wobec stawiania RPT co kilometr, gdy sąsiada widać na +10 dB — najpierw trzeba wycisnąć, co się da z companiona, a dopiero potem stawiać RPT. Rozmawiano o Białej Rzece, która „robi tu robotę”, i o tym, że gdyby padła, przejmie ją Kriss. RED-01 rzucił, że Białą Rzekę dałby na Markowcową w Rumii i wtedy RPT GWE_RUM_G4 byłby zbędny — „albo jeden porządny strategiczny, albo syf i zawalona sieć”. GWE_RUM_G4 odbił piłkę: kto niby ma ten RPT na Markowcowej postawić? ⚓koszmar-ny: tajniacko albo dogadać się z miastem, trzeba by napisać pismo. RED-01 ostrzegał, że instalację na wieży bez zgody zdejmą wandale albo służby, CCH DiVeR 🏠 radził się dogadać, a ArchEnemy_GDA zamknął temat: urzędnicy unikają problemów i na pisemną zgodę bez znajomości by nie liczył. ⚓koszmar-ny dodał, że na miejscu wisi kamera, więc byłoby bezpiecznie, ale RED-01 wątpił, czy obejmuje ona właściwy fragment; ostatecznie ⚓koszmar-ny uznał, że z miastem nie ma sensu walczyć, bo jest oporne na wszystko. Wieczorem GKW_SP2BRO podpowiedział inny tor rozmów z urzędem: mówić o darmowej łączności kryzysowej dla mieszkańców, bez ingerencji w miejską strukturę — „jeszcze się dorzucą”.</p>
-          <div class="who-chips">
-            <span>GWE_RUM_G4</span><span>⚓koszmar-ny</span><span>RED-01 SOLAR-YAGI</span>
-            <span>ArchEnemy_GDA</span><span>CCH DiVeR 🏠</span><span>GKW_SP2BRO</span>
-          </div>
-        </div>
-        <aside class="callout">
-          <h4>Punkt sporny</h4>
-          <p>Jeden porządny, strategiczny RPT czy gęsta sieć mniejszych? I czy miasto Rumia zgodzi się na instalację na Markowcowej — zdania sceptyczne, choć argument darmowej łączności kryzysowej dla mieszkańców mógłby pomóc.</p>
-        </aside>
-      </div>
-    </section>
-
-    <section class="topic" id="wieczor">
-      <div class="topic-head">
-        <div class="topic-no amber">06</div>
-        <div>
-          <h2>Wieczór: raport dobowy, testy zasięgu i kuchnia</h2>
-          <div class="topic-sub">18:45–23:07 · Lublin, Przemyśl, Zamość i 28 hopów</div>
-        </div>
-      </div>
-      <div class="topic-body">
-        <div class="prose">
-          <p>O 18:45 SQ2MTG T-Deck ogłosił na kanale raport dobowy #public pod adresem <a href="https://sq2mtg.github.io/mesh-raport/">sq2mtg.github.io/mesh-raport</a>, aktualizowany na bieżąco. ⚓koszmar-ny, 🍉4R8U5_SenseCAP, GDZA-Adam, ❌GDA 0️⃣0️⃣7️⃣ i GKW_SP2BRO zareagowali pozytywnie, a RED-01 SOLAR-YAGI pochwalił, jak sprawnie AI złożyło sprawozdanie dnia — choć żartował też z drobnych przekręceń, np. przypisania mu wyjazdu na badanie Helu. SQ2MTG T-Deck prosił o podawanie linku dalej, żeby nie spamować kanału, i potwierdził, że raport zbiera cały kanał, także południe Polski.</p>
-          <p>Potem 🫪KrissW🫪 wysłał pierwszą wiadomość z pytaniem, gdzie jest odbierany — potwierdzili m.in. Vrod (Lublin, Nowy Świat), JaroB🇵🇱WioTracker (Siedliszcze nad Wieprzem, 7 przeskoków), Niki (Przemyśl, 3 hopy), NodeSebaLTM1😐 (Tomaszów Lubelski), 🎴PARAF (T1000-E) i SP8JAC (Zamość, 4–5 hopów; PARAF radził zmianę ustawień na 2-byte). Test Woyta potwierdził Stefan LC z parametrami SNR 11,8 dB i RSSI −42 dBm po 21 hopach, a test AdiS 🪶 dotarł aż 28 hopów do Zamościa (SP8JAC).</p>
-          <p>Równolegle toczyła się rozmowa kulinarna: bigos PL-KGR-LIP²🚶‍♂️🛻, mielone bez soli RED-01 SOLAR-YAGI (z krupniczkiem „o smaku cappuccino”), kimchi ❌GDA 0️⃣0️⃣7️⃣ robione po 10 kg oraz spór, czy mięso można dosolić na końcu. 🤡CG-wir0ss żartował, że RED-01 każdego dnia „przejmuje publica”, na co ten odpowiadał, że chlewu nie robi i rozmowy idą na poziomie.</p>
-          <p>SP2...Pszczółki poszedł pieszo na najwyższy punkt w okolicy Ułkowego, skąd widział 11 RPT na ThinkNode M1, w tym nowy GKW_LAS_RYJEWSKI; BlueBitHomev4 zaoferował mu gotowy soft na ThinkNode M1, a SP2...Pszczółki wracał do domu zmarznięty od wiatru. BlueBitHomev4 zauważył jednak, że ma advert SP2...Pszczółki, ale wiadomości chyba do niego nie dochodzą; ©eza® doniósł z kolei, że na śliskim zaliczył bolesny upadek.</p>
-          <p>Późnym wieczorem igor-GND🐳, będąc na plaży w Jantarze, podejrzewał, że Hel „umarł”, bo się nie odzywał, choć światła na półwyspie widział. RED-01 SOLAR-YAGI wyjaśnił, że Hel wyczerpał airtime i dlatego chwilowo milczy, a ⚓koszmar-ny zauważył, że na JoMesh widać, jak Hel odbija pakiety — choć nie wszystko leci za każdym razem tą samą drogą. igor-GND🐳 zaproponował montaż na Helu anteny ATK20; RED-01 ostrzegał przed wąską wiązką (3-elementowa ma już ok. 45°), a igor-GND🐳 odpowiadał, że jego ATK10 w GND Jantar daje ok. 30° na znaczne odległości i właśnie bezpośrednio odebrał SP2...Pszczółki. SP2...Pszczółki rozważał dobre miejsce na RPT u znajomego na górce, ale bez zgody właściciela najwyższego domu w okolicy się nie obejdzie; igor-GND🐳 dodał, że przy takich miejscach trzeba też mieć czas podjechać na aktualizacje.</p>
-          <p>Na koniec GKW_SP2BRO dwukrotnie testował wysyłkę z Home Assistant (22:39 i 23:04) — Maniek_Ostroda_PL odbierał go w Ostródzie przez 5 hopów, ⚓koszmar-ny w Rumii przez 6 hopów, a GPU_LC86 w Pucku też przez 6 hopów. BlueBitHomev4 potwierdził, że też ma sprzęgnięte HA z MeshCore. P1ac3k przywitał się z ⚓koszmar-ny (5 hopów, zwrotnie 12), a GA_RUSTI_⚓ zajrzał kontrolnie sprawdzić obecność.</p>
-          <div class="who-chips">
-            <span>SQ2MTG T-Deck</span><span>🫪KrissW🫪</span><span>Vrod</span><span>igor-GND🐳</span><span>GKW_SP2BRO</span>
-            <span>JaroB🇵🇱WioTracker</span><span>Stefan LC</span><span>SP8JAC</span><span>AdiS 🪶</span><span>SP2...Pszczółki</span>
-          </div>
-        </div>
-        <aside class="callout teal">
-          <h4>Testy zasięgu</h4>
+          <h4>Hopy i węzły</h4>
           <ul>
-            <li>🫪KrissW🫪 odebrany w Lublinie, Przemyślu i Zamościu</li>
-            <li>Siedliszcze nad Wieprzem: po 7 przeskokach</li>
-            <li>Test Woyta: SNR 11,8 dB, RSSI −42 dBm, 21 hopów</li>
-            <li>Test AdiS 🪶: 28 hopów do Zamościa</li>
-            <li>Home Assistant GKW_SP2BRO: Ostróda 5 hopów, Rumia i Puck po 6 hopów</li>
+            <li>Wojtek Zalesie Górne odbierał SAMCZE przez 12 hopów</li>
+            <li>U SAMCZE: 3 hopy</li>
+            <li>Węzły: Paprotka, WZ Bieniewo i nieznany</li>
           </ul>
         </aside>
       </div>
     </section>
 
     <section class="timeline" id="os-czasu">
-      <h2>Oś czasu dnia</h2>
+      <h2>Oś czasu nocy</h2>
       <ul class="tl">
-        <li><time>00:04</time><span class="dot"></span><p><b>Pierwsze wiadomości dnia</b> <span>— nocne rozmowy i pierwsze raporty o śniegu.</span></p></li>
-        <li class="hot"><time>09:44</time><span class="dot"></span><p><b>HEL_RPT działa</b> <span>— RED-01 SOLAR-YAGI ogłasza uruchomienie repeatera na Helu.</span></p></li>
-        <li><time>11:58</time><span class="dot"></span><p><b>Instalacja próbna</b> <span>— ArchEnemy_GDA: Hel może zniknąć w każdej chwili.</span></p></li>
-        <li class="hot"><time>12:10</time><span class="dot"></span><p><b>Nadawanie z LO491</b> <span>— WU_Xiao☠️ z pokładu samolotu do Tromsø, ok. 38 000 stóp.</span></p></li>
-        <li class="hot"><time>13:11</time><span class="dot"></span><p><b>Debata o regionach</b> <span>— prawie dwie godziny sporu, bez konsensusu (do 14:57).</span></p></li>
-        <li><time>17:40</time><span class="dot"></span><p><b>Gęstość RPT i Markowcowa</b> <span>— czy stawiać węzeł w Rumii i czy miasto się zgodzi (do 19:48).</span></p></li>
-        <li class="hot"><time>18:45</time><span class="dot"></span><p><b>Raport dobowy i testy zasięgu</b> <span>— SQ2MTG T-Deck ogłasza stronę raportu; 🫪KrissW🫪 odebrany m.in. w Lublinie, Przemyślu i Zamościu, test Woyta przez 21 hopów, AdiS 🪶 przez 28.</span></p></li>
-        <li class="hot"><time>20:27</time><span class="dot"></span><p><b>Zagadka Pruszcza wyjaśniona</b> <span>— ArchEnemy_GDA: rzekomy odbiór Helu pochodził z konfiguracji urządzenia o północy.</span></p></li>
-        <li><time>21:05</time><span class="dot"></span><p><b>Lodowisko Żuławki–Mikoszewo</b> <span>— igor-GND🐳 ostrzega przed nieposypaną drogą powiatową.</span></p></li>
-        <li><time>22:39</time><span class="dot"></span><p><b>Testy z Home Assistant</b> <span>— GKW_SP2BRO odbierany w Ostródzie (5 hopów), Rumii i Pucku (po 6 hopów); powtórka o 23:04.</span></p></li>
-        <li><time>23:07</time><span class="dot"></span><p><b>Koniec zakresu tego podsumowania</b> <span>— 572 wiadomości, 101 nadawców. Ostatnia aktualizacja: 23:47.</span></p></li>
+        <li class="hot"><time>00:09</time><span class="dot"></span><p><b>Hel: ustawienia i zakłócenia</b> <span>— ArchEnemy_GDA o konfiguracji węzła, CG_medzik dopytuje o sprzęt (do 00:17).</span></p></li>
+        <li><time>00:21</time><span class="dot"></span><p><b>Dobrej nocy</b> <span>— RumburaCk² życzy OM0AJA - Jozef🏡☀️ odpoczynku i dobrej nocy.</span></p></li>
+        <li class="hot"><time>00:31</time><span class="dot"></span><p><b>Test widoczności Kolbuszowa Astro</b> <span>— potwierdzenia m.in. z Rzeszowa (3 hopy) i Krakowa; TasmanskyTAZ zgłasza 14 hopów (do 00:42).</span></p></li>
+        <li class="hot"><time>01:03</time><span class="dot"></span><p><b>SAMCZE się wita</b> <span>— Wojtek Zalesie Górne odbiera go przez 12 hopów i pyta o położenie.</span></p></li>
+        <li><time>01:52</time><span class="dot"></span><p><b>Koniec zakresu tego podsumowania</b> <span>— 15 wiadomości, 10 nadawców. Ostatnia aktualizacja: 02:17.</span></p></li>
       </ul>
     </section>
 
     <div class="two-col">
       <section class="card">
         <h2>Wątki poboczne</h2>
-        <p class="sub">Mniejsze rozmowy, które przewijały się między głównymi tematami.</p>
+        <p class="sub">Poza trzema głównymi wątkami noc przyniosła jedną krótką wymianę uprzejmości.</p>
         <ul class="side-list">
-          <li>W nocy Smerfetka Gtc 🇵🇱, Luk_GD_T-Echo 🇵🇱 i 🇵🇱ELB_xiao_Michal rozmawiali o pracy w handlu, grypie żołądkowej i 70. urodzinach teściowej.</li>
-          <li>Rano OM0AJA - Jozef🏡☀️ (Słowak) i 👾MeshCorian👾 gadali o morsowaniu w mauzerze z wodą i lodem.</li>
-          <li>🇵🇱FX raportował „oprogramowanie 19 i 13 sąsiadów”, ale na pytania CG_medzika o nowy firmware nie chciał komentować.</li>
-          <li>⚓koszmar-ny pytał o maszt VHF w Chwaszczynie i możliwość wstawienia tam MeshCore — bez odpowiedzi.</li>
-          <li>RED-01 SOLAR-YAGI zgłaszał też, że przestały mu wychodzić wiadomości prywatne (PW), choć do Gdyni łączność działała, oraz prosił operatora GDN PIAST o dodanie lokalizacji.</li>
+          <li>RumburaCk² o 00:21 życzył OM0AJA - Jozef🏡☀️ odpoczynku i dobrej nocy.</li>
         </ul>
       </section>
 
       <section class="card">
         <h2>Najaktywniejsi</h2>
-        <p class="sub">Liczba wiadomości w zakresie 00:04–23:07.</p>
+        <p class="sub">Liczba wiadomości w zakresie 00:09–01:52.</p>
         <div class="bars">
-          <div class="bar-row"><div class="bar-lab"><b>RED-01 SOLAR-YAGI</b><span>129</span></div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div>
-          <div class="bar-row"><div class="bar-lab"><b>CG_medzik</b><span>30</span></div><div class="bar-track"><div class="bar-fill" style="width:23.3%"></div></div></div>
-          <div class="bar-row"><div class="bar-lab"><b>WU_Xiao☠️</b><span>27</span></div><div class="bar-track"><div class="bar-fill" style="width:20.9%"></div></div></div>
-          <div class="bar-row"><div class="bar-lab"><b>⚓koszmar-ny</b><span>25</span></div><div class="bar-track"><div class="bar-fill" style="width:19.4%"></div></div></div>
-          <div class="bar-row"><div class="bar-lab"><b>GWE_RUM_G4</b><span>21</span></div><div class="bar-track"><div class="bar-fill" style="width:16.3%"></div></div></div>
-          <div class="bar-row"><div class="bar-lab"><b>❌GDA 0️⃣0️⃣7️⃣</b><span>21</span></div><div class="bar-track"><div class="bar-fill" style="width:16.3%"></div></div></div>
-          <div class="bar-row"><div class="bar-lab"><b>PL-KGR-LIP²🚶‍♂️🛻</b><span>20</span></div><div class="bar-track"><div class="bar-fill" style="width:15.5%"></div></div></div>
-          <div class="bar-row"><div class="bar-lab"><b>CCH DiVeR 🏠</b><span>18</span></div><div class="bar-track"><div class="bar-fill" style="width:14%"></div></div></div>
+          <div class="bar-row"><div class="bar-lab"><b>ArchEnemy_GDA</b><span>3</span></div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div>
+          <div class="bar-row"><div class="bar-lab"><b>SAMCZE</b><span>3</span></div><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div>
+          <div class="bar-row"><div class="bar-lab"><b>CG_medzik</b><span>2</span></div><div class="bar-track"><div class="bar-fill" style="width:66.7%"></div></div></div>
+          <div class="bar-row"><div class="bar-lab"><b>Pozostali nadawcy</b><span>po 1</span></div><div class="bar-track"><div class="bar-fill" style="width:33.3%"></div></div></div>
         </div>
-        <p class="sub" style="margin:18px 0 0">Sam RED-01 SOLAR-YAGI napisał ponad jedną piątą wszystkich wiadomości dnia i był obecny w każdym głównym wątku.</p>
+        <p class="sub" style="margin:18px 0 0">ArchEnemy_GDA (3 wiadomości), SAMCZE (3), CG_medzik (2); pozostali nadawcy po jednej wiadomości.</p>
       </section>
     </div>
   </div>
@@ -573,14 +474,13 @@
        same na podstawie kart i atrybutu data-messages. -->
   <section id="archiveView" role="tabpanel" aria-labelledby="tabArchive">
     <div class="archive-head">
-      <div class="meta-row"><span>Archiwum · kanał Public · JoMesh</span></div>
       <h2>Archiwum <span class="accent">raportów dziennych</span></h2>
       <p class="archive-lede">Każdy dzień na kanale trafia tu jako osobny zapis — z liczbą wiadomości i nadawców oraz głównymi tematami, pogrupowany miesiącami. Najnowszy dzień jest też w zakładce „Raport dnia” w pełnej wersji.</p>
     </div>
 
     <div class="archive-stats">
-      <div class="stat"><div class="num" id="statDays">1</div><div class="lab">dni<br>w archiwum</div></div>
-      <div class="stat"><div class="num" id="statMessages">572</div><div class="lab">wiadomości<br>we wszystkich zapisach</div></div>
+      <div class="stat"><div class="num" id="statDays">2</div><div class="lab">dni<br>w archiwum</div></div>
+      <div class="stat"><div class="num" id="statMessages">587</div><div class="lab">wiadomości<br>we wszystkich zapisach</div></div>
       <div class="stat"><div class="num">12.12</div><div class="lab">pierwszy zapis<br>grudzień 2026</div></div>
     </div>
 
@@ -588,15 +488,63 @@
       <div class="archive-search">
         <input id="archiveSearch" type="search" placeholder="Szukaj: temat, osoba, data…" aria-label="Szukaj w archiwum" />
       </div>
-      <span class="archive-count" id="archiveResultCount">1 zapis</span>
+      <span class="archive-count" id="archiveResultCount">2 zapisy</span>
     </div>
 
     <section class="month-group" aria-label="Grudzień 2026">
       <div class="month-head">
         <h3>Grudzień 2026</h3>
-        <span class="month-count">1 dzień</span>
+        <span class="month-count">2 dni</span>
       </div>
       <div class="day-list">
+        <article class="day-card" id="dzien-2026-12-13" data-date="2026-12-13 13.12.2026 13 grudnia 2026 niedziela" data-messages="15">
+          <div class="date-tile" aria-hidden="true">
+            <div class="d">13</div>
+            <div class="m">gru</div>
+            <div class="wd">niedziela</div>
+          </div>
+          <div>
+            <div class="day-top">
+              <span class="badge-now">Najnowszy dzień</span>
+              <span class="day-meta">niedziela, 13 grudnia 2026 · 00:09–01:52 · ostatnia aktualizacja: 02:17 (Europe/Warsaw)</span>
+            </div>
+            <h3 class="day-title">Cicha noc: Hel, testy zasięgu i SAMCZE</h3>
+            <p class="day-summary">15 wiadomości, 00:09–01:52, 10 nadawców. Noc była cicha — ruch ograniczył się do kilku krótkich wątków technicznych i testów zasięgu.</p>
+            <div class="day-stats">
+              <div><b>15</b> wiadomości</div>
+              <div><b>10</b> nadawców</div>
+              <div>Najaktywniejsi: <b>ArchEnemy_GDA</b> i <b>SAMCZE</b> (po 3)</div>
+            </div>
+            <div class="day-actions">
+              <button class="btn-open js-open-report" type="button">Otwórz raport dnia →</button>
+            </div>
+            <div class="day-toggle" role="group" aria-label="Wersja zapisu z 13 grudnia 2026">
+              <button type="button" data-day-view="short" aria-pressed="true">Krótka</button>
+              <button type="button" data-day-view="long" aria-pressed="false">Rozwinięta</button>
+            </div>
+            <div class="day-panel" data-day-panel="short">
+              <ul>
+                <li><b>Hel i zakłócenia</b> — ArchEnemy_GDA podał ustawienia węzła na Helu (dutycycle 50%, adv flood co 45 h, adv 0h co 120 min) i poziom szumów −98 do −111; CG_medzik dopytywał o sprzęt, a ArchEnemy_GDA wyjaśnił: Xiao NRF i dookólna antena 5,8 dBi (80 cm) bez filtra.</li>
+                <li><b>Test widoczności Kolbuszowa Astro</b> — potwierdzili #redbox# (Rzeszów, 3 hopy), SN3AK_CLIENT01 (Kraków) i PL-KT-BŁONIE; TasmanskyTAZ zgłosił 14 hopów.</li>
+                <li><b>SAMCZE</b> — przywitał się o 01:03; Wojtek Zalesie Górne odebrał go przez 12 hopów i pytał o położenie, SAMCZE odpowiadał o 3 hopach oraz węzłach Paprotka, WZ Bieniewo i nieznanym.</li>
+                <li><b>Dobrej nocy</b> — RumburaCk² życzył OM0AJA - Jozef🏡☀️ odpoczynku i dobrej nocy.</li>
+              </ul>
+            </div>
+            <div class="day-panel" data-day-panel="long" hidden>
+              <p>15 wiadomości, 00:09–01:52, 10 nadawców. Noc była cicha — ruch ograniczył się do kilku krótkich wątków technicznych i testów zasięgu.</p>
+              <h4>1. Hel: ustawienia i zakłócenia (00:09–00:17)</h4>
+              <p>ArchEnemy_GDA doprecyzował konfigurację węzła na Helu: domyślny dutycycle 50%, adv flood co 45 godzin i adv 0h co 120 minut. Dodał, że węzeł łapie sporo zakłóceń — noise floor waha się między −98 a −111. CG_medzik pytał, na czym to stoi (companion czy repeater i jakie „flaki”), zauważając, że dobra antena zbiera więcej śmieci. ArchEnemy_GDA odpowiedział, że w środku jest Xiao NRF, a antena to dookólna 5,8 dBi o długości 80 cm, bez filtra.</p>
+              <h4>2. Test widoczności Kolbuszowa Astro (00:31–00:42)</h4>
+              <p>Kolbuszowa Astro poprosił o potwierdzenie widoczności. TasmanskyTAZ zgłosił odbiór przez 14 hopów, #redbox# potwierdził z Rzeszowa przez 3 hopy, SN3AK_CLIENT01 z Krakowa, a PL-KT-BŁONIE również potwierdził odbiór.</p>
+              <h4>3. SAMCZE i Wojtek Zalesie Górne (01:03–01:52)</h4>
+              <p>SAMCZE przywitał się o 01:03. Wojtek Zalesie Górne odpowiedział, że odbiera go przez 12 hopów, i zapytał o położenie. SAMCZE napisał, że u niego są 3 hopy, a na koniec wymienił węzły Paprotka, WZ Bieniewo i nieznany.</p>
+              <h4>Wątki poboczne</h4>
+              <p>RumburaCk² o 00:21 życzył OM0AJA - Jozef🏡☀️ odpoczynku i dobrej nocy.</p>
+              <h4>Najaktywniejsi</h4>
+              <p>ArchEnemy_GDA (3 wiadomości), SAMCZE (3), CG_medzik (2); pozostali nadawcy po jednej wiadomości.</p>
+            </div>
+          </div>
+        </article>
         <article class="day-card" id="dzien-2026-12-12" data-date="2026-12-12 12.12.2026 12 grudnia 2026 sobota" data-messages="572">
           <div class="date-tile" aria-hidden="true">
             <div class="d">12</div>
@@ -605,7 +553,6 @@
           </div>
           <div>
             <div class="day-top">
-              <span class="badge-now">Najnowszy dzień</span>
               <span class="day-meta">sobota, 12 grudnia 2026 · 00:04–23:07 · ostatnia aktualizacja: 23:47 (Europe/Warsaw)</span>
             </div>
             <h3 class="day-title">Nowy repeater na Helu i debata o regionach</h3>
@@ -616,11 +563,11 @@
               <div>Najaktywniejszy: <b>RED-01 SOLAR-YAGI</b> (129)</div>
               <div>Szczyt ruchu: <b>12:00–15:00</b> (187)</div>
             </div>
-            <div class="day-actions">
-              <button class="btn-open js-open-report" type="button">Otwórz raport dnia →</button>
+            <div class="day-toggle" role="group" aria-label="Wersja zapisu z 12 grudnia 2026">
+              <button type="button" data-day-view="short" aria-pressed="true">Krótka</button>
+              <button type="button" data-day-view="long" aria-pressed="false">Rozwinięta</button>
             </div>
-            <details class="day-topics">
-              <summary>Tematy dnia (8)</summary>
+            <div class="day-panel" data-day-panel="short">
               <ul>
                 <li><time>09:44</time> <b>Nowy repeater na Helu</b> — RED-01 SOLAR-YAGI, GWE_RUM_G4, ❌GDA 0️⃣0️⃣7️⃣, ArchEnemy_GDA i inni raportowali zasięgi; HEL_RPT działa na próbę i może zniknąć, a wieczorem ArchEnemy_GDA wyjaśnił zagadkę rzekomego bezpośredniego odbioru w Pruszczu.</li>
                 <li><time>13:11</time> <b>Regiony MeshCore</b> — RED-01 SOLAR-YAGI przeciw regionom, CCH DiVeR 🏠 i CG_medzik za; debata bez konsensusu, w tle problem nadajnika CG Strzemyka.</li>
@@ -631,7 +578,20 @@
                 <li><b>Testy zasięgu wieczorem</b> — 🫪KrissW🫪 odebrano m.in. w Lublinie, Przemyślu i Zamościu; test Woyta dotarł przez 21 hopów, a AdiS 🪶 aż 28 hopów do Zamościa (SP8JAC).</li>
                 <li><b>Późny wieczór</b> — igor-GND🐳 podejrzewał, że Hel „umarł”, RED-01 SOLAR-YAGI tłumaczył to wyczerpanym airtime'em; dyskutowano o antenach ATK10/ATK20, a testy GKW_SP2BRO z Home Assistant odbierano m.in. w Ostródzie (5 hopów), Rumii i Pucku (6 hopów).</li>
               </ul>
-            </details>
+            </div>
+            <div class="day-panel" data-day-panel="long" hidden>
+              <p>572 wiadomości od 101 nadawców, 00:04–23:07. Dzień zdominowały dwie sprawy — uruchomienie repeatera na Helu, słyszanego od Pucka po Elbląg, oraz najdłuższa debata dnia o tym, czy regiony MeshCore w ogóle są potrzebne. Pomiędzy nimi: nadawanie z pokładu samolotu do Tromsø, pierwszy śnieg raportowany z połowy kraju, a wieczorem ogłoszenie raportu dobowego, wyjaśnienie zagadki odbioru Helu w Pruszczu i testy zasięgu sięgające 28 hopów. Późnym wieczorem Hel chwilowo ucichł przez wyczerpany airtime, a testy GKW_SP2BRO z Home Assistant odbierano m.in. w Ostródzie, Rumii i Pucku.</p>
+              <h4>Nowy repeater na Helu</h4>
+              <p>RED-01 SOLAR-YAGI, GWE_RUM_G4, ❌GDA 0️⃣0️⃣7️⃣, ArchEnemy_GDA i inni raportowali zasięgi; HEL_RPT działa na próbę i może zniknąć, a wieczorem ArchEnemy_GDA wyjaśnił zagadkę rzekomego bezpośredniego odbioru w Pruszczu.</p>
+              <h4>Regiony MeshCore</h4>
+              <p>RED-01 SOLAR-YAGI przeciw regionom, CCH DiVeR 🏠 i CG_medzik za; debata bez konsensusu, w tle problem nadajnika CG Strzemyka.</p>
+              <h4>Lot do Tromsø, śnieg i Markowcowa</h4>
+              <p>WU_Xiao☠️ nadawał z pokładu LO491; słyszeli go m.in. Smerfetka Gtc 🇵🇱, 🇵🇱FX i CG_medzik. Śnieg i śliskie drogi raportowano m.in. z Rzeszowa, Lublina, Chełma, Mielca, Tczewa i Trójmiasta. ⚓koszmar-ny, GWE_RUM_G4, RED-01 SOLAR-YAGI, CCH DiVeR 🏠 i ArchEnemy_GDA dyskutowali o strategicznych węzłach i zgodzie miasta; GKW_SP2BRO podpowiedział argument łączności kryzysowej dla mieszkańców.</p>
+              <h4>Wieczór</h4>
+              <p>SQ2MTG T-Deck ogłosił stronę raportu; RED-01 SOLAR-YAGI, ❌GDA 0️⃣0️⃣7️⃣ i GKW_SP2BRO chwalili pomysł, żartując też z drobnych przekręceń AI. 🫪KrissW🫪 odebrano m.in. w Lublinie, Przemyślu i Zamościu; test Woyta dotarł przez 21 hopów, a AdiS 🪶 aż 28 hopów do Zamościa (SP8JAC). igor-GND🐳 podejrzewał, że Hel „umarł”, RED-01 SOLAR-YAGI tłumaczył to wyczerpanym airtime'em; dyskutowano o antenach ATK10/ATK20, a testy GKW_SP2BRO z Home Assistant odbierano m.in. w Ostródzie (5 hopów), Rumii i Pucku (6 hopów).</p>
+              <h4>Najaktywniejsi</h4>
+              <p>RED-01 SOLAR-YAGI (129 wiadomości), CG_medzik (30), WU_Xiao☠️ (27), ⚓koszmar-ny (25). Szczyt ruchu: 12:00–15:00 (187 wiadomości).</p>
+            </div>
           </div>
         </article>
       </div>
@@ -641,7 +601,7 @@
   </section>
 
   <footer>
-    <div>Zakres: sobota, 12.12.2026, 00:04–23:07 · Ostatnia aktualizacja: 23:47 (Europe/Warsaw) · źródło: kanał Public na JoMesh.</div>
+    <div>Zakres: niedziela, 13.12.2026, 00:09–01:52 · Ostatnia aktualizacja: 02:17 (Europe/Warsaw) · źródło: kanał Public na https://jomesh.com/#/channels/Public</div>
     <div class="src-links">
       <a href="#archiwum" id="footerArchive">Archiwum raportów</a>
       <a href="https://jomesh.com/#/channels/Public">Kanał Public na JoMesh ↗</a>
@@ -742,6 +702,21 @@
     }
     window.addEventListener('hashchange', applyHash);
     applyHash();
+
+
+    /* --- archiwum: przełączniki krótka/rozwinięta w kartach dni --- */
+    document.querySelectorAll('.day-card').forEach(function(card){
+      var buttons = card.querySelectorAll('[data-day-view]');
+      buttons.forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var view = btn.getAttribute('data-day-view');
+          buttons.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+          card.querySelectorAll('[data-day-panel]').forEach(function(panel){
+            panel.hidden = panel.getAttribute('data-day-panel') !== view;
+          });
+        });
+      });
+    });
 
     /* --- archiwum: liczniki i wyszukiwarka --- */
     var cards = Array.prototype.slice.call(document.querySelectorAll('.day-card'));
