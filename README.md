@@ -39,8 +39,6 @@ Raport jest generowany automatycznie przez agenta AI (Muse) na podstawie publicz
 - Obsługa zgłoszeń z formularzy profilowych: nowe GitHub Issues są sprawdzane przy każdej godzinnej aktualizacji i przekazywane właścicielowi.
 
 ### Pozostałe
-- Statystyki odwiedzin strony: GoatCounter (kod `sq2mtg`).
-- Przycisk wsparcia **Buy me a coffee** (konto `sq2mtg`) obok zakładek, ze statycznym linkiem zapasowym, gdy zewnętrzny skrypt jest blokowany.
 - Strona działa na telefonie i komputerze, w trybie jasnym i ciemnym.
 
 ## Struktura repozytorium
@@ -77,8 +75,6 @@ Raport jest generowany automatycznie przez agenta AI (Muse) na podstawie publicz
 - Start monitorowania kanału Public na jomesh.com i pierwszy raport dnia.
 - Strona raportu na własnym hostingu **GitHub Pages** pod stałym adresem https://sq2mtg.github.io/mesh-raport/ (bez paska platformy generującej).
 - Pełna automatyzacja publikacji tokenem ograniczonym do tego repozytorium — aktualizacje bez ręcznego zatwierdzania commitów.
-- Statystyki odwiedzin GoatCounter (kod `sq2mtg`).
 - Aktualizacja strony co 2,5 godziny (później co godzinę); wieczorne podsumowanie raz dziennie ok. 20:54.
 - Zakładka **Archiwum** z zapisami dni pogrupowanymi miesiącami i wyszukiwarką; zapisy dni także jako `archive/RRRR-MM-DD.md` w repozytorium.
 - Nagłówek strony „mesh-raport #public” (usunięte zdublowane linie nagłówka).
-- Przycisk **Buy me a coffee** (konto `sq2mtg`) obok zakładek, ze statycznym żółtym linkiem zapasowym, gdy skrypt zewnętrzny się nie wyrenderuje.
