@@ -79,10 +79,10 @@
     },
     {
      "date": "2026-12-16",
-     "count": 3
+     "count": 4
     }
    ],
-   "total": 7,
+   "total": 8,
    "days": 4,
    "first": "2026-12-13",
    "last": "2026-12-16"
@@ -144,6 +144,28 @@
    "last": "2026-12-16"
   },
   {
+   "name": "Sprzęt i oprogramowanie",
+   "slug": "sprzet-i-oprogramowanie",
+   "occurrences": [
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 3
+    }
+   ],
+   "total": 5,
+   "days": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-16"
+  },
+  {
    "name": "Anteny",
    "slug": "anteny",
    "occurrences": [
@@ -193,28 +215,6 @@
    "total": 4,
    "days": 4,
    "first": "2026-12-13",
-   "last": "2026-12-16"
-  },
-  {
-   "name": "Sprzęt i oprogramowanie",
-   "slug": "sprzet-i-oprogramowanie",
-   "occurrences": [
-    {
-     "date": "2026-12-14",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 2
-    }
-   ],
-   "total": 4,
-   "days": 3,
-   "first": "2026-12-14",
    "last": "2026-12-16"
   },
   {
