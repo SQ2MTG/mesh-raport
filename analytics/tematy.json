@@ -62,6 +62,32 @@
    "last": "2026-12-16"
   },
   {
+   "name": "Ustawienia 2-byte / ścieżki",
+   "slug": "ustawienia-2-byte-sciezki",
+   "occurrences": [
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 2
+    },
+    {
+     "date": "2026-12-16",
+     "count": 3
+    }
+   ],
+   "total": 7,
+   "days": 4,
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
    "name": "Repeater na Helu",
    "slug": "repeater-na-helu",
    "occurrences": [
@@ -86,32 +112,6 @@
    "days": 4,
    "first": "2026-12-12",
    "last": "2026-12-15"
-  },
-  {
-   "name": "Ustawienia 2-byte / ścieżki",
-   "slug": "ustawienia-2-byte-sciezki",
-   "occurrences": [
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-14",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 2
-    },
-    {
-     "date": "2026-12-16",
-     "count": 2
-    }
-   ],
-   "total": 6,
-   "days": 4,
-   "first": "2026-12-13",
-   "last": "2026-12-16"
   },
   {
    "name": "Pogoda i śnieg",
@@ -196,6 +196,28 @@
    "last": "2026-12-16"
   },
   {
+   "name": "Sprzęt i oprogramowanie",
+   "slug": "sprzet-i-oprogramowanie",
+   "occurrences": [
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 2
+    }
+   ],
+   "total": 4,
+   "days": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-16"
+  },
+  {
    "name": "Zasilanie solarne i akumulatory",
    "slug": "zasilanie-solarne-i-akumulatory",
    "occurrences": [
@@ -266,6 +288,50 @@
    "last": "2026-12-15"
   },
   {
+   "name": "Mapa mesh i narzędzia sieciowe",
+   "slug": "mapa-mesh-i-narzedzia-sieciowe",
+   "occurrences": [
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 1
+    }
+   ],
+   "total": 3,
+   "days": 3,
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
+   "name": "Raport mesh-raport i publikacja rozmów",
+   "slug": "raport-mesh-raport-i-publikacja-rozmow",
+   "occurrences": [
+    {
+     "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 1
+    }
+   ],
+   "total": 3,
+   "days": 3,
+   "first": "2026-12-12",
+   "last": "2026-12-16"
+  },
+  {
    "name": "Regiony MeshCore",
    "slug": "regiony-meshcore",
    "occurrences": [
@@ -310,28 +376,6 @@
    "last": "2026-12-16"
   },
   {
-   "name": "Sprzęt i oprogramowanie",
-   "slug": "sprzet-i-oprogramowanie",
-   "occurrences": [
-    {
-     "date": "2026-12-14",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 1
-    }
-   ],
-   "total": 3,
-   "days": 3,
-   "first": "2026-12-14",
-   "last": "2026-12-16"
-  },
-  {
    "name": "Loty i łączność z samolotu",
    "slug": "loty-i-lacznosc-z-samolotu",
    "occurrences": [
@@ -347,24 +391,6 @@
    "total": 2,
    "days": 2,
    "first": "2026-12-12",
-   "last": "2026-12-15"
-  },
-  {
-   "name": "Mapa mesh i narzędzia sieciowe",
-   "slug": "mapa-mesh-i-narzedzia-sieciowe",
-   "occurrences": [
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 1
-    }
-   ],
-   "total": 2,
-   "days": 2,
-   "first": "2026-12-13",
    "last": "2026-12-15"
   },
   {
@@ -402,24 +428,6 @@
    "days": 2,
    "first": "2026-12-12",
    "last": "2026-12-14"
-  },
-  {
-   "name": "Raport mesh-raport i publikacja rozmów",
-   "slug": "raport-mesh-raport-i-publikacja-rozmow",
-   "occurrences": [
-    {
-     "date": "2026-12-12",
-     "count": 1
-    },
-    {
-     "date": "2026-12-13",
-     "count": 1
-    }
-   ],
-   "total": 2,
-   "days": 2,
-   "first": "2026-12-12",
-   "last": "2026-12-13"
   },
   {
    "name": "Wysyłanie i ponawianie wiadomości",
