@@ -192,6 +192,28 @@
    "last": "2026-12-16"
   },
   {
+   "name": "Boty, adverty i moderacja",
+   "slug": "boty-adverty-i-moderacja",
+   "occurrences": [
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 2
+    }
+   ],
+   "total": 4,
+   "days": 3,
+   "first": "2026-12-13",
+   "last": "2026-12-16"
+  },
+  {
    "name": "Rozrywka, żarty i linki",
    "slug": "rozrywka-zarty-i-linki",
    "occurrences": [
@@ -240,28 +262,6 @@
    ],
    "total": 4,
    "days": 4,
-   "first": "2026-12-13",
-   "last": "2026-12-16"
-  },
-  {
-   "name": "Boty, adverty i moderacja",
-   "slug": "boty-adverty-i-moderacja",
-   "occurrences": [
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 1
-    }
-   ],
-   "total": 3,
-   "days": 3,
    "first": "2026-12-13",
    "last": "2026-12-16"
   },
