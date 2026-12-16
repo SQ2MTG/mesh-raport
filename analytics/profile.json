@@ -106,9 +106,9 @@
    ],
    "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
    "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-   "wiadomosci": 62,
+   "wiadomosci": 63,
    "pierwszy": "2026-12-12 09:34",
-   "ostatni": "2026-12-16 20:49",
+   "ostatni": "2026-12-16 22:31",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -152,9 +152,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 53,
+   "wiadomosci": 54,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-16 21:52",
+   "ostatni": "2026-12-16 22:05",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -179,7 +179,8 @@
     "Testy zasięgu popołudniowe i wieczorne",
     "Testy zasięgu wieczorne i nocne",
     "Testy zasięgu: Leśny Dziadek",
-    "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem"
+    "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
+    "Boty, adverty i moderacja: obciążenie sieci"
    ]
   },
   {
@@ -195,9 +196,9 @@
    "repeatery": [],
    "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
    "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-   "wiadomosci": 50,
+   "wiadomosci": 51,
    "pierwszy": "2026-12-12 00:55",
-   "ostatni": "2026-12-16 18:46",
+   "ostatni": "2026-12-16 22:53",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -217,6 +218,46 @@
     "Ustawienia 2-byte / ścieżki",
     "Święta i przygotowania",
     "Życie codzienne, praca i kuchnia"
+   ]
+  },
+  {
+   "nick": "SVT",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
+   "wiadomosci": 46,
+   "pierwszy": "2026-12-12 18:56",
+   "ostatni": "2026-12-16 22:09",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "tematy": [
+    "Najaktywniejsi",
+    "Regiony MeshCore: repeatery DwightSchrute",
+    "Sprzęt i oprogramowanie: Bluetooth, analyzer i GAT",
+    "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
+    "Testy zasięgu nocne i poranne",
+    "Testy zasięgu popołudniowe i wieczorne",
+    "Testy zasięgu wieczorne i nocne",
+    "Ustawienia 2-byte / ścieżki po południu",
+    "Ustawienia 2-byte / ścieżki późnym wieczorem",
+    "Wysyłanie i ponawianie wiadomości: 1B a 2B",
+    "Zasilanie solarne i akumulatory",
+    "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
+    "Boty, adverty i moderacja: obciążenie sieci"
    ]
   },
   {
@@ -247,45 +288,6 @@
     "Raport mesh-raport i publikacja rozmów",
     "Testy zasięgu nocne i poranne",
     "Święta i przygotowania"
-   ]
-  },
-  {
-   "nick": "SVT",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-   "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 41,
-   "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-16 21:55",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "tematy": [
-    "Najaktywniejsi",
-    "Regiony MeshCore: repeatery DwightSchrute",
-    "Sprzęt i oprogramowanie: Bluetooth, analyzer i GAT",
-    "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
-    "Testy zasięgu nocne i poranne",
-    "Testy zasięgu popołudniowe i wieczorne",
-    "Testy zasięgu wieczorne i nocne",
-    "Ustawienia 2-byte / ścieżki po południu",
-    "Ustawienia 2-byte / ścieżki późnym wieczorem",
-    "Wysyłanie i ponawianie wiadomości: 1B a 2B",
-    "Zasilanie solarne i akumulatory",
-    "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem"
    ]
   },
   {
@@ -502,9 +504,9 @@
    "repeatery": [],
    "opis": "Twórca strony raportu dobowego kanału #public (mesh-raport); używa T-Deck.",
    "pewnosc": "Urządzenie z nicku; znak SQ2 to tylko region.",
-   "wiadomosci": 31,
+   "wiadomosci": 32,
    "pierwszy": "2026-12-12 18:45",
-   "ostatni": "2026-12-16 21:04",
+   "ostatni": "2026-12-16 22:54",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1070,6 +1072,32 @@
    ]
   },
   {
+   "nick": "OM0AJA - Jozef🏡☀️",
+   "imie": "Jozef",
+   "miejscowosc": {
+    "wartosc": "Słowacja",
+    "zrodlo": "wiadomosci"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; znak OM0 to Słowacja.",
+   "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
+   "wiadomosci": 14,
+   "pierwszy": "2026-12-12 07:08",
+   "ostatni": "2026-12-16 22:13",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-16"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Życie codzienne, praca i kuchnia"
+   ]
+  },
+  {
    "nick": "GKW_SP2BRO",
    "imie": null,
    "miejscowosc": {
@@ -1256,32 +1284,6 @@
     "Sprzęt i oprogramowanie: Bluetooth, analyzer i GAT",
     "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
     "Testy zasięgu nocne"
-   ]
-  },
-  {
-   "nick": "OM0AJA - Jozef🏡☀️",
-   "imie": "Jozef",
-   "miejscowosc": {
-    "wartosc": "Słowacja",
-    "zrodlo": "wiadomosci"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; znak OM0 to Słowacja.",
-   "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
-   "wiadomosci": 12,
-   "pierwszy": "2026-12-12 07:08",
-   "ostatni": "2026-12-16 21:54",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-16"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Życie codzienne, praca i kuchnia"
    ]
   },
   {
@@ -1793,6 +1795,31 @@
    ]
   },
   {
+   "nick": "GPU_Daris 🇵🇱",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Puck",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki).",
+   "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
+   "wiadomosci": 7,
+   "pierwszy": "2026-12-13 23:44",
+   "ostatni": "2026-12-16 22:53",
+   "dni_aktywnosci": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": []
+  },
+  {
    "nick": "ELB_TM3RTR66",
    "imie": null,
    "miejscowosc": {
@@ -1898,31 +1925,6 @@
     "Testy zasięgu po 13:00",
     "Testy zasięgu popołudniowe i wieczorne"
    ]
-  },
-  {
-   "nick": "GPU_Daris 🇵🇱",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Puck",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki).",
-   "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
-   "wiadomosci": 6,
-   "pierwszy": "2026-12-13 23:44",
-   "ostatni": "2026-12-16 01:53",
-   "dni_aktywnosci": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": []
   },
   {
    "nick": "Gac2",
