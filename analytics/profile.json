@@ -1624,6 +1624,31 @@
    ]
   },
   {
+   "nick": "GPU_Daris 🇵🇱",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Puck",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki).",
+   "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
+   "wiadomosci": 8,
+   "pierwszy": "2026-12-13 23:44",
+   "ostatni": "2026-12-16 23:00",
+   "dni_aktywnosci": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": []
+  },
+  {
    "nick": "AM",
    "imie": null,
    "miejscowosc": null,
@@ -1795,29 +1820,31 @@
    ]
   },
   {
-   "nick": "GPU_Daris 🇵🇱",
-   "imie": null,
+   "nick": "GKW_Damian",
+   "imie": "Damian",
    "miejscowosc": {
-    "wartosc": "Puck",
+    "wartosc": "Kwidzyn",
     "zrodlo": "nick"
    },
    "praca": null,
    "hobby": [],
    "urzadzenia": [],
    "repeatery": [],
-   "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki).",
-   "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
+   "opis": "Damian oznaczony prefiksem GKW (Kwidzyn); pozdrawiał po nocnej zmianie w pracy.",
+   "pewnosc": "Praca na nocnych zmianach wynika z wiadomości, ale zawód/miejsce pracy nie podane — praca=null.",
    "wiadomosci": 7,
-   "pierwszy": "2026-12-13 23:44",
-   "ostatni": "2026-12-16 22:53",
+   "pierwszy": "2026-12-14 13:43",
+   "ostatni": "2026-12-16 23:33",
    "dni_aktywnosci": [
-    "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16"
    ],
    "rozpoczete_rozmowy_dni": [],
-   "tematy": []
+   "tematy": [
+    "Testy zasięgu po 13:00",
+    "Testy zasięgu popołudniowe i wieczorne"
+   ]
   },
   {
    "nick": "ELB_TM3RTR66",
@@ -1897,33 +1924,6 @@
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
     "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc"
-   ]
-  },
-  {
-   "nick": "GKW_Damian",
-   "imie": "Damian",
-   "miejscowosc": {
-    "wartosc": "Kwidzyn",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Damian oznaczony prefiksem GKW (Kwidzyn); pozdrawiał po nocnej zmianie w pracy.",
-   "pewnosc": "Praca na nocnych zmianach wynika z wiadomości, ale zawód/miejsce pracy nie podane — praca=null.",
-   "wiadomosci": 6,
-   "pierwszy": "2026-12-14 13:43",
-   "ostatni": "2026-12-16 20:05",
-   "dni_aktywnosci": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Testy zasięgu po 13:00",
-    "Testy zasięgu popołudniowe i wieczorne"
    ]
   },
   {
@@ -2265,6 +2265,29 @@
     "Testy zasięgu nocne",
     "Ustawienia 2-byte / ścieżki",
     "Łączność awaryjna i blackout"
+   ]
+  },
+  {
+   "nick": "PL-VKNT",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; komentował zasięg i pogodę oraz potwierdził odbiór sygnału z Heltec V4 z anteną colinear.",
+   "pewnosc": "Brak pewnych danych osobowych w wiadomościach.",
+   "wiadomosci": 5,
+   "pierwszy": "2026-12-15 21:36",
+   "ostatni": "2026-12-16 23:57",
+   "dni_aktywnosci": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Anteny: Heltec V4 z anteną colinear",
+    "Pogoda i śnieg: 7°C, Kartuzy i słońce"
    ]
   },
   {
