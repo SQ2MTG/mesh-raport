@@ -517,16 +517,18 @@
   },
   {
    "nick": "SQ2MTG T-Deck",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
+   "imie": "Błażej",
+   "miejscowosc": "Banino",
+   "praca": "własna firma",
    "hobby": [],
    "urzadzenia": [
     "T-Deck"
    ],
-   "repeatery": [],
+   "repeatery": [
+    "BANINO_MTG_RPT"
+   ],
    "opis": "Twórca strony raportu dobowego kanału #public (mesh-raport); używa T-Deck.",
-   "pewnosc": "Urządzenie z nicku; znak SQ2 to tylko region.",
+   "pewnosc": "Dane statyczne.",
    "wiadomosci": 29,
    "pierwszy": "2026-12-12 18:45",
    "ostatni": "2026-12-16 20:56",
