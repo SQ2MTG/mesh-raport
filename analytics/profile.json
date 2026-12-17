@@ -108,15 +108,16 @@
    ],
    "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
    "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-   "wiadomosci": 63,
+   "wiadomosci": 64,
    "pierwszy": "2026-12-12 09:34",
-   "ostatni": "2026-12-16 22:31",
+   "ostatni": "2026-12-17 09:45",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-14",
@@ -154,9 +155,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 56,
+   "wiadomosci": 58,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-17 06:17",
+   "ostatni": "2026-12-17 09:05",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -167,7 +168,8 @@
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "tematy": [
     "Boty, adverty i moderacja",
@@ -184,7 +186,8 @@
     "Testy zasięgu: Leśny Dziadek",
     "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
     "Boty, adverty i moderacja: obciążenie sieci",
-    "Życie codzienne, praca i kuchnia"
+    "Życie codzienne, praca i kuchnia",
+    "Ustawienia 2-byte / ścieżki"
    ]
   },
   {
@@ -234,9 +237,9 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 48,
+   "wiadomosci": 51,
    "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-17 07:54",
+   "ostatni": "2026-12-17 09:28",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -247,7 +250,8 @@
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "tematy": [
     "Najaktywniejsi",
@@ -1444,6 +1448,31 @@
    ]
   },
   {
+   "nick": "ash TC1 🐵",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Tczew",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik z Tczewa (TC w nicku).",
+   "pewnosc": "Miejscowość tylko z oznaczenia TC w nicku.",
+   "wiadomosci": 11,
+   "pierwszy": "2026-12-12 09:23",
+   "ostatni": "2026-12-17 08:11",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": []
+  },
+  {
    "nick": "JaroB🇵🇱629F61A",
    "imie": null,
    "miejscowosc": null,
@@ -1496,31 +1525,6 @@
    ]
   },
   {
-   "nick": "ash TC1 🐵",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Tczew",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik z Tczewa (TC w nicku).",
-   "pewnosc": "Miejscowość tylko z oznaczenia TC w nicku.",
-   "wiadomosci": 11,
-   "pierwszy": "2026-12-12 09:23",
-   "ostatni": "2026-12-17 08:11",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-17"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": []
-  },
-  {
    "nick": "161CT006",
    "imie": null,
    "miejscowosc": null,
@@ -1530,17 +1534,19 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": null,
-   "wiadomosci": 9,
+   "wiadomosci": 10,
    "pierwszy": "2026-12-14 04:42",
-   "ostatni": "2026-12-16 06:31",
+   "ostatni": "2026-12-17 09:04",
    "dni_aktywnosci": [
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
-    "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc"
+    "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc",
+    "Ustawienia 2-byte / ścieżki"
    ]
   },
   {
