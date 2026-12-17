@@ -109,9 +109,9 @@
    ],
    "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
    "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-   "wiadomosci": 64,
+   "wiadomosci": 65,
    "pierwszy": "2026-12-12 09:34",
-   "ostatni": "2026-12-17 09:45",
+   "ostatni": "2026-12-17 14:34",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -136,7 +136,56 @@
     "Repeatery — lokalizacje i zgody",
     "Testy zasięgu nocne i poranne",
     "Testy zasięgu po 13:00",
-    "Testy zasięgu popołudniowe i wieczorne"
+    "Testy zasięgu popołudniowe i wieczorne",
+    "Testy zasięgu",
+    "Ustawienia 2-byte / ścieżki",
+    "Boty, adverty i moderacja"
+   ]
+  },
+  {
+   "nick": "SVT",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
+   "wiadomosci": 61,
+   "pierwszy": "2026-12-12 18:56",
+   "ostatni": "2026-12-17 14:03",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "tematy": [
+    "Najaktywniejsi",
+    "Regiony MeshCore: repeatery DwightSchrute",
+    "Sprzęt i oprogramowanie: Bluetooth, analyzer i GAT",
+    "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
+    "Testy zasięgu nocne i poranne",
+    "Testy zasięgu popołudniowe i wieczorne",
+    "Testy zasięgu wieczorne i nocne",
+    "Ustawienia 2-byte / ścieżki po południu",
+    "Ustawienia 2-byte / ścieżki późnym wieczorem",
+    "Wysyłanie i ponawianie wiadomości: 1B a 2B",
+    "Zasilanie solarne i akumulatory",
+    "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
+    "Boty, adverty i moderacja: obciążenie sieci",
+    "Życie codzienne, praca i kuchnia: poranny start pracy",
+    "Testy zasięgu",
+    "Boty, adverty i moderacja",
+    "Lokalne węzły i repeatery"
    ]
   },
   {
@@ -190,52 +239,6 @@
     "Życie codzienne, praca i kuchnia",
     "Ustawienia 2-byte / ścieżki",
     "Testy zasięgu"
-   ]
-  },
-  {
-   "nick": "SVT",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-   "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 59,
-   "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-17 13:47",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "tematy": [
-    "Najaktywniejsi",
-    "Regiony MeshCore: repeatery DwightSchrute",
-    "Sprzęt i oprogramowanie: Bluetooth, analyzer i GAT",
-    "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
-    "Testy zasięgu nocne i poranne",
-    "Testy zasięgu popołudniowe i wieczorne",
-    "Testy zasięgu wieczorne i nocne",
-    "Ustawienia 2-byte / ścieżki po południu",
-    "Ustawienia 2-byte / ścieżki późnym wieczorem",
-    "Wysyłanie i ponawianie wiadomości: 1B a 2B",
-    "Zasilanie solarne i akumulatory",
-    "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
-    "Boty, adverty i moderacja: obciążenie sieci",
-    "Życie codzienne, praca i kuchnia: poranny start pracy",
-    "Testy zasięgu",
-    "Boty, adverty i moderacja",
-    "Lokalne węzły i repeatery"
    ]
   },
   {
@@ -1007,6 +1010,36 @@
    ]
   },
   {
+   "nick": "OM0AJA - Jozef🏡☀️",
+   "imie": "Jozef",
+   "miejscowosc": {
+    "wartosc": "Słowacja",
+    "zrodlo": "wiadomosci"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; odbiera w Šarišských Michalian; znak OM0 to Słowacja.",
+   "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
+   "wiadomosci": 17,
+   "pierwszy": "2026-12-12 07:08",
+   "ostatni": "2026-12-17 14:00",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-17"
+   ],
+   "tematy": [
+    "Życie codzienne, praca i kuchnia",
+    "Testy zasięgu"
+   ]
+  },
+  {
    "nick": "GA_RUSTI_⚓",
    "imie": null,
    "miejscowosc": {
@@ -1100,36 +1133,6 @@
     "Testy zasięgu popołudniowe i wieczorne",
     "Testy zasięgu poranne",
     "Testy zasięgu wieczorne i nocne"
-   ]
-  },
-  {
-   "nick": "OM0AJA - Jozef🏡☀️",
-   "imie": "Jozef",
-   "miejscowosc": {
-    "wartosc": "Słowacja",
-    "zrodlo": "wiadomosci"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; odbiera w Šarišských Michalian; znak OM0 to Słowacja.",
-   "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
-   "wiadomosci": 16,
-   "pierwszy": "2026-12-12 07:08",
-   "ostatni": "2026-12-17 13:53",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-17"
-   ],
-   "tematy": [
-    "Życie codzienne, praca i kuchnia",
-    "Testy zasięgu"
    ]
   },
   {
@@ -1364,13 +1367,14 @@
    "repeatery": [],
    "opis": "Uczestnik z Rzeszowa, raportuje zasięg z Rzeszowa.",
    "pewnosc": "Rzeszów z własnych raportów zasięgu.",
-   "wiadomosci": 12,
+   "wiadomosci": 13,
    "pierwszy": "2026-12-13 22:50",
-   "ostatni": "2026-12-16 19:16",
+   "ostatni": "2026-12-17 14:40",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
@@ -1381,7 +1385,8 @@
     "Regiony MeshCore: repeatery DwightSchrute",
     "Sprzęt i oprogramowanie: Bluetooth, analyzer i GAT",
     "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
-    "Testy zasięgu nocne"
+    "Testy zasięgu nocne",
+    "Testy zasięgu"
    ]
   },
   {
@@ -1895,6 +1900,31 @@
     "Mapa mesh i narzędzia sieciowe",
     "Pogoda i śnieg",
     "Testy zasięgu poranne"
+   ]
+  },
+  {
+   "nick": "HrabioMESH",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Zgłaszał rozłączanie połączenia Bluetooth.",
+   "pewnosc": "Brak pewnych danych z własnych wiadomości.",
+   "wiadomosci": 7,
+   "pierwszy": "2026-12-16 07:31",
+   "ostatni": "2026-12-17 14:48",
+   "dni_aktywnosci": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-17"
+   ],
+   "tematy": [
+    "Sprzęt i oprogramowanie",
+    "Testy zasięgu"
    ]
   },
   {
@@ -2423,6 +2453,65 @@
    ]
   },
   {
+   "nick": "PL-KMY-Glogoczow-0001",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Głogoczów",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Z Głogoczowa (nick PL-KMY-Glogoczow-0001).",
+   "pewnosc": null,
+   "wiadomosci": 5,
+   "pierwszy": "2026-12-15 19:05",
+   "ostatni": "2026-12-17 14:05",
+   "dni_aktywnosci": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "tematy": [
+    "Pomoc i poradniki dla użytkowników",
+    "Rozrywka, żarty i linki",
+    "Testy zasięgu nocne i poranne"
+   ]
+  },
+  {
+   "nick": "PL-LCH-Art",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Chełm",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału oznaczony prefiksem LCH (Chełm); raportował opady w Chełmie.",
+   "pewnosc": "LCH = prefiks tablic powiatu chełmskiego; Art nie uznano za jednoznaczne imię.",
+   "wiadomosci": 5,
+   "pierwszy": "2026-12-12 09:10",
+   "ostatni": "2026-12-17 14:47",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Testy zasięgu poranne",
+    "Testy zasięgu"
+   ]
+  },
+  {
    "nick": "Gc",
    "imie": null,
    "miejscowosc": null,
@@ -2627,35 +2716,6 @@
    "tematy": []
   },
   {
-   "nick": "PL-KMY-Glogoczow-0001",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Głogoczów",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Z Głogoczowa (nick PL-KMY-Glogoczow-0001).",
-   "pewnosc": null,
-   "wiadomosci": 4,
-   "pierwszy": "2026-12-15 19:05",
-   "ostatni": "2026-12-16 18:48",
-   "dni_aktywnosci": [
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-16"
-   ],
-   "tematy": [
-    "Pomoc i poradniki dla użytkowników",
-    "Rozrywka, żarty i linki",
-    "Testy zasięgu nocne i poranne"
-   ]
-  },
-  {
    "nick": "PL-KNT-JAW1🇵🇱",
    "imie": null,
    "miejscowosc": {
@@ -2706,32 +2766,6 @@
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
     "Testy zasięgu popołudniowe i wieczorne"
-   ]
-  },
-  {
-   "nick": "PL-LCH-Art",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Chełm",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik kanału oznaczony prefiksem LCH (Chełm); raportował opady w Chełmie.",
-   "pewnosc": "LCH = prefiks tablic powiatu chełmskiego; Art nie uznano za jednoznaczne imię.",
-   "wiadomosci": 4,
-   "pierwszy": "2026-12-12 09:10",
-   "ostatni": "2026-12-14 10:18",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Testy zasięgu poranne"
    ]
   },
   {
