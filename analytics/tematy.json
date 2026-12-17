@@ -84,12 +84,16 @@
     {
      "date": "2026-12-16",
      "count": 4
+    },
+    {
+     "date": "2026-12-17",
+     "count": 1
     }
    ],
-   "total": 8,
-   "days": 4,
+   "total": 9,
+   "days": 5,
    "first": "2026-12-13",
-   "last": "2026-12-16"
+   "last": "2026-12-17"
   },
   {
    "name": "Repeater na Helu",
@@ -196,6 +200,36 @@
    "last": "2026-12-16"
   },
   {
+   "name": "Zasilanie solarne i akumulatory",
+   "slug": "zasilanie-solarne-i-akumulatory",
+   "occurrences": [
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "count": 1
+    }
+   ],
+   "total": 5,
+   "days": 5,
+   "first": "2026-12-13",
+   "last": "2026-12-17"
+  },
+  {
    "name": "Boty, adverty i moderacja",
    "slug": "boty-adverty-i-moderacja",
    "occurrences": [
@@ -246,32 +280,6 @@
   {
    "name": "Rozrywka, żarty i linki",
    "slug": "rozrywka-zarty-i-linki",
-   "occurrences": [
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-14",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 1
-    }
-   ],
-   "total": 4,
-   "days": 4,
-   "first": "2026-12-13",
-   "last": "2026-12-16"
-  },
-  {
-   "name": "Zasilanie solarne i akumulatory",
-   "slug": "zasilanie-solarne-i-akumulatory",
    "occurrences": [
     {
      "date": "2026-12-13",
