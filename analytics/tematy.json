@@ -27,12 +27,42 @@
     },
     {
      "date": "2026-12-17",
-     "count": 6
+     "count": 7
     }
    ],
-   "total": 20,
+   "total": 21,
    "days": 6,
    "first": "2026-12-12",
+   "last": "2026-12-17"
+  },
+  {
+   "name": "Ustawienia 2-byte / ścieżki",
+   "slug": "ustawienia-2-byte-sciezki",
+   "occurrences": [
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 2
+    },
+    {
+     "date": "2026-12-16",
+     "count": 4
+    },
+    {
+     "date": "2026-12-17",
+     "count": 4
+    }
+   ],
+   "total": 12,
+   "days": 5,
+   "first": "2026-12-13",
    "last": "2026-12-17"
   },
   {
@@ -67,36 +97,6 @@
    "total": 11,
    "days": 6,
    "first": "2026-12-12",
-   "last": "2026-12-17"
-  },
-  {
-   "name": "Ustawienia 2-byte / ścieżki",
-   "slug": "ustawienia-2-byte-sciezki",
-   "occurrences": [
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-14",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 2
-    },
-    {
-     "date": "2026-12-16",
-     "count": 4
-    },
-    {
-     "date": "2026-12-17",
-     "count": 3
-    }
-   ],
-   "total": 11,
-   "days": 5,
-   "first": "2026-12-13",
    "last": "2026-12-17"
   },
   {
@@ -160,6 +160,32 @@
    "last": "2026-12-15"
   },
   {
+   "name": "Boty, adverty i moderacja",
+   "slug": "boty-adverty-i-moderacja",
+   "occurrences": [
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 2
+    },
+    {
+     "date": "2026-12-17",
+     "count": 2
+    }
+   ],
+   "total": 6,
+   "days": 4,
+   "first": "2026-12-13",
+   "last": "2026-12-17"
+  },
+  {
    "name": "Anteny",
    "slug": "anteny",
    "occurrences": [
@@ -184,32 +210,6 @@
    "days": 4,
    "first": "2026-12-12",
    "last": "2026-12-16"
-  },
-  {
-   "name": "Boty, adverty i moderacja",
-   "slug": "boty-adverty-i-moderacja",
-   "occurrences": [
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 2
-    },
-    {
-     "date": "2026-12-17",
-     "count": 1
-    }
-   ],
-   "total": 5,
-   "days": 4,
-   "first": "2026-12-13",
-   "last": "2026-12-17"
   },
   {
    "name": "Sprzęt i oprogramowanie",
@@ -404,6 +404,28 @@
    "last": "2026-12-16"
   },
   {
+   "name": "Pomoc i poradniki dla użytkowników",
+   "slug": "pomoc-i-poradniki-dla-uzytkownikow",
+   "occurrences": [
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "count": 1
+    }
+   ],
+   "total": 3,
+   "days": 3,
+   "first": "2026-12-14",
+   "last": "2026-12-17"
+  },
+  {
    "name": "Loty i łączność z samolotu",
    "slug": "loty-i-lacznosc-z-samolotu",
    "occurrences": [
@@ -420,24 +442,6 @@
    "days": 2,
    "first": "2026-12-12",
    "last": "2026-12-15"
-  },
-  {
-   "name": "Pomoc i poradniki dla użytkowników",
-   "slug": "pomoc-i-poradniki-dla-uzytkownikow",
-   "occurrences": [
-    {
-     "date": "2026-12-14",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 1
-    }
-   ],
-   "total": 2,
-   "days": 2,
-   "first": "2026-12-14",
-   "last": "2026-12-16"
   },
   {
    "name": "Prywatne wiadomości i kontakt",
