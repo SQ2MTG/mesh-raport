@@ -63,15 +63,16 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
    "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 64,
+   "wiadomosci": 65,
    "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2026-12-16 21:54",
+   "ostatni": "2026-12-17 10:07",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15"
@@ -155,9 +156,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 58,
+   "wiadomosci": 59,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-17 09:05",
+   "ostatni": "2026-12-17 10:51",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -187,7 +188,53 @@
     "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
     "Boty, adverty i moderacja: obciążenie sieci",
     "Życie codzienne, praca i kuchnia",
-    "Ustawienia 2-byte / ścieżki"
+    "Ustawienia 2-byte / ścieżki",
+    "Testy zasięgu"
+   ]
+  },
+  {
+   "nick": "SVT",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
+   "wiadomosci": 52,
+   "pierwszy": "2026-12-12 18:56",
+   "ostatni": "2026-12-17 10:41",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "tematy": [
+    "Najaktywniejsi",
+    "Regiony MeshCore: repeatery DwightSchrute",
+    "Sprzęt i oprogramowanie: Bluetooth, analyzer i GAT",
+    "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
+    "Testy zasięgu nocne i poranne",
+    "Testy zasięgu popołudniowe i wieczorne",
+    "Testy zasięgu wieczorne i nocne",
+    "Ustawienia 2-byte / ścieżki po południu",
+    "Ustawienia 2-byte / ścieżki późnym wieczorem",
+    "Wysyłanie i ponawianie wiadomości: 1B a 2B",
+    "Zasilanie solarne i akumulatory",
+    "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
+    "Boty, adverty i moderacja: obciążenie sieci",
+    "Życie codzienne, praca i kuchnia: poranny start pracy",
+    "Testy zasięgu",
+    "Boty, adverty i moderacja"
    ]
   },
   {
@@ -225,49 +272,6 @@
     "Ustawienia 2-byte / ścieżki",
     "Święta i przygotowania",
     "Życie codzienne, praca i kuchnia"
-   ]
-  },
-  {
-   "nick": "SVT",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-   "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 51,
-   "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-17 09:28",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "tematy": [
-    "Najaktywniejsi",
-    "Regiony MeshCore: repeatery DwightSchrute",
-    "Sprzęt i oprogramowanie: Bluetooth, analyzer i GAT",
-    "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
-    "Testy zasięgu nocne i poranne",
-    "Testy zasięgu popołudniowe i wieczorne",
-    "Testy zasięgu wieczorne i nocne",
-    "Ustawienia 2-byte / ścieżki po południu",
-    "Ustawienia 2-byte / ścieżki późnym wieczorem",
-    "Wysyłanie i ponawianie wiadomości: 1B a 2B",
-    "Zasilanie solarne i akumulatory",
-    "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
-    "Boty, adverty i moderacja: obciążenie sieci",
-    "Życie codzienne, praca i kuchnia: poranny start pracy"
    ]
   },
   {
@@ -1028,6 +1032,38 @@
    ]
   },
   {
+   "nick": "SP8JAC",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Zamość",
+    "zrodlo": "wiadomosci"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik z Zamościa, raportuje zasięg do Zamościa; znak SP8 to region lubelski.",
+   "pewnosc": "Zamość wielokrotnie w własnych raportach.",
+   "wiadomosci": 16,
+   "pierwszy": "2026-12-12 11:58",
+   "ostatni": "2026-12-17 10:43",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Testy zasięgu",
+    "Testy zasięgu popołudniowe",
+    "Testy zasięgu popołudniowe i wieczorne",
+    "Testy zasięgu poranne",
+    "Testy zasięgu wieczorne i nocne"
+   ]
+  },
+  {
    "nick": "Jekamon",
    "imie": null,
    "miejscowosc": {
@@ -1057,37 +1093,6 @@
     "Testy zasięgu popołudniowe",
     "Wysyłanie i ponawianie wiadomości: 1B a 2B",
     "Zasilanie solarne i akumulatory"
-   ]
-  },
-  {
-   "nick": "SP8JAC",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Zamość",
-    "zrodlo": "wiadomosci"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik z Zamościa, raportuje zasięg do Zamościa; znak SP8 to region lubelski.",
-   "pewnosc": "Zamość wielokrotnie w własnych raportach.",
-   "wiadomosci": 14,
-   "pierwszy": "2026-12-12 11:58",
-   "ostatni": "2026-12-15 23:06",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Testy zasięgu",
-    "Testy zasięgu popołudniowe",
-    "Testy zasięgu popołudniowe i wieczorne",
-    "Testy zasięgu poranne",
-    "Testy zasięgu wieczorne i nocne"
    ]
   },
   {
@@ -1679,6 +1684,34 @@
    "tematy": []
   },
   {
+   "nick": "GKW_Damian",
+   "imie": "Damian",
+   "miejscowosc": {
+    "wartosc": "Kwidzyn",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Damian oznaczony prefiksem GKW (Kwidzyn); pozdrawiał po nocnej zmianie w pracy.",
+   "pewnosc": "Praca na nocnych zmianach wynika z wiadomości, ale zawód/miejsce pracy nie podane — praca=null.",
+   "wiadomosci": 8,
+   "pierwszy": "2026-12-14 13:43",
+   "ostatni": "2026-12-17 10:01",
+   "dni_aktywnosci": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Testy zasięgu po 13:00",
+    "Testy zasięgu popołudniowe i wieczorne"
+   ]
+  },
+  {
    "nick": "AM",
    "imie": null,
    "miejscowosc": null,
@@ -1847,33 +1880,6 @@
     "Mapa mesh i narzędzia sieciowe",
     "Pogoda i śnieg",
     "Testy zasięgu poranne"
-   ]
-  },
-  {
-   "nick": "GKW_Damian",
-   "imie": "Damian",
-   "miejscowosc": {
-    "wartosc": "Kwidzyn",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Damian oznaczony prefiksem GKW (Kwidzyn); pozdrawiał po nocnej zmianie w pracy.",
-   "pewnosc": "Praca na nocnych zmianach wynika z wiadomości, ale zawód/miejsce pracy nie podane — praca=null.",
-   "wiadomosci": 7,
-   "pierwszy": "2026-12-14 13:43",
-   "ostatni": "2026-12-16 23:33",
-   "dni_aktywnosci": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Testy zasięgu po 13:00",
-    "Testy zasięgu popołudniowe i wieczorne"
    ]
   },
   {
@@ -3005,6 +3011,32 @@
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": []
+  },
+  {
+   "nick": "b4dm45h",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Użytkownik testujący zasięg na kanale Public; jego testy odebrano m.in. w Lublinie, Zamościu i Rzeszowie.",
+   "pewnosc": "Brak pewnych danych o imieniu, miejscowości, pracy, hobby i urządzeniach z własnych wiadomości użytkownika.",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-16 17:11",
+   "ostatni": "2026-12-17 10:44",
+   "dni_aktywnosci": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "tematy": [
+    "Testy zasięgu",
+    "Ustawienia 2-byte / ścieżki"
+   ]
   }
  ]
 }
