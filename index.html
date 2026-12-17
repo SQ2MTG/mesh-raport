@@ -71,10 +71,6 @@
   .seg button{appearance:none;border:0;background:transparent;color:var(--muted);font:inherit;font-weight:600;
     font-size:.92rem;padding:9px 18px;min-height:40px;border-radius:999px;cursor:pointer;transition:background .18s,color .18s}
   .seg button[aria-pressed="true"]{background:var(--panel);color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.12)}
-  nav.topics{display:flex;flex-wrap:wrap;gap:8px}
-  nav.topics a{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid var(--line);
-    border-radius:999px;background:var(--panel);color:var(--ink);text-decoration:none;font-size:.88rem;font-weight:600}
-  nav.topics a:hover{border-color:var(--teal);color:var(--teal)}
   /* ---------- short view ---------- */
   #shortView{display:none;margin-top:26px}
   body.short #shortView{display:block}
@@ -433,43 +429,13 @@
     </div>
   </header>
 
+  <!-- Bez chipsów nawigacyjnych z tytułami sekcji pod przełącznikiem wersji — usunięte na życzenie użytkownika (17.12.2026), nie przywracać przy kolejnych aktualizacjach. -->
   <div class="toolbar">
     <div class="toolbar-inner">
       <div class="seg" role="group" aria-label="Wybór wersji podsumowania">
         <button id="btnShort" aria-pressed="false">Krótka wersja</button>
         <button id="btnLong" aria-pressed="true">Rozwinięta</button>
       </div>
-      <nav class="topics" aria-label="Tematy dnia">
-        <a href="#temat-1">Testy zasięgu: różne trasy sygnału</a>
-        <a href="#temat-2">Regiony MeshCore: PL_DW_Zl</a>
-        <a href="#temat-3">Testy zasięgu: Łysula i odbiór w 2 hopach</a>
-        <a href="#temat-4">Życie codzienne, praca i kuchnia: poranny start pracy</a>
-        <a href="#temat-5">Testy zasięgu: odbiór we Wrocławiu, Psie Pole</a>
-        <a href="#temat-6">Ustawienia 2-byte / ścieżki: dobór metodą prób i błędów</a>
-        <a href="#temat-7">Zasilanie solarne i akumulatory: słońce i ładowanie repeatera</a>
-        <a href="#temat-8">Testy zasięgu i zasady testowania: Lublin, Zamość i Rzeszów</a>
-        <a href="#temat-9">Testy zasięgu: dotarcie na kanał</a>
-        <a href="#temat-10">Lokalne węzły i repeatery: wysokość montażu repeatera</a>
-        <a href="#temat-11">Ustawienia 2-byte / ścieżki: przypomnienie dla Ruszowa</a>
-        <a href="#temat-12">Pogoda i śnieg: wyśmienita pogoda i zasięgi</a>
-        <a href="#temat-13">Lokalne węzły i repeatery: jakość solarnego repeatera z ogłoszenia</a>
-        <a href="#temat-14">Testy zasięgu: odbiór na Słowacji</a>
-        <a href="#temat-15">Testy zasięgu, ustawienia 2-byte i pomoc: Rumia, prośba o pomoc i widoczność spod Lublina</a>
-        <a href="#temat-16">Testy zasięgu i ustawienia 2-byte: kolejny test po południu</a>
-        <a href="#temat-17">Sprzęt i oprogramowanie: T-Deck</a>
-        <a href="#temat-18">Anteny: fiberglass w repeaterze i antena typu J</a>
-        <a href="#temat-19">Testy zasięgu: Krosno i sygnał kontrolny</a>
-        <a href="#temat-20">Testy zasięgu: Łysula i Krosno wieczorem</a>
-        <a href="#temat-21">Anteny: fiberglass, antena J i testowanie zmian</a>
-        <a href="#temat-22">Lokalne węzły, repeatery i ustawienia 2-byte: Władysławowo, Hel i Elbląg</a>
-        <a href="#temat-23">Testy zasięgu i sprzęt: Rzeszów–Krosno i LilyGo</a>
-        <a href="#temat-24">Anteny i zakłócenia GSM: Biała, Polchowo i filtr wnękowy</a>
-        <a href="#temat-25">Ustawienia 2-byte i pomoc: nowy sprzęt</a>
-        <a href="#temat-26">Raport mesh-raport i publikacja rozmów: profile użytkowników</a>
-        <a href="#temat-27">Życie codzienne, praca i kuchnia: ognisko, pszczoły i wędzarka</a>
-        <a href="#temat-28">Testy zasięgu: Dębica i okolice Strzelina</a>
-        <a href="#os-czasu">Oś tematów</a>
-      </nav>
     </div>
   </div>
 
