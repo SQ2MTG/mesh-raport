@@ -36,6 +36,36 @@
    "last": "2026-12-17"
   },
   {
+   "name": "Ustawienia 2-byte / ścieżki",
+   "slug": "ustawienia-2-byte-sciezki",
+   "occurrences": [
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 2
+    },
+    {
+     "date": "2026-12-16",
+     "count": 4
+    },
+    {
+     "date": "2026-12-17",
+     "count": 3
+    }
+   ],
+   "total": 11,
+   "days": 5,
+   "first": "2026-12-13",
+   "last": "2026-12-17"
+  },
+  {
    "name": "Lokalne węzły i repeatery",
    "slug": "lokalne-wezly-i-repeatery",
    "occurrences": [
@@ -58,41 +88,15 @@
     {
      "date": "2026-12-16",
      "count": 2
-    }
-   ],
-   "total": 9,
-   "days": 5,
-   "first": "2026-12-12",
-   "last": "2026-12-16"
-  },
-  {
-   "name": "Ustawienia 2-byte / ścieżki",
-   "slug": "ustawienia-2-byte-sciezki",
-   "occurrences": [
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-14",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 2
-    },
-    {
-     "date": "2026-12-16",
-     "count": 4
     },
     {
      "date": "2026-12-17",
-     "count": 2
+     "count": 1
     }
    ],
    "total": 10,
-   "days": 5,
-   "first": "2026-12-13",
+   "days": 6,
+   "first": "2026-12-12",
    "last": "2026-12-17"
   },
   {
