@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -24,12 +24,16 @@
     {
      "date": "2026-12-16",
      "count": 4
+    },
+    {
+     "date": "2026-12-17",
+     "count": 1
     }
    ],
-   "total": 14,
-   "days": 5,
+   "total": 15,
+   "days": 6,
    "first": "2026-12-12",
-   "last": "2026-12-16"
+   "last": "2026-12-17"
   },
   {
    "name": "Lokalne węzły i repeatery",
@@ -346,12 +350,16 @@
     {
      "date": "2026-12-16",
      "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "count": 1
     }
    ],
-   "total": 3,
-   "days": 3,
+   "total": 4,
+   "days": 4,
    "first": "2026-12-12",
-   "last": "2026-12-16"
+   "last": "2026-12-17"
   },
   {
    "name": "Repeatery — lokalizacje i zgody",
