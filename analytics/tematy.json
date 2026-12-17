@@ -27,10 +27,10 @@
         },
         {
           "date": "2026-12-17",
-          "count": 8
+          "count": 9
         }
       ],
-      "total": 22,
+      "total": 23,
       "days": 6,
       "first": "2026-12-12",
       "last": "2026-12-17"
@@ -204,12 +204,16 @@
         {
           "date": "2026-12-16",
           "count": 2
+        },
+        {
+          "date": "2026-12-17",
+          "count": 1
         }
       ],
-      "total": 5,
-      "days": 4,
+      "total": 6,
+      "days": 5,
       "first": "2026-12-12",
-      "last": "2026-12-16"
+      "last": "2026-12-17"
     },
     {
       "name": "Sprzęt i oprogramowanie",
@@ -226,12 +230,16 @@
         {
           "date": "2026-12-16",
           "count": 3
+        },
+        {
+          "date": "2026-12-17",
+          "count": 1
         }
       ],
-      "total": 5,
-      "days": 3,
+      "total": 6,
+      "days": 4,
       "first": "2026-12-14",
-      "last": "2026-12-16"
+      "last": "2026-12-17"
     },
     {
       "name": "Zasilanie solarne i akumulatory",
