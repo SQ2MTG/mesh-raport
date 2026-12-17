@@ -8,17 +8,19 @@
       "miejscowosc": null,
       "praca": null,
       "hobby": [
-        "gotowanie"
+        "gotowanie",
+        "ognisko",
+        "pszczoły (planowane)"
       ],
       "urzadzenia": [],
       "repeatery": [
         "RED-01 SOLAR-YAGI"
       ],
-      "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik).",
+      "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły.",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 233,
+      "wiadomosci": 250,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-17 17:56",
+      "ostatni": "2026-12-17 18:28",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -67,9 +69,9 @@
       ],
       "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
       "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-      "wiadomosci": 76,
+      "wiadomosci": 80,
       "pierwszy": "2026-12-12 09:34",
-      "ostatni": "2026-12-17 17:51",
+      "ostatni": "2026-12-17 18:24",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -156,9 +158,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-      "wiadomosci": 61,
+      "wiadomosci": 62,
       "pierwszy": "2026-12-12 18:56",
-      "ostatni": "2026-12-17 14:03",
+      "ostatni": "2026-12-17 18:13",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -310,6 +312,42 @@
         "Raport mesh-raport i publikacja rozmów",
         "Testy zasięgu nocne i poranne",
         "Święta i przygotowania"
+      ]
+    },
+    {
+      "nick": "SQ2MTG T-Deck",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [
+        "wędzenie",
+        "pszczoły (planowane ule)"
+      ],
+      "urzadzenia": [
+        "T-Deck"
+      ],
+      "repeatery": [],
+      "opis": "Twórca strony raportu dobowego kanału #public (mesh-raport); używa T-Deck. Ma wędzarkę i planuje kupić ule na wiosnę.",
+      "pewnosc": "Urządzenie z nicku; znak SQ2 to tylko region.",
+      "wiadomosci": 42,
+      "pierwszy": "2026-12-12 18:45",
+      "ostatni": "2026-12-17 18:26",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-17"
+      ],
+      "tematy": [
+        "Najaktywniejsi",
+        "Raport mesh-raport i publikacja rozmów",
+        "Rozrywka, żarty i linki"
       ]
     },
     {
@@ -519,34 +557,38 @@
       ]
     },
     {
-      "nick": "SQ2MTG T-Deck",
+      "nick": "C2H50H",
       "imie": null,
-      "miejscowosc": null,
+      "miejscowosc": {
+        "wartosc": "Puck",
+        "zrodlo": "wiadomosci"
+      },
       "praca": null,
       "hobby": [],
-      "urzadzenia": [
-        "T-Deck"
-      ],
+      "urzadzenia": [],
       "repeatery": [],
-      "opis": "Twórca strony raportu dobowego kanału #public (mesh-raport); używa T-Deck.",
-      "pewnosc": "Urządzenie z nicku; znak SQ2 to tylko region.",
-      "wiadomosci": 32,
-      "pierwszy": "2026-12-12 18:45",
-      "ostatni": "2026-12-16 22:54",
+      "opis": "Uczestnik z Pucka; companionem bezpośrednio widzi repeater na Helu.",
+      "pewnosc": "Puck z własnej deklaracji (ja z pucka).",
+      "wiadomosci": 31,
+      "pierwszy": "2026-12-14 18:35",
+      "ostatni": "2026-12-17 18:18",
       "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
+        "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-17"
       ],
       "rozpoczete_rozmowy_dni": [
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-14",
+        "2026-12-15"
       ],
       "tematy": [
+        "Lokalne węzły i repeatery: Władysławowo",
+        "Loty i łączność z samolotu: LO492 i zorza",
         "Najaktywniejsi",
-        "Raport mesh-raport i publikacja rozmów",
-        "Rozrywka, żarty i linki"
+        "Repeater na Helu",
+        "Repeater na Helu: trasa via Hel",
+        "Repeatery — lokalizacje i zgody: węzeł Biała",
+        "Lokalne węzły i repeatery"
       ]
     },
     {
@@ -644,41 +686,6 @@
       "tematy": [
         "Najaktywniejsi",
         "Raport mesh-raport i publikacja rozmów"
-      ]
-    },
-    {
-      "nick": "C2H50H",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Puck",
-        "zrodlo": "wiadomosci"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik z Pucka; companionem bezpośrednio widzi repeater na Helu.",
-      "pewnosc": "Puck z własnej deklaracji (ja z pucka).",
-      "wiadomosci": 29,
-      "pierwszy": "2026-12-14 18:35",
-      "ostatni": "2026-12-17 17:46",
-      "dni_aktywnosci": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-17"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-14",
-        "2026-12-15"
-      ],
-      "tematy": [
-        "Lokalne węzły i repeatery: Władysławowo",
-        "Loty i łączność z samolotu: LO492 i zorza",
-        "Najaktywniejsi",
-        "Repeater na Helu",
-        "Repeater na Helu: trasa via Hel",
-        "Repeatery — lokalizacje i zgody: węzeł Biała",
-        "Lokalne węzły i repeatery"
       ]
     },
     {
@@ -906,9 +913,9 @@
       ],
       "opis": "Uczestnik z Pszczółek z ThinkNode M1 i własnym (chwilowo zdjętym) repeaterem.",
       "pewnosc": "Miejscowość wprost w nicku.",
-      "wiadomosci": 22,
+      "wiadomosci": 23,
       "pierwszy": "2026-12-12 20:04",
-      "ostatni": "2026-12-17 17:55",
+      "ostatni": "2026-12-17 18:07",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1561,6 +1568,33 @@
       ]
     },
     {
+      "nick": "C2H5OH",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [
+        "LilyGo",
+        "filtr wnękowy"
+      ],
+      "repeatery": [],
+      "opis": "Używa urządzenia LilyGo, którego klawiaturę ocenia jako małą; ma filtr wnękowy, o którym pisał w kontekście Polchowa i Białej Rzeki.",
+      "pewnosc": "Powiązanie z Polchowem/Białą Rzeką niepewne — brak deklaracji zamieszkania.",
+      "tematy": [
+        "Anteny",
+        "Sprzęt i oprogramowanie"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-17"
+      ],
+      "wiadomosci": 11,
+      "pierwszy": "2026-12-17 17:48",
+      "ostatni": "2026-12-17 18:05",
+      "dni_aktywnosci": [
+        "2026-12-17"
+      ]
+    },
+    {
       "nick": "JaroB🇵🇱629F61A",
       "imie": null,
       "miejscowosc": null,
@@ -1636,6 +1670,29 @@
       "tematy": [
         "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc",
         "Pomoc i poradniki dla użytkowników"
+      ]
+    },
+    {
+      "nick": "Damian SP8DM",
+      "imie": "Damian",
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Damian, znak SP8DM; wspominał, że szczęśliwie nie czeka go nocna zmiana.",
+      "pewnosc": "Imię z nicku; SP8 to tylko region, miejscowość niepodana.",
+      "wiadomosci": 9,
+      "pierwszy": "2026-12-15 06:57",
+      "ostatni": "2026-12-17 18:32",
+      "dni_aktywnosci": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Rozrywka, żarty i linki"
       ]
     },
     {
@@ -1793,29 +1850,6 @@
       "tematy": [
         "Sprzęt i oprogramowanie",
         "Testy zasięgu"
-      ]
-    },
-    {
-      "nick": "Damian SP8DM",
-      "imie": "Damian",
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Damian, znak SP8DM; wspominał, że szczęśliwie nie czeka go nocna zmiana.",
-      "pewnosc": "Imię z nicku; SP8 to tylko region, miejscowość niepodana.",
-      "wiadomosci": 8,
-      "pierwszy": "2026-12-15 06:57",
-      "ostatni": "2026-12-17 17:40",
-      "dni_aktywnosci": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Rozrywka, żarty i linki"
       ]
     },
     {
@@ -2569,6 +2603,52 @@
       ]
     },
     {
+      "nick": "Mak1tor",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Aktywny uczestnik kanału.",
+      "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
+      "wiadomosci": 5,
+      "pierwszy": "2026-12-16 23:47",
+      "ostatni": "2026-12-17 18:27",
+      "dni_aktywnosci": [
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": []
+    },
+    {
+      "nick": "Marcho",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [
+        "solar node P1"
+      ],
+      "repeatery": [],
+      "opis": "Używa solar node P1 z anteną z zestawu przy północnym oknie, gdzie panel solarny się nie ładuje; odbiera repeater z 25 km tylko w jednym miejscu na parapecie.",
+      "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
+      "tematy": [
+        "Anteny",
+        "Testy zasięgu"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-17"
+      ],
+      "wiadomosci": 5,
+      "pierwszy": "2026-12-17 10:59",
+      "ostatni": "2026-12-17 18:10",
+      "dni_aktywnosci": [
+        "2026-12-17"
+      ]
+    },
+    {
       "nick": "Gc",
       "imie": null,
       "miejscowosc": null,
@@ -3174,24 +3254,31 @@
       ]
     },
     {
-      "nick": "Mak1tor",
+      "nick": "Pajlot",
       "imie": null,
-      "miejscowosc": null,
+      "miejscowosc": {
+        "wartosc": "okolice za Strzelinem",
+        "zrodlo": "wiadomosci"
+      },
       "praca": null,
       "hobby": [],
       "urzadzenia": [],
       "repeatery": [],
-      "opis": "Aktywny uczestnik kanału.",
-      "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-      "wiadomosci": 4,
-      "pierwszy": "2026-12-16 23:47",
-      "ostatni": "2026-12-17 17:39",
-      "dni_aktywnosci": [
-        "2026-12-16",
+      "opis": "Uczestnik z okolic za Strzelinem.",
+      "pewnosc": "Miejscowość z własnej wiadomości.",
+      "tematy": [
+        "Testy zasięgu"
+      ],
+      "rozpoczete_rozmowy_dni": [
         "2026-12-17"
       ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": []
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-14 05:40",
+      "ostatni": "2026-12-17 18:52",
+      "dni_aktywnosci": [
+        "2026-12-14",
+        "2026-12-17"
+      ]
     }
   ]
 }
