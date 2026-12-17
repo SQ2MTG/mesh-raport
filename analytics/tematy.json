@@ -118,6 +118,32 @@
    "last": "2026-12-15"
   },
   {
+   "name": "Anteny",
+   "slug": "anteny",
+   "occurrences": [
+    {
+     "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 2
+    }
+   ],
+   "total": 5,
+   "days": 4,
+   "first": "2026-12-12",
+   "last": "2026-12-16"
+  },
+  {
    "name": "Pogoda i śnieg",
    "slug": "pogoda-i-snieg",
    "occurrences": [
@@ -170,32 +196,6 @@
    "last": "2026-12-16"
   },
   {
-   "name": "Anteny",
-   "slug": "anteny",
-   "occurrences": [
-    {
-     "date": "2026-12-12",
-     "count": 1
-    },
-    {
-     "date": "2026-12-14",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 2
-    }
-   ],
-   "total": 5,
-   "days": 4,
-   "first": "2026-12-12",
-   "last": "2026-12-16"
-  },
-  {
    "name": "Boty, adverty i moderacja",
    "slug": "boty-adverty-i-moderacja",
    "occurrences": [
@@ -216,6 +216,32 @@
    "days": 3,
    "first": "2026-12-13",
    "last": "2026-12-16"
+  },
+  {
+   "name": "Regiony MeshCore",
+   "slug": "regiony-meshcore",
+   "occurrences": [
+    {
+     "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "count": 1
+    }
+   ],
+   "total": 4,
+   "days": 4,
+   "first": "2026-12-12",
+   "last": "2026-12-17"
   },
   {
    "name": "Rozrywka, żarty i linki",
@@ -334,32 +360,6 @@
    "days": 3,
    "first": "2026-12-12",
    "last": "2026-12-16"
-  },
-  {
-   "name": "Regiony MeshCore",
-   "slug": "regiony-meshcore",
-   "occurrences": [
-    {
-     "date": "2026-12-12",
-     "count": 1
-    },
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 1
-    },
-    {
-     "date": "2026-12-17",
-     "count": 1
-    }
-   ],
-   "total": 4,
-   "days": 4,
-   "first": "2026-12-12",
-   "last": "2026-12-17"
   },
   {
    "name": "Repeatery — lokalizacje i zgody",
@@ -492,6 +492,24 @@
    "last": "2026-12-15"
   },
   {
+   "name": "Życie codzienne, praca i kuchnia",
+   "slug": "zycie-codzienne-praca-i-kuchnia",
+   "occurrences": [
+    {
+     "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "count": 1
+    }
+   ],
+   "total": 2,
+   "days": 2,
+   "first": "2026-12-12",
+   "last": "2026-12-17"
+  },
+  {
    "name": "Ogrzewanie domu",
    "slug": "ogrzewanie-domu",
    "occurrences": [
@@ -546,20 +564,6 @@
    "days": 1,
    "first": "2026-12-13",
    "last": "2026-12-13"
-  },
-  {
-   "name": "Życie codzienne, praca i kuchnia",
-   "slug": "zycie-codzienne-praca-i-kuchnia",
-   "occurrences": [
-    {
-     "date": "2026-12-12",
-     "count": 1
-    }
-   ],
-   "total": 1,
-   "days": 1,
-   "first": "2026-12-12",
-   "last": "2026-12-12"
   }
  ]
 }
