@@ -16,15 +16,16 @@
    ],
    "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik).",
    "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-   "wiadomosci": 221,
+   "wiadomosci": 222,
    "pierwszy": "2026-12-12 08:24",
-   "ostatni": "2026-12-16 20:52",
+   "ostatni": "2026-12-17 06:32",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
@@ -45,7 +46,8 @@
     "Propagacja i anomalie sieci",
     "Prywatne wiadomości i kontakt",
     "Raport mesh-raport i publikacja rozmów",
-    "Regiony MeshCore"
+    "Regiony MeshCore",
+    "Życie codzienne, praca i kuchnia"
    ]
   },
   {
@@ -152,14 +154,15 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 54,
+   "wiadomosci": 56,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-16 22:05",
+   "ostatni": "2026-12-17 06:17",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
@@ -180,7 +183,8 @@
     "Testy zasięgu wieczorne i nocne",
     "Testy zasięgu: Leśny Dziadek",
     "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
-    "Boty, adverty i moderacja: obciążenie sieci"
+    "Boty, adverty i moderacja: obciążenie sieci",
+    "Życie codzienne, praca i kuchnia"
    ]
   },
   {
@@ -230,15 +234,16 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 46,
+   "wiadomosci": 47,
    "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-16 22:09",
+   "ostatni": "2026-12-17 06:20",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
@@ -397,15 +402,16 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdańska (prefiks GDA), robi własne kimchi i lubi ostre jedzenie.",
    "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 34,
+   "wiadomosci": 35,
    "pierwszy": "2026-12-12 11:29",
-   "ostatni": "2026-12-16 07:03",
+   "ostatni": "2026-12-17 06:27",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15"
@@ -794,14 +800,15 @@
    "repeatery": [],
    "opis": "Michael z Mielca, używa ThinkNode M1; planuje solarny repeater łączący Mielec z Sandomierzem.",
    "pewnosc": "Imię z nicku; Mielec z własnych powitań i raportów.",
-   "wiadomosci": 24,
+   "wiadomosci": 25,
    "pierwszy": "2026-12-12 09:29",
-   "ostatni": "2026-12-16 20:46",
+   "ostatni": "2026-12-17 06:18",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-14",
@@ -819,7 +826,8 @@
     "Ustawienia 2-byte / ścieżki rano",
     "Wysyłanie i ponawianie wiadomości",
     "Zasilanie solarne i akumulatory",
-    "Zasilanie solarne i akumulatory: przelicznik w TN M1"
+    "Zasilanie solarne i akumulatory: przelicznik w TN M1",
+    "Życie codzienne, praca i kuchnia"
    ]
   },
   {
@@ -1101,6 +1109,72 @@
    ]
   },
   {
+   "nick": "MarWoj 💡",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": null,
+   "wiadomosci": 14,
+   "pierwszy": "2026-12-14 11:42",
+   "ostatni": "2026-12-17 06:45",
+   "dni_aktywnosci": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "tematy": [
+    "Lokalne węzły i repeatery: Koskowa i Włodawa",
+    "Najaktywniejsi",
+    "Rozrywka, żarty i linki",
+    "Testy zasięgu: Leśny Dziadek",
+    "Ustawienia 2-byte / ścieżki późnym wieczorem",
+    "Ustawienia 2-byte / ścieżki rano",
+    "Wysyłanie i ponawianie wiadomości",
+    "Wysyłanie i ponawianie wiadomości: 1B a 2B"
+   ]
+  },
+  {
+   "nick": "White_Wolf_GDN",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Gdańsk",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik z Gdańska (GDN w nicku).",
+   "pewnosc": "Miejscowość tylko z nicku.",
+   "wiadomosci": 14,
+   "pierwszy": "2026-12-12 05:12",
+   "ostatni": "2026-12-17 06:34",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-13"
+   ],
+   "tematy": [
+    "Pogoda i śnieg",
+    "Łączność awaryjna i blackout"
+   ]
+  },
+  {
    "nick": "GKW_SP2BRO",
    "imie": null,
    "miejscowosc": {
@@ -1132,40 +1206,6 @@
     "Repeater na Helu",
     "Repeatery — lokalizacje i zgody",
     "Repeatery — lokalizacje i zgody: nazwy i położenie"
-   ]
-  },
-  {
-   "nick": "MarWoj 💡",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-   "pewnosc": null,
-   "wiadomosci": 13,
-   "pierwszy": "2026-12-14 11:42",
-   "ostatni": "2026-12-16 19:47",
-   "dni_aktywnosci": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16"
-   ],
-   "tematy": [
-    "Lokalne węzły i repeatery: Koskowa i Włodawa",
-    "Najaktywniejsi",
-    "Rozrywka, żarty i linki",
-    "Testy zasięgu: Leśny Dziadek",
-    "Ustawienia 2-byte / ścieżki późnym wieczorem",
-    "Ustawienia 2-byte / ścieżki rano",
-    "Wysyłanie i ponawianie wiadomości",
-    "Wysyłanie i ponawianie wiadomości: 1B a 2B"
    ]
   },
   {
@@ -1227,33 +1267,30 @@
    ]
   },
   {
-   "nick": "White_Wolf_GDN",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Gdańsk",
-    "zrodlo": "nick"
-   },
+   "nick": "Paulina 🐝",
+   "imie": "Paulina",
+   "miejscowosc": null,
    "praca": null,
    "hobby": [],
    "urzadzenia": [],
    "repeatery": [],
-   "opis": "Uczestnik z Gdańska (GDN w nicku).",
-   "pewnosc": "Miejscowość tylko z nicku.",
+   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": null,
    "wiadomosci": 13,
-   "pierwszy": "2026-12-12 05:12",
-   "ostatni": "2026-12-16 09:06",
+   "pierwszy": "2026-12-15 16:25",
+   "ostatni": "2026-12-17 06:45",
    "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
-    "2026-12-13"
+    "2026-12-15"
    ],
    "tematy": [
-    "Pogoda i śnieg",
-    "Łączność awaryjna i blackout"
+    "Ustawienia 2-byte / ścieżki późnym wieczorem",
+    "Wysyłanie i ponawianie wiadomości",
+    "Wysyłanie i ponawianie wiadomości: 1B a 2B"
    ]
   },
   {
@@ -1290,29 +1327,39 @@
    ]
   },
   {
-   "nick": "Paulina 🐝",
-   "imie": "Paulina",
-   "miejscowosc": null,
+   "nick": "PL MOSZCZENICA Daniel 🙋",
+   "imie": "Daniel",
+   "miejscowosc": {
+    "wartosc": "Moszczenica",
+    "zrodlo": "nick"
+   },
    "praca": null,
    "hobby": [],
    "urzadzenia": [],
    "repeatery": [],
-   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-   "pewnosc": null,
+   "opis": "Daniel z Moszczenicy.",
+   "pewnosc": "Imię i miejscowość wprost w nicku.",
    "wiadomosci": 12,
-   "pierwszy": "2026-12-15 16:25",
-   "ostatni": "2026-12-16 20:18",
+   "pierwszy": "2026-12-13 19:05",
+   "ostatni": "2026-12-17 06:16",
    "dni_aktywnosci": [
+    "2026-12-13",
+    "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
-    "2026-12-15"
+    "2026-12-14",
+    "2026-12-16",
+    "2026-12-17"
    ],
    "tematy": [
-    "Ustawienia 2-byte / ścieżki późnym wieczorem",
-    "Wysyłanie i ponawianie wiadomości",
-    "Wysyłanie i ponawianie wiadomości: 1B a 2B"
+    "Rozrywka, żarty i linki",
+    "Testy zasięgu popołudniowe i wieczorne",
+    "Ustawienia 2-byte / ścieżki",
+    "Testy zasięgu: Łysula i odbiór w 2 hopach",
+    "Życie codzienne, praca i kuchnia"
    ]
   },
   {
@@ -1544,40 +1591,6 @@
    "tematy": [
     "Lokalne węzły i repeatery: Koskowa i Włodawa",
     "Rozrywka, żarty i linki"
-   ]
-  },
-  {
-   "nick": "PL MOSZCZENICA Daniel 🙋",
-   "imie": "Daniel",
-   "miejscowosc": {
-    "wartosc": "Moszczenica",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Daniel z Moszczenicy.",
-   "pewnosc": "Imię i miejscowość wprost w nicku.",
-   "wiadomosci": 11,
-   "pierwszy": "2026-12-13 19:05",
-   "ostatni": "2026-12-17 05:52",
-   "dni_aktywnosci": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-14",
-    "2026-12-16"
-   ],
-   "tematy": [
-    "Rozrywka, żarty i linki",
-    "Testy zasięgu popołudniowe i wieczorne",
-    "Ustawienia 2-byte / ścieżki",
-    "Testy zasięgu: Łysula i odbiór w 2 hopach"
    ]
   },
   {
@@ -2296,6 +2309,34 @@
    ]
   },
   {
+   "nick": "Jenot",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [
+    "własny repeater (z powerbankiem, akumulator fabryczny 7000 mAh)"
+   ],
+   "opis": "Deklaruje repeater, do którego doczepił powerbank; akumulator fabryczny 7000 mAh.",
+   "pewnosc": null,
+   "wiadomosci": 5,
+   "pierwszy": "2026-12-12 08:28",
+   "ostatni": "2026-12-17 06:41",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-16"
+   ],
+   "tematy": [
+    "Zasilanie solarne i akumulatory: powerbank przy repeaterze",
+    "Życie codzienne, praca i kuchnia"
+   ]
+  },
+  {
    "nick": "Gc",
    "imie": null,
    "miejscowosc": null,
@@ -2343,32 +2384,6 @@
    "tematy": [
     "Anteny: zmiana na stacjonarną",
     "Lokalne węzły i repeatery: Sierakowice i Kraków"
-   ]
-  },
-  {
-   "nick": "Jenot",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [
-    "własny repeater (z powerbankiem, akumulator fabryczny 7000 mAh)"
-   ],
-   "opis": "Deklaruje repeater, do którego doczepił powerbank; akumulator fabryczny 7000 mAh.",
-   "pewnosc": null,
-   "wiadomosci": 4,
-   "pierwszy": "2026-12-12 08:28",
-   "ostatni": "2026-12-16 15:15",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-16"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-16"
-   ],
-   "tematy": [
-    "Zasilanie solarne i akumulatory: powerbank przy repeaterze"
    ]
   },
   {
