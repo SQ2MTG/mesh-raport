@@ -27,10 +27,44 @@
     },
     {
      "date": "2026-12-17",
-     "count": 5
+     "count": 6
     }
    ],
-   "total": 19,
+   "total": 20,
+   "days": 6,
+   "first": "2026-12-12",
+   "last": "2026-12-17"
+  },
+  {
+   "name": "Lokalne węzły i repeatery",
+   "slug": "lokalne-wezly-i-repeatery",
+   "occurrences": [
+    {
+     "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-14",
+     "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "count": 2
+    },
+    {
+     "date": "2026-12-16",
+     "count": 2
+    },
+    {
+     "date": "2026-12-17",
+     "count": 2
+    }
+   ],
+   "total": 11,
    "days": 6,
    "first": "2026-12-12",
    "last": "2026-12-17"
@@ -66,8 +100,8 @@
    "last": "2026-12-17"
   },
   {
-   "name": "Lokalne węzły i repeatery",
-   "slug": "lokalne-wezly-i-repeatery",
+   "name": "Pogoda i śnieg",
+   "slug": "pogoda-i-snieg",
    "occurrences": [
     {
      "date": "2026-12-12",
@@ -79,22 +113,22 @@
     },
     {
      "date": "2026-12-14",
-     "count": 3
+     "count": 1
     },
     {
      "date": "2026-12-15",
-     "count": 2
+     "count": 1
     },
     {
      "date": "2026-12-16",
-     "count": 2
+     "count": 1
     },
     {
      "date": "2026-12-17",
      "count": 1
     }
    ],
-   "total": 10,
+   "total": 6,
    "days": 6,
    "first": "2026-12-12",
    "last": "2026-12-17"
@@ -152,19 +186,11 @@
    "last": "2026-12-16"
   },
   {
-   "name": "Pogoda i śnieg",
-   "slug": "pogoda-i-snieg",
+   "name": "Boty, adverty i moderacja",
+   "slug": "boty-adverty-i-moderacja",
    "occurrences": [
     {
-     "date": "2026-12-12",
-     "count": 1
-    },
-    {
      "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-14",
      "count": 1
     },
     {
@@ -173,13 +199,17 @@
     },
     {
      "date": "2026-12-16",
+     "count": 2
+    },
+    {
+     "date": "2026-12-17",
      "count": 1
     }
    ],
    "total": 5,
-   "days": 5,
-   "first": "2026-12-12",
-   "last": "2026-12-16"
+   "days": 4,
+   "first": "2026-12-13",
+   "last": "2026-12-17"
   },
   {
    "name": "Sprzęt i oprogramowanie",
@@ -230,32 +260,6 @@
    ],
    "total": 5,
    "days": 5,
-   "first": "2026-12-13",
-   "last": "2026-12-17"
-  },
-  {
-   "name": "Boty, adverty i moderacja",
-   "slug": "boty-adverty-i-moderacja",
-   "occurrences": [
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 2
-    },
-    {
-     "date": "2026-12-17",
-     "count": 1
-    }
-   ],
-   "total": 5,
-   "days": 4,
    "first": "2026-12-13",
    "last": "2026-12-17"
   },
