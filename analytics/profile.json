@@ -156,9 +156,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 59,
+   "wiadomosci": 60,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-17 10:51",
+   "ostatni": "2026-12-17 12:35",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -202,9 +202,9 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 52,
+   "wiadomosci": 53,
    "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-17 10:41",
+   "ostatni": "2026-12-17 12:44",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -234,7 +234,8 @@
     "Boty, adverty i moderacja: obciążenie sieci",
     "Życie codzienne, praca i kuchnia: poranny start pracy",
     "Testy zasięgu",
-    "Boty, adverty i moderacja"
+    "Boty, adverty i moderacja",
+    "Lokalne węzły i repeatery"
    ]
   },
   {
@@ -854,12 +855,13 @@
    "repeatery": [],
    "opis": "Uczestnik z Pucka; companionem bezpośrednio widzi repeater na Helu.",
    "pewnosc": "Puck z własnej deklaracji (ja z pucka).",
-   "wiadomosci": 21,
+   "wiadomosci": 22,
    "pierwszy": "2026-12-14 18:35",
-   "ostatni": "2026-12-15 21:39",
+   "ostatni": "2026-12-17 12:39",
    "dni_aktywnosci": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-14",
@@ -2365,9 +2367,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 5,
+   "wiadomosci": 6,
    "pierwszy": "2026-12-15 11:30",
-   "ostatni": "2026-12-17 07:42",
+   "ostatni": "2026-12-17 12:29",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
@@ -2377,7 +2379,8 @@
     "2026-12-17"
    ],
    "tematy": [
-    "Życie codzienne, praca i kuchnia: poranny start pracy"
+    "Życie codzienne, praca i kuchnia: poranny start pracy",
+    "Lokalne węzły i repeatery"
    ]
   },
   {
