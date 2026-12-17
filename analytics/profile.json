@@ -202,9 +202,9 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 53,
+   "wiadomosci": 59,
    "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-17 12:44",
+   "ostatni": "2026-12-17 13:47",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -756,6 +756,54 @@
    ]
   },
   {
+   "nick": "MichaelC7",
+   "imie": "Michael",
+   "miejscowosc": {
+    "wartosc": "Mielec",
+    "zrodlo": "wiadomosci"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [
+    "ThinkNode M1"
+   ],
+   "repeatery": [
+    "własny repeater z płytki pod zasilaczem, antena ok. 12 cm (SWR)"
+   ],
+   "opis": "Michael z Mielca, używa ThinkNode M1; ma własny repeater z płytki pod zasilaczem z anteną ok. 12 cm zmierzoną pod SWR i planuje solarny repeater łączący Mielec z Sandomierzem.",
+   "pewnosc": "Imię z nicku; Mielec z własnych powitań i raportów.",
+   "wiadomosci": 26,
+   "pierwszy": "2026-12-12 09:29",
+   "ostatni": "2026-12-17 13:56",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "tematy": [
+    "Anteny: moc companiona",
+    "Home Assistant",
+    "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc",
+    "Najaktywniejsi",
+    "Pogoda i śnieg",
+    "Prywatność lokalizacji",
+    "Testy zasięgu: Leśny Dziadek",
+    "Ustawienia 2-byte / ścieżki",
+    "Ustawienia 2-byte / ścieżki rano",
+    "Wysyłanie i ponawianie wiadomości",
+    "Zasilanie solarne i akumulatory",
+    "Zasilanie solarne i akumulatory: przelicznik w TN M1",
+    "Życie codzienne, praca i kuchnia",
+    "Lokalne węzły i repeatery"
+   ]
+  },
+  {
    "nick": "Bleade",
    "imie": null,
    "miejscowosc": {
@@ -795,51 +843,6 @@
     "Testy zasięgu po 13:00",
     "Testy zasięgu poranne",
     "Święta i przygotowania"
-   ]
-  },
-  {
-   "nick": "MichaelC7",
-   "imie": "Michael",
-   "miejscowosc": {
-    "wartosc": "Mielec",
-    "zrodlo": "wiadomosci"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [
-    "ThinkNode M1"
-   ],
-   "repeatery": [],
-   "opis": "Michael z Mielca, używa ThinkNode M1; planuje solarny repeater łączący Mielec z Sandomierzem.",
-   "pewnosc": "Imię z nicku; Mielec z własnych powitań i raportów.",
-   "wiadomosci": 25,
-   "pierwszy": "2026-12-12 09:29",
-   "ostatni": "2026-12-17 06:18",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "tematy": [
-    "Anteny: moc companiona",
-    "Home Assistant",
-    "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc",
-    "Najaktywniejsi",
-    "Pogoda i śnieg",
-    "Prywatność lokalizacji",
-    "Testy zasięgu: Leśny Dziadek",
-    "Ustawienia 2-byte / ścieżki",
-    "Ustawienia 2-byte / ścieżki rano",
-    "Wysyłanie i ponawianie wiadomości",
-    "Zasilanie solarne i akumulatory",
-    "Zasilanie solarne i akumulatory: przelicznik w TN M1",
-    "Życie codzienne, praca i kuchnia"
    ]
   },
   {
@@ -971,6 +974,39 @@
    ]
   },
   {
+   "nick": "KNS_KK",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": null,
+   "wiadomosci": 17,
+   "pierwszy": "2026-12-12 12:39",
+   "ostatni": "2026-12-17 13:57",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-14",
+    "2026-12-15"
+   ],
+   "tematy": [
+    "Lokalne węzły i repeatery: Koskowa i Włodawa",
+    "Rozrywka, żarty i linki",
+    "Pogoda i śnieg",
+    "Lokalne węzły i repeatery",
+    "Testy zasięgu"
+   ]
+  },
+  {
    "nick": "GA_RUSTI_⚓",
    "imie": null,
    "miejscowosc": {
@@ -1067,6 +1103,36 @@
    ]
   },
   {
+   "nick": "OM0AJA - Jozef🏡☀️",
+   "imie": "Jozef",
+   "miejscowosc": {
+    "wartosc": "Słowacja",
+    "zrodlo": "wiadomosci"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; odbiera w Šarišských Michalian; znak OM0 to Słowacja.",
+   "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
+   "wiadomosci": 16,
+   "pierwszy": "2026-12-12 07:08",
+   "ostatni": "2026-12-17 13:53",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-17"
+   ],
+   "tematy": [
+    "Życie codzienne, praca i kuchnia",
+    "Testy zasięgu"
+   ]
+  },
+  {
    "nick": "Jekamon",
    "imie": null,
    "miejscowosc": {
@@ -1099,29 +1165,32 @@
    ]
   },
   {
-   "nick": "OM0AJA - Jozef🏡☀️",
-   "imie": "Jozef",
-   "miejscowosc": {
-    "wartosc": "Słowacja",
-    "zrodlo": "wiadomosci"
-   },
+   "nick": "Paulina 🐝",
+   "imie": "Paulina",
+   "miejscowosc": null,
    "praca": null,
    "hobby": [],
    "urzadzenia": [],
    "repeatery": [],
-   "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; znak OM0 to Słowacja.",
-   "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
-   "wiadomosci": 14,
-   "pierwszy": "2026-12-12 07:08",
-   "ostatni": "2026-12-16 22:13",
+   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": null,
+   "wiadomosci": 15,
+   "pierwszy": "2026-12-15 16:25",
+   "ostatni": "2026-12-17 13:06",
    "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-16"
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
    ],
-   "rozpoczete_rozmowy_dni": [],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-15",
+    "2026-12-17"
+   ],
    "tematy": [
-    "Życie codzienne, praca i kuchnia"
+    "Ustawienia 2-byte / ścieżki późnym wieczorem",
+    "Wysyłanie i ponawianie wiadomości",
+    "Wysyłanie i ponawianie wiadomości: 1B a 2B",
+    "Pogoda i śnieg"
    ]
   },
   {
@@ -1280,33 +1349,6 @@
    "tematy": [
     "Mapa mesh i narzędzia sieciowe",
     "Testy zasięgu nocne i poranne"
-   ]
-  },
-  {
-   "nick": "Paulina 🐝",
-   "imie": "Paulina",
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-   "pewnosc": null,
-   "wiadomosci": 13,
-   "pierwszy": "2026-12-15 16:25",
-   "ostatni": "2026-12-17 06:45",
-   "dni_aktywnosci": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-15"
-   ],
-   "tematy": [
-    "Ustawienia 2-byte / ścieżki późnym wieczorem",
-    "Wysyłanie i ponawianie wiadomości",
-    "Wysyłanie i ponawianie wiadomości: 1B a 2B"
    ]
   },
   {
@@ -1581,36 +1623,6 @@
    "tematy": [
     "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc",
     "Pomoc i poradniki dla użytkowników"
-   ]
-  },
-  {
-   "nick": "KNS_KK",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-   "pewnosc": null,
-   "wiadomosci": 9,
-   "pierwszy": "2026-12-12 12:39",
-   "ostatni": "2026-12-17 08:02",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-14",
-    "2026-12-15"
-   ],
-   "tematy": [
-    "Lokalne węzły i repeatery: Koskowa i Włodawa",
-    "Rozrywka, żarty i linki"
    ]
   },
   {
@@ -2128,6 +2140,32 @@
    ]
   },
   {
+   "nick": "RLU SIMER",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
+   "wiadomosci": 6,
+   "pierwszy": "2026-12-15 11:30",
+   "ostatni": "2026-12-17 12:29",
+   "dni_aktywnosci": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-17"
+   ],
+   "tematy": [
+    "Życie codzienne, praca i kuchnia: poranny start pracy",
+    "Lokalne węzły i repeatery"
+   ]
+  },
+  {
    "nick": "Damian SP8DM",
    "imie": "Damian",
    "miejscowosc": null,
@@ -2358,29 +2396,30 @@
    ]
   },
   {
-   "nick": "RLU SIMER",
+   "nick": "SQ2SIT-PORTABLE",
    "imie": null,
    "miejscowosc": null,
    "praca": null,
    "hobby": [],
    "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-   "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 6,
-   "pierwszy": "2026-12-15 11:30",
-   "ostatni": "2026-12-17 12:29",
+   "repeatery": [
+    "testowy repeater we Władysławowie (wystawiony przez siebie, na maszcie 4 m)"
+   ],
+   "opis": "Wystawił testowy repeater we Władysławowie i planuje przenieść go wyżej, na wysokość 3. piętra.",
+   "pewnosc": "Lokalizacja repeatera nie oznacza zamieszkania we Władysławowie.",
+   "wiadomosci": 5,
+   "pierwszy": "2026-12-15 07:48",
+   "ostatni": "2026-12-17 13:00",
    "dni_aktywnosci": [
     "2026-12-15",
-    "2026-12-16",
     "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
-    "2026-12-17"
+    "2026-12-15"
    ],
    "tematy": [
-    "Życie codzienne, praca i kuchnia: poranny start pracy",
-    "Lokalne węzły i repeatery"
+    "Lokalne węzły i repeatery: Władysławowo",
+    "Testy zasięgu: raporty z Rumi"
    ]
   },
   {
@@ -2805,32 +2844,6 @@
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
     "Testy zasięgu nocne i poranne"
-   ]
-  },
-  {
-   "nick": "SQ2SIT-PORTABLE",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [
-    "testowy repeater we Władysławowie (wystawiony przez siebie, na maszcie 4 m)"
-   ],
-   "opis": "Wystawił testowy repeater we Władysławowie i planuje przenieść go wyżej, na wysokość 3. piętra.",
-   "pewnosc": "Lokalizacja repeatera nie oznacza zamieszkania we Władysławowie.",
-   "wiadomosci": 4,
-   "pierwszy": "2026-12-15 07:48",
-   "ostatni": "2026-12-15 12:01",
-   "dni_aktywnosci": [
-    "2026-12-15"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-15"
-   ],
-   "tematy": [
-    "Lokalne węzły i repeatery: Władysławowo",
-    "Testy zasięgu: raporty z Rumi"
    ]
   },
   {
