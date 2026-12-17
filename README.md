@@ -11,8 +11,8 @@ Raport jest generowany automatycznie przez agenta AI (Muse) na podstawie publicz
 ### Raport dnia
 - Bieżący dzień regenerowany z całego dnia przy każdej aktualizacji.
 - Wersja **krótka** (lista tematów) i **rozwinięta** (sekcje tematyczne z osią czasu) — przełącznik na stronie.
-- Treść skupia się na **tematach rozmów i ustaleniach**, bez cytowania i bez podawania, kto co komu powiedział.
-- Powitania są pomijane; wymieniane są tylko osoby, które danego dnia **rozpoczęły rozmowę** (sekcja „Rozmowy rozpoczęli”).
+- Treść skupia się na **tematach rozmów i ustaleniach**, bez cytatów dosłownych, ale z **uczestnikami każdego tematu**: nicki przy wypowiedziach, planach i ustaleniach, linia „Rozmawiali:” pod każdą sekcją wersji rozwiniętej i nicki głównych uczestników przy tematach wersji krótkiej — bez anonimowych zwrotów typu „rozmowa zeszła” czy „wskazano też”.
+- Powitania są pomijane; osoby, które danego dnia **rozpoczęły rozmowę**, wymieniane są w sekcji „Rozmowy rozpoczęli”.
 - Testy zasięgu i raporty hopów grupowane w jeden zbiorczy punkt.
 - Statystyki dnia: liczba wiadomości, nadawców, zakres godzin, najaktywniejsi.
 - **Nicki nadawców/adresatów na czerwono** w całym raporcie; kliknięcie nicku użytkownika z profilem przenosi do jego strony profilowej.
@@ -56,6 +56,7 @@ Raport jest generowany automatycznie przez agenta AI (Muse) na podstawie publicz
 ## Lista zmian i aktualizacji
 
 ### 17.12.2026
+- Raport podaje **uczestników każdego tematu**: nicki wplecione w treść sekcji przy wypowiedziach, planach i ustaleniach, linia „Rozmawiali:” pod każdą sekcją wersji rozwiniętej oraz nicki głównych uczestników przy tematach wersji krótkiej i w wieczornym podsumowaniu. Koniec anonimowych zwrotów „rozmowa zeszła” / „wskazano też” / „gadano” bez podmiotu; raport dnia i archiwum 12–17.12 przepisane z uczestnikami, a automaty (godzinny i wieczorny) mają nową zasadę wpisaną w instrukcje i kontrolę jakości.
 - Usunięto przyciski nawigacyjne („chipsy”) z tytułami sekcji tematycznych pod przełącznikiem „Krótka wersja / Rozwinięta” — zasłaniały połowę strony. Został sam przełącznik wersji; automat godzinny ma zakaz ich przywracania, a kontrola jakości sprawdza ich brak.
 
 ### 16.12.2026
