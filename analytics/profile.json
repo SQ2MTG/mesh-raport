@@ -234,9 +234,9 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 47,
+   "wiadomosci": 48,
    "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-17 06:20",
+   "ostatni": "2026-12-17 07:54",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -262,7 +262,8 @@
     "Wysyłanie i ponawianie wiadomości: 1B a 2B",
     "Zasilanie solarne i akumulatory",
     "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
-    "Boty, adverty i moderacja: obciążenie sieci"
+    "Boty, adverty i moderacja: obciążenie sieci",
+    "Życie codzienne, praca i kuchnia: poranny start pracy"
    ]
   },
   {
@@ -2334,6 +2335,31 @@
    "tematy": [
     "Zasilanie solarne i akumulatory: powerbank przy repeaterze",
     "Życie codzienne, praca i kuchnia"
+   ]
+  },
+  {
+   "nick": "RLU SIMER",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
+   "wiadomosci": 5,
+   "pierwszy": "2026-12-15 11:30",
+   "ostatni": "2026-12-17 07:42",
+   "dni_aktywnosci": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-17"
+   ],
+   "tematy": [
+    "Życie codzienne, praca i kuchnia: poranny start pracy"
    ]
   },
   {
