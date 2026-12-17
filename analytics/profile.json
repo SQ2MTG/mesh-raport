@@ -51,6 +51,56 @@
       ]
     },
     {
+      "nick": "GWE_RUM_G4",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Rumia",
+        "zrodlo": "wiadomosci"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [
+        "antena typu J w repeaterze na nRF, zestrojona NanoVNA na 869,6 MHz"
+      ],
+      "repeatery": [
+        "własny repeater (Rumia)"
+      ],
+      "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
+      "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
+      "wiadomosci": 69,
+      "pierwszy": "2026-12-12 09:34",
+      "ostatni": "2026-12-17 16:33",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "tematy": [
+        "Lokalne węzły i repeatery: Sierakowice bez zasięgu",
+        "Lokalne węzły i repeatery: Sierakowice i Kraków",
+        "Lokalne węzły i repeatery: Władysławowo",
+        "Mapa mesh i narzędzia sieciowe",
+        "Najaktywniejsi",
+        "Pogoda i śnieg: deszcz, breja i ocieplenie",
+        "Propagacja i anomalie sieci",
+        "Repeater na Helu",
+        "Repeatery — lokalizacje i zgody",
+        "Testy zasięgu nocne i poranne",
+        "Testy zasięgu po 13:00",
+        "Testy zasięgu popołudniowe i wieczorne",
+        "Testy zasięgu",
+        "Ustawienia 2-byte / ścieżki",
+        "Boty, adverty i moderacja"
+      ]
+    },
+    {
       "nick": "CG_medzik",
       "imie": null,
       "miejscowosc": {
@@ -92,54 +142,6 @@
         "Rozrywka, żarty i linki",
         "Raport mesh-raport: nowe funkcje",
         "Sprzęt i oprogramowanie: drugi repeater na RAK4631"
-      ]
-    },
-    {
-      "nick": "GWE_RUM_G4",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Rumia",
-        "zrodlo": "wiadomosci"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [
-        "własny repeater (Rumia)"
-      ],
-      "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
-      "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-      "wiadomosci": 65,
-      "pierwszy": "2026-12-12 09:34",
-      "ostatni": "2026-12-17 14:34",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-14",
-        "2026-12-15"
-      ],
-      "tematy": [
-        "Lokalne węzły i repeatery: Sierakowice bez zasięgu",
-        "Lokalne węzły i repeatery: Sierakowice i Kraków",
-        "Lokalne węzły i repeatery: Władysławowo",
-        "Mapa mesh i narzędzia sieciowe",
-        "Najaktywniejsi",
-        "Pogoda i śnieg: deszcz, breja i ocieplenie",
-        "Propagacja i anomalie sieci",
-        "Repeater na Helu",
-        "Repeatery — lokalizacje i zgody",
-        "Testy zasięgu nocne i poranne",
-        "Testy zasięgu po 13:00",
-        "Testy zasięgu popołudniowe i wieczorne",
-        "Testy zasięgu",
-        "Ustawienia 2-byte / ścieżki",
-        "Boty, adverty i moderacja"
       ]
     },
     {
@@ -309,6 +311,53 @@
       ]
     },
     {
+      "nick": "BlueBitHomev4",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Koleczkowo",
+        "zrodlo": "wiadomosci"
+      },
+      "praca": null,
+      "hobby": [
+        "narty / turystyka zimowa"
+      ],
+      "urzadzenia": [
+        "RAK4631"
+      ],
+      "repeatery": [
+        "własne repeatery (Koleczkowo)"
+      ],
+      "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem.",
+      "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
+      "wiadomosci": 39,
+      "pierwszy": "2026-12-12 13:23",
+      "ostatni": "2026-12-17 16:14",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-15",
+        "2026-12-17"
+      ],
+      "tematy": [
+        "Home Assistant",
+        "Najaktywniejsi",
+        "Ogrzewanie domu: pellet a pompa ciepła",
+        "Pogoda i śnieg: 7°C, Kartuzy i słońce",
+        "Pogoda i śnieg: ciepło i odwilż",
+        "Pogoda i śnieg: deszcz, breja i ocieplenie",
+        "Regiony MeshCore",
+        "Testy zasięgu",
+        "Łączność awaryjna i blackout: kopalnie węgla",
+        "Sprzęt i oprogramowanie: drugi repeater na RAK4631"
+      ]
+    },
+    {
       "nick": "ArchEnemy_GDA",
       "imie": null,
       "miejscowosc": {
@@ -353,52 +402,6 @@
         "Repeatery — lokalizacje i zgody",
         "Room servery i kanały",
         "Testy zasięgu: Budka_GPU"
-      ]
-    },
-    {
-      "nick": "BlueBitHomev4",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Koleczkowo",
-        "zrodlo": "wiadomosci"
-      },
-      "praca": null,
-      "hobby": [
-        "narty / turystyka zimowa"
-      ],
-      "urzadzenia": [
-        "RAK4631"
-      ],
-      "repeatery": [
-        "własne repeatery (Koleczkowo)"
-      ],
-      "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem.",
-      "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
-      "wiadomosci": 37,
-      "pierwszy": "2026-12-12 13:23",
-      "ostatni": "2026-12-17 11:16",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-15"
-      ],
-      "tematy": [
-        "Home Assistant",
-        "Najaktywniejsi",
-        "Ogrzewanie domu: pellet a pompa ciepła",
-        "Pogoda i śnieg: 7°C, Kartuzy i słońce",
-        "Pogoda i śnieg: ciepło i odwilż",
-        "Pogoda i śnieg: deszcz, breja i ocieplenie",
-        "Regiony MeshCore",
-        "Testy zasięgu",
-        "Łączność awaryjna i blackout: kopalnie węgla",
-        "Sprzęt i oprogramowanie: drugi repeater na RAK4631"
       ]
     },
     {
@@ -642,6 +645,48 @@
       ]
     },
     {
+      "nick": "igor-GND🐳",
+      "imie": "Igor",
+      "miejscowosc": {
+        "wartosc": "Jantar",
+        "zrodlo": "wiadomosci"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [
+        "własny repeater (Jantar)"
+      ],
+      "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek.",
+      "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
+      "wiadomosci": 28,
+      "pierwszy": "2026-12-12 10:45",
+      "ostatni": "2026-12-17 16:06",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-15"
+      ],
+      "tematy": [
+        "Anteny",
+        "Lokalne węzły i repeatery",
+        "Loty i łączność z samolotu: LO492 i zorza",
+        "Pogoda i śnieg",
+        "Pogoda i śnieg: deszcz, breja i ocieplenie",
+        "Repeater na Helu",
+        "Repeater na Helu: odbiór bezpośredni i airtime",
+        "Testy zasięgu między regionami"
+      ]
+    },
+    {
       "nick": "WU_Xiao☠️",
       "imie": null,
       "miejscowosc": null,
@@ -668,48 +713,6 @@
         "Lot do Tromsø",
         "Loty i łączność z samolotu: LO492 i zorza",
         "Najaktywniejsi"
-      ]
-    },
-    {
-      "nick": "igor-GND🐳",
-      "imie": "Igor",
-      "miejscowosc": {
-        "wartosc": "Jantar",
-        "zrodlo": "wiadomosci"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [
-        "własny repeater (Jantar)"
-      ],
-      "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek.",
-      "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-      "wiadomosci": 27,
-      "pierwszy": "2026-12-12 10:45",
-      "ostatni": "2026-12-17 05:05",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-15"
-      ],
-      "tematy": [
-        "Anteny",
-        "Lokalne węzły i repeatery",
-        "Loty i łączność z samolotu: LO492 i zorza",
-        "Pogoda i śnieg",
-        "Pogoda i śnieg: deszcz, breja i ocieplenie",
-        "Repeater na Helu",
-        "Repeater na Helu: odbiór bezpośredni i airtime",
-        "Testy zasięgu między regionami"
       ]
     },
     {
@@ -990,12 +993,13 @@
       ],
       "opis": "Uczestnik z Pszczółek z ThinkNode M1 i własnym (chwilowo zdjętym) repeaterem.",
       "pewnosc": "Miejscowość wprost w nicku.",
-      "wiadomosci": 18,
+      "wiadomosci": 19,
       "pierwszy": "2026-12-12 20:04",
-      "ostatni": "2026-12-13 23:08",
+      "ostatni": "2026-12-17 16:08",
       "dni_aktywnosci": [
         "2026-12-12",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-17"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12"
@@ -1732,6 +1736,37 @@
       ]
     },
     {
+      "nick": "CCH DiVeR 🚘",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Chełmno",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału oznaczony prefiksem CCH (powiat chełmiński), w wersji mobilnej/automobilowej nicku.",
+      "pewnosc": "CCH = prefiks tablic powiatu chełmińskiego.",
+      "wiadomosci": 8,
+      "pierwszy": "2026-12-12 14:03",
+      "ostatni": "2026-12-17 16:28",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-15"
+      ],
+      "tematy": [
+        "Mapa mesh i narzędzia sieciowe",
+        "Pogoda i śnieg: deszcz, breja i ocieplenie",
+        "Testy zasięgu: raporty z Rumi"
+      ]
+    },
+    {
       "nick": "AM",
       "imie": null,
       "miejscowosc": null,
@@ -1758,36 +1793,6 @@
         "Room servery i kanały",
         "Testy zasięgu nocne i poranne",
         "Święta i przygotowania"
-      ]
-    },
-    {
-      "nick": "CCH DiVeR 🚘",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Chełmno",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik kanału oznaczony prefiksem CCH (powiat chełmiński), w wersji mobilnej/automobilowej nicku.",
-      "pewnosc": "CCH = prefiks tablic powiatu chełmińskiego.",
-      "wiadomosci": 7,
-      "pierwszy": "2026-12-12 14:03",
-      "ostatni": "2026-12-15 09:40",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-14",
-        "2026-12-15"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-15"
-      ],
-      "tematy": [
-        "Mapa mesh i narzędzia sieciowe",
-        "Pogoda i śnieg: deszcz, breja i ocieplenie",
-        "Testy zasięgu: raporty z Rumi"
       ]
     },
     {
@@ -1928,6 +1933,34 @@
       ]
     },
     {
+      "nick": "EPOK🇵🇱",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": null,
+      "wiadomosci": 7,
+      "pierwszy": "2026-12-12 13:49",
+      "ostatni": "2026-12-17 16:29",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-15",
+        "2026-12-16"
+      ],
+      "tematy": [
+        "Pogoda i śnieg: 7°C, Kartuzy i słońce",
+        "Pogoda i śnieg: deszcz, breja i ocieplenie"
+      ]
+    },
+    {
       "nick": "ELB_TM3RTR66",
       "imie": null,
       "miejscowosc": {
@@ -1954,33 +1987,6 @@
       "tematy": [
         "Pogoda i śnieg: deszcz, breja i ocieplenie",
         "Testy zasięgu po 13:00"
-      ]
-    },
-    {
-      "nick": "EPOK🇵🇱",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-      "pewnosc": null,
-      "wiadomosci": 6,
-      "pierwszy": "2026-12-12 13:49",
-      "ostatni": "2026-12-16 14:02",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-15",
-        "2026-12-16"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-15",
-        "2026-12-16"
-      ],
-      "tematy": [
-        "Pogoda i śnieg: 7°C, Kartuzy i słońce",
-        "Pogoda i śnieg: deszcz, breja i ocieplenie"
       ]
     },
     {
