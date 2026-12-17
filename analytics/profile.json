@@ -370,9 +370,9 @@
    ],
    "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem.",
    "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
-   "wiadomosci": 36,
+   "wiadomosci": 37,
    "pierwszy": "2026-12-12 13:23",
-   "ostatni": "2026-12-17 08:21",
+   "ostatni": "2026-12-17 11:16",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -585,13 +585,14 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku).",
    "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 28,
+   "wiadomosci": 29,
    "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2026-12-14 20:47",
+   "ostatni": "2026-12-17 11:31",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-17"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13"
