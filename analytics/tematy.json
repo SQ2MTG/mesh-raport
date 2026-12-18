@@ -65,10 +65,10 @@
     },
     {
      "date": "2026-12-18",
-     "count": 1
+     "count": 2
     }
    ],
-   "total": 17,
+   "total": 18,
    "days": 6,
    "first": "2026-12-13",
    "last": "2026-12-18"
@@ -103,11 +103,131 @@
     },
     {
      "date": "2026-12-18",
+     "count": 4
+    }
+   ],
+   "total": 17,
+   "days": 7,
+   "first": "2026-12-12",
+   "last": "2026-12-18"
+  },
+  {
+   "name": "Sprzęt i oprogramowanie",
+   "slug": "sprzet-i-oprogramowanie",
+   "occurrences": [
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 3
+    },
+    {
+     "date": "2026-12-17",
+     "count": 4
+    },
+    {
+     "date": "2026-12-18",
      "count": 3
     }
    ],
-   "total": 16,
-   "days": 7,
+   "total": 12,
+   "days": 5,
+   "first": "2026-12-14",
+   "last": "2026-12-18"
+  },
+  {
+   "name": "Anteny",
+   "slug": "anteny",
+   "occurrences": [
+    {
+     "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 2
+    },
+    {
+     "date": "2026-12-17",
+     "count": 4
+    },
+    {
+     "date": "2026-12-18",
+     "count": 1
+    }
+   ],
+   "total": 10,
+   "days": 6,
+   "first": "2026-12-12",
+   "last": "2026-12-18"
+  },
+  {
+   "name": "Repeater na Helu",
+   "slug": "repeater-na-helu",
+   "occurrences": [
+    {
+     "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-13",
+     "count": 2
+    },
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 2
+    },
+    {
+     "date": "2026-12-17",
+     "count": 1
+    },
+    {
+     "date": "2026-12-18",
+     "count": 2
+    }
+   ],
+   "total": 9,
+   "days": 6,
+   "first": "2026-12-12",
+   "last": "2026-12-18"
+  },
+  {
+   "name": "Życie codzienne, praca i kuchnia",
+   "slug": "zycie-codzienne-praca-i-kuchnia",
+   "occurrences": [
+    {
+     "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "count": 3
+    },
+    {
+     "date": "2026-12-18",
+     "count": 4
+    }
+   ],
+   "total": 8,
+   "days": 3,
    "first": "2026-12-12",
    "last": "2026-12-18"
   },
@@ -146,130 +266,6 @@
    "last": "2026-12-17"
   },
   {
-   "name": "Repeater na Helu",
-   "slug": "repeater-na-helu",
-   "occurrences": [
-    {
-     "date": "2026-12-12",
-     "count": 1
-    },
-    {
-     "date": "2026-12-13",
-     "count": 2
-    },
-    {
-     "date": "2026-12-14",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 2
-    },
-    {
-     "date": "2026-12-17",
-     "count": 1
-    },
-    {
-     "date": "2026-12-18",
-     "count": 1
-    }
-   ],
-   "total": 8,
-   "days": 6,
-   "first": "2026-12-12",
-   "last": "2026-12-18"
-  },
-  {
-   "name": "Boty, adverty i moderacja",
-   "slug": "boty-adverty-i-moderacja",
-   "occurrences": [
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 2
-    },
-    {
-     "date": "2026-12-17",
-     "count": 2
-    }
-   ],
-   "total": 6,
-   "days": 4,
-   "first": "2026-12-13",
-   "last": "2026-12-17"
-  },
-  {
-   "name": "Anteny",
-   "slug": "anteny",
-   "occurrences": [
-    {
-     "date": "2026-12-12",
-     "count": 1
-    },
-    {
-     "date": "2026-12-14",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 2
-    },
-    {
-     "date": "2026-12-17",
-     "count": 4
-    },
-    {
-     "date": "2026-12-18",
-     "count": 1
-    }
-   ],
-   "total": 10,
-   "days": 6,
-   "first": "2026-12-12",
-   "last": "2026-12-18"
-  },
-  {
-   "name": "Sprzęt i oprogramowanie",
-   "slug": "sprzet-i-oprogramowanie",
-   "occurrences": [
-    {
-     "date": "2026-12-14",
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 3
-    },
-    {
-     "date": "2026-12-17",
-     "count": 4
-    },
-    {
-     "date": "2026-12-18",
-     "count": 2
-    }
-   ],
-   "total": 11,
-   "days": 5,
-   "first": "2026-12-14",
-   "last": "2026-12-18"
-  },
-  {
    "name": "Zasilanie solarne i akumulatory",
    "slug": "zasilanie-solarne-i-akumulatory",
    "occurrences": [
@@ -298,36 +294,6 @@
    "days": 5,
    "first": "2026-12-13",
    "last": "2026-12-17"
-  },
-  {
-   "name": "Regiony MeshCore",
-   "slug": "regiony-meshcore",
-   "occurrences": [
-    {
-     "date": "2026-12-12",
-     "count": 1
-    },
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 1
-    },
-    {
-     "date": "2026-12-17",
-     "count": 1
-    },
-    {
-     "date": "2026-12-18",
-     "count": 1
-    }
-   ],
-   "total": 5,
-   "days": 5,
-   "first": "2026-12-12",
-   "last": "2026-12-18"
   },
   {
    "name": "Rozrywka, żarty i linki",
@@ -364,26 +330,86 @@
    "last": "2026-12-18"
   },
   {
-   "name": "Home Assistant",
-   "slug": "home-assistant",
+   "name": "Raport mesh-raport i publikacja rozmów",
+   "slug": "raport-mesh-raport-i-publikacja-rozmow",
    "occurrences": [
     {
      "date": "2026-12-12",
      "count": 1
     },
     {
-     "date": "2026-12-14",
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "count": 4
+    }
+   ],
+   "total": 7,
+   "days": 4,
+   "first": "2026-12-12",
+   "last": "2026-12-17"
+  },
+  {
+   "name": "Boty, adverty i moderacja",
+   "slug": "boty-adverty-i-moderacja",
+   "occurrences": [
+    {
+     "date": "2026-12-13",
      "count": 1
     },
     {
      "date": "2026-12-15",
      "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 2
+    },
+    {
+     "date": "2026-12-17",
+     "count": 2
     }
    ],
-   "total": 3,
-   "days": 3,
+   "total": 6,
+   "days": 4,
+   "first": "2026-12-13",
+   "last": "2026-12-17"
+  },
+  {
+   "name": "Regiony MeshCore",
+   "slug": "regiony-meshcore",
+   "occurrences": [
+    {
+     "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "count": 1
+    },
+    {
+     "date": "2026-12-18",
+     "count": 1
+    }
+   ],
+   "total": 5,
+   "days": 5,
    "first": "2026-12-12",
-   "last": "2026-12-15"
+   "last": "2026-12-18"
   },
   {
    "name": "Mapa mesh i narzędzia sieciowe",
@@ -416,15 +442,11 @@
    "last": "2026-12-18"
   },
   {
-   "name": "Raport mesh-raport i publikacja rozmów",
-   "slug": "raport-mesh-raport-i-publikacja-rozmow",
+   "name": "Pomoc i poradniki dla użytkowników",
+   "slug": "pomoc-i-poradniki-dla-uzytkownikow",
    "occurrences": [
     {
-     "date": "2026-12-12",
-     "count": 1
-    },
-    {
-     "date": "2026-12-13",
+     "date": "2026-12-14",
      "count": 1
     },
     {
@@ -433,13 +455,35 @@
     },
     {
      "date": "2026-12-17",
-     "count": 4
+     "count": 3
     }
    ],
-   "total": 7,
-   "days": 4,
-   "first": "2026-12-12",
+   "total": 5,
+   "days": 3,
+   "first": "2026-12-14",
    "last": "2026-12-17"
+  },
+  {
+   "name": "Home Assistant",
+   "slug": "home-assistant",
+   "occurrences": [
+    {
+     "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-14",
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "count": 1
+    }
+   ],
+   "total": 3,
+   "days": 3,
+   "first": "2026-12-12",
+   "last": "2026-12-15"
   },
   {
    "name": "Repeatery — lokalizacje i zgody",
@@ -464,11 +508,11 @@
    "last": "2026-12-16"
   },
   {
-   "name": "Pomoc i poradniki dla użytkowników",
-   "slug": "pomoc-i-poradniki-dla-uzytkownikow",
+   "name": "Łączność awaryjna i blackout",
+   "slug": "lacznosc-awaryjna-i-blackout",
    "occurrences": [
     {
-     "date": "2026-12-14",
+     "date": "2026-12-13",
      "count": 1
     },
     {
@@ -476,14 +520,14 @@
      "count": 1
     },
     {
-     "date": "2026-12-17",
-     "count": 3
+     "date": "2026-12-18",
+     "count": 1
     }
    ],
-   "total": 5,
+   "total": 3,
    "days": 3,
-   "first": "2026-12-14",
-   "last": "2026-12-17"
+   "first": "2026-12-13",
+   "last": "2026-12-18"
   },
   {
    "name": "Loty i łączność z samolotu",
@@ -540,28 +584,6 @@
    "last": "2026-12-16"
   },
   {
-   "name": "Łączność awaryjna i blackout",
-   "slug": "lacznosc-awaryjna-i-blackout",
-   "occurrences": [
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 1
-    },
-    {
-     "date": "2026-12-18",
-     "count": 1
-    }
-   ],
-   "total": 3,
-   "days": 3,
-   "first": "2026-12-13",
-   "last": "2026-12-18"
-  },
-  {
    "name": "Święta i przygotowania",
    "slug": "swieta-i-przygotowania",
    "occurrences": [
@@ -580,25 +602,21 @@
    "last": "2026-12-15"
   },
   {
-   "name": "Życie codzienne, praca i kuchnia",
-   "slug": "zycie-codzienne-praca-i-kuchnia",
+   "name": "Wycieki danych i prywatność online",
+   "slug": "wycieki-danych-i-prywatnosc-online",
    "occurrences": [
     {
-     "date": "2026-12-12",
+     "date": "2026-12-17",
      "count": 1
     },
     {
-     "date": "2026-12-17",
-     "count": 3
-    },
-    {
      "date": "2026-12-18",
-     "count": 4
+     "count": 1
     }
    ],
-   "total": 8,
-   "days": 3,
-   "first": "2026-12-12",
+   "total": 2,
+   "days": 2,
+   "first": "2026-12-17",
    "last": "2026-12-18"
   },
   {
@@ -670,24 +688,6 @@
    "days": 1,
    "first": "2026-12-17",
    "last": "2026-12-17"
-  },
-  {
-   "name": "Wycieki danych i prywatność online",
-   "slug": "wycieki-danych-i-prywatnosc-online",
-   "occurrences": [
-    {
-     "date": "2026-12-17",
-     "count": 1
-    },
-    {
-     "date": "2026-12-18",
-     "count": 1
-    }
-   ],
-   "total": 2,
-   "days": 2,
-   "first": "2026-12-17",
-   "last": "2026-12-18"
   },
   {
    "name": "Aktywność na kanale i statystyki",
