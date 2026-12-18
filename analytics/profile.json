@@ -989,9 +989,9 @@
       ],
       "opis": "Uczestnik z Pszczółek z ThinkNode M1 i własnym (chwilowo zdjętym) repeaterem.",
       "pewnosc": "Miejscowość wprost w nicku.",
-      "wiadomosci": 25,
+      "wiadomosci": 26,
       "pierwszy": "2026-12-12 20:04",
-      "ostatni": "2026-12-18 10:30",
+      "ostatni": "2026-12-18 13:21",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1055,9 +1055,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": null,
-      "wiadomosci": 24,
+      "wiadomosci": 26,
       "pierwszy": "2026-12-14 11:42",
-      "ostatni": "2026-12-18 07:14",
+      "ostatni": "2026-12-18 13:03",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
@@ -1068,7 +1068,8 @@
       "rozpoczete_rozmowy_dni": [
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-18"
       ],
       "tematy": [
         "Lokalne węzły i repeatery: Koskowa i Włodawa",
@@ -2904,14 +2905,16 @@
         "Testy zasięgu"
       ],
       "rozpoczete_rozmowy_dni": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
-      "wiadomosci": 5,
+      "wiadomosci": 6,
       "pierwszy": "2026-12-14 05:40",
-      "ostatni": "2026-12-17 18:58",
+      "ostatni": "2026-12-18 13:06",
       "dni_aktywnosci": [
         "2026-12-14",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     },
     {
@@ -3051,9 +3054,9 @@
       "repeatery": [],
       "opis": "Użytkownik kanału Public; 18.12.2026 żartował o pytaniu o to, co słychać, i nazwał KSU legendą polskiego punk rocka z Ustrzyk, zaznaczając, że to trochę nie jego klimaty, ale szanuje zespół. Brak pewnych danych o imieniu, miejscowości, pracy, hobby i urządzeniach.",
       "pewnosc": "brak danych",
-      "wiadomosci": 5,
+      "wiadomosci": 6,
       "pierwszy": "2026-12-18 11:20",
-      "ostatni": "2026-12-18 12:28",
+      "ostatni": "2026-12-18 13:54",
       "dni_aktywnosci": [
         "2026-12-18"
       ],
