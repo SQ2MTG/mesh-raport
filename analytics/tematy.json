@@ -340,12 +340,16 @@
     {
      "date": "2026-12-17",
      "count": 1
+    },
+    {
+     "date": "2026-12-18",
+     "count": 1
     }
    ],
-   "total": 5,
-   "days": 5,
+   "total": 6,
+   "days": 6,
    "first": "2026-12-13",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   {
    "name": "Home Assistant",
