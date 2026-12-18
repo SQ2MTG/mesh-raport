@@ -554,12 +554,16 @@
     {
      "date": "2026-12-17",
      "count": 3
+    },
+    {
+     "date": "2026-12-18",
+     "count": 1
     }
    ],
-   "total": 4,
-   "days": 2,
+   "total": 5,
+   "days": 3,
    "first": "2026-12-12",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   {
    "name": "Ogrzewanie domu",
