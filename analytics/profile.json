@@ -21,9 +21,9 @@
    ],
    "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
    "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-   "wiadomosci": 277,
+   "wiadomosci": 280,
    "pierwszy": "2026-12-12 08:24",
-   "ostatni": "2026-12-18 16:56",
+   "ostatni": "2026-12-18 17:55",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -124,9 +124,9 @@
    ],
    "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
    "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-   "wiadomosci": 85,
+   "wiadomosci": 86,
    "pierwszy": "2026-12-12 09:34",
-   "ostatni": "2026-12-18 09:06",
+   "ostatni": "2026-12-18 17:29",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -368,9 +368,9 @@
    ],
    "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem. Testował antenę Fiberglass 40 w repeaterze, po której zasięg względem stockowej mocno mu spadł. Ma córkę; 18.12.2026 przerabiał dla niej garaż na dyskotekę i szukał aplikacji do obsługi lasera.",
    "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
-   "wiadomosci": 49,
+   "wiadomosci": 50,
    "pierwszy": "2026-12-12 13:23",
-   "ostatni": "2026-12-18 15:46",
+   "ostatni": "2026-12-18 17:11",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -397,7 +397,8 @@
     "Łączność awaryjna i blackout: kopalnie węgla",
     "Sprzęt i oprogramowanie: drugi repeater na RAK4631",
     "Anteny",
-    "Aktywność na kanale i statystyki"
+    "Aktywność na kanale i statystyki",
+    "Sprzęt i oprogramowanie"
    ]
   },
   {
@@ -486,19 +487,21 @@
    ],
    "opis": "Operator repeatera HEL_RPT na Helu i Bajkowe_NW; miejscowość z prefiksu GDA w nicku.",
    "pewnosc": "Miejscowość tylko z nicku; często pisze o Pruszczu Gdańskim, gdzie ustawiał sprzęt.",
-   "wiadomosci": 37,
+   "wiadomosci": 40,
    "pierwszy": "2026-12-12 00:21",
-   "ostatni": "2026-12-16 11:10",
+   "ostatni": "2026-12-18 17:52",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-18"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-18"
    ],
    "tematy": [
     "Anteny: ATK-10 i rurki pod antenę",
@@ -591,6 +594,84 @@
    ]
   },
   {
+   "nick": "🤡CG-wir0ss",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Grudziądz",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik z Grudziądza (prefiks CG w nicku).",
+   "pewnosc": "Miejscowość tylko z nicku.",
+   "wiadomosci": 34,
+   "pierwszy": "2026-12-12 07:11",
+   "ostatni": "2026-12-18 17:06",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-13",
+    "2026-12-17"
+   ],
+   "tematy": [
+    "Najaktywniejsi",
+    "Raport mesh-raport i publikacja rozmów",
+    "Meshtastic a MeshCore"
+   ]
+  },
+  {
+   "nick": "igor-GND🐳",
+   "imie": "Igor",
+   "miejscowosc": {
+    "wartosc": "Jantar",
+    "zrodlo": "wiadomosci"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [
+    "własny repeater (Jantar)"
+   ],
+   "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek.",
+   "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
+   "wiadomosci": 34,
+   "pierwszy": "2026-12-12 10:45",
+   "ostatni": "2026-12-18 16:59",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-15"
+   ],
+   "tematy": [
+    "Anteny",
+    "Lokalne węzły i repeatery",
+    "Loty i łączność z samolotu: LO492 i zorza",
+    "Pogoda i śnieg",
+    "Pogoda i śnieg: deszcz, breja i ocieplenie",
+    "Repeater na Helu",
+    "Repeater na Helu: odbiór bezpośredni i airtime",
+    "Testy zasięgu między regionami",
+    "Meshtastic a MeshCore",
+    "Sprzęt i oprogramowanie"
+   ]
+  },
+  {
    "nick": "⚓koszmar-ny",
    "imie": null,
    "miejscowosc": null,
@@ -631,84 +712,6 @@
    ]
   },
   {
-   "nick": "🤡CG-wir0ss",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Grudziądz",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik z Grudziądza (prefiks CG w nicku).",
-   "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 33,
-   "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2026-12-18 16:30",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-13",
-    "2026-12-17"
-   ],
-   "tematy": [
-    "Najaktywniejsi",
-    "Raport mesh-raport i publikacja rozmów",
-    "Meshtastic a MeshCore"
-   ]
-  },
-  {
-   "nick": "igor-GND🐳",
-   "imie": "Igor",
-   "miejscowosc": {
-    "wartosc": "Jantar",
-    "zrodlo": "wiadomosci"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [
-    "własny repeater (Jantar)"
-   ],
-   "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek.",
-   "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-   "wiadomosci": 33,
-   "pierwszy": "2026-12-12 10:45",
-   "ostatni": "2026-12-18 16:54",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-15"
-   ],
-   "tematy": [
-    "Anteny",
-    "Lokalne węzły i repeatery",
-    "Loty i łączność z samolotu: LO492 i zorza",
-    "Pogoda i śnieg",
-    "Pogoda i śnieg: deszcz, breja i ocieplenie",
-    "Repeater na Helu",
-    "Repeater na Helu: odbiór bezpośredni i airtime",
-    "Testy zasięgu między regionami",
-    "Meshtastic a MeshCore",
-    "Sprzęt i oprogramowanie"
-   ]
-  },
-  {
    "nick": "C2H50H",
    "imie": null,
    "miejscowosc": {
@@ -744,6 +747,56 @@
    ]
   },
   {
+   "nick": "🍉4R8U5_SenseCAP",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Gdańsk (Przymorze)",
+    "zrodlo": "wiadomosci"
+   },
+   "praca": null,
+   "hobby": [
+    "rower"
+   ],
+   "urzadzenia": [
+    "SenseCAP"
+   ],
+   "repeatery": [
+    "własny repeater (Przymorze)"
+   ],
+   "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka).",
+   "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
+   "wiadomosci": 31,
+   "pierwszy": "2026-12-12 00:04",
+   "ostatni": "2026-12-18 16:59",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-18"
+   ],
+   "tematy": [
+    "Boty, adverty i moderacja",
+    "Najaktywniejsi",
+    "Pogoda i śnieg",
+    "Pogoda i śnieg: deszcz, breja i ocieplenie",
+    "Pogoda i śnieg: lód i droga do pracy",
+    "Raport mesh-raport i publikacja rozmów",
+    "Repeater na Helu",
+    "Repeater na Helu: odbiór bezpośredni i airtime",
+    "Testy zasięgu między regionami",
+    "Testy zasięgu"
+   ]
+  },
+  {
    "nick": "PL-KGR-LIP²🚶‍♂️🛻",
    "imie": null,
    "miejscowosc": {
@@ -773,56 +826,6 @@
     "Pogoda i śnieg: lód i droga do pracy",
     "Testy zasięgu nocne i poranne",
     "Życie codzienne, praca i kuchnia"
-   ]
-  },
-  {
-   "nick": "🍉4R8U5_SenseCAP",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Gdańsk (Przymorze)",
-    "zrodlo": "wiadomosci"
-   },
-   "praca": null,
-   "hobby": [
-    "rower"
-   ],
-   "urzadzenia": [
-    "SenseCAP"
-   ],
-   "repeatery": [
-    "własny repeater (Przymorze)"
-   ],
-   "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka).",
-   "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
-   "wiadomosci": 30,
-   "pierwszy": "2026-12-12 00:04",
-   "ostatni": "2026-12-18 16:55",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-18"
-   ],
-   "tematy": [
-    "Boty, adverty i moderacja",
-    "Najaktywniejsi",
-    "Pogoda i śnieg",
-    "Pogoda i śnieg: deszcz, breja i ocieplenie",
-    "Pogoda i śnieg: lód i droga do pracy",
-    "Raport mesh-raport i publikacja rozmów",
-    "Repeater na Helu",
-    "Repeater na Helu: odbiór bezpośredni i airtime",
-    "Testy zasięgu między regionami",
-    "Testy zasięgu"
    ]
   },
   {
@@ -982,6 +985,42 @@
    ]
   },
   {
+   "nick": "GPU_Daris 🇵🇱",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Puck",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [
+    "naprawa radia lampowego"
+   ],
+   "urzadzenia": [
+    "T-Deck (zostawi jako zapas)"
+   ],
+   "repeatery": [],
+   "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki). Ma T-Decka; klawiatura jest dla niego za mała do szybkiego pisania, ale zostawi urządzenie jako zapas.",
+   "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
+   "wiadomosci": 27,
+   "pierwszy": "2026-12-13 23:44",
+   "ostatni": "2026-12-18 17:51",
+   "dni_aktywnosci": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Sprzęt i oprogramowanie",
+    "Wycieki danych i prywatność online",
+    "Życie codzienne, praca i kuchnia",
+    "Testy zasięgu"
+   ]
+  },
+  {
    "nick": "SP2...Pszczółki",
    "imie": null,
    "miejscowosc": {
@@ -1055,42 +1094,6 @@
     "Wysyłanie i ponawianie wiadomości",
     "Wysyłanie i ponawianie wiadomości: 1B a 2B",
     "Zasilanie solarne i akumulatory"
-   ]
-  },
-  {
-   "nick": "GPU_Daris 🇵🇱",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Puck",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [
-    "naprawa radia lampowego"
-   ],
-   "urzadzenia": [
-    "T-Deck (zostawi jako zapas)"
-   ],
-   "repeatery": [],
-   "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki). Ma T-Decka; klawiatura jest dla niego za mała do szybkiego pisania, ale zostawi urządzenie jako zapas.",
-   "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
-   "wiadomosci": 25,
-   "pierwszy": "2026-12-13 23:44",
-   "ostatni": "2026-12-18 16:38",
-   "dni_aktywnosci": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Sprzęt i oprogramowanie",
-    "Wycieki danych i prywatność online",
-    "Życie codzienne, praca i kuchnia",
-    "Testy zasięgu"
    ]
   },
   {
@@ -1265,6 +1268,36 @@
    ]
   },
   {
+   "nick": "CGR_Witek🇵🇱",
+   "imie": "Witek",
+   "miejscowosc": {
+    "wartosc": "Grudziądz (powiat)",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Witek z powiatu grudziądzkiego (CGR w nicku).",
+   "pewnosc": "Imię i miejscowość z nicku.",
+   "wiadomosci": 17,
+   "pierwszy": "2026-12-12 14:25",
+   "ostatni": "2026-12-18 17:35",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Raport mesh-raport i publikacja rozmów",
+    "Lokalne węzły i repeatery",
+    "Repeater na Helu"
+   ]
+  },
+  {
    "nick": "GA_RUSTI_⚓",
    "imie": null,
    "miejscowosc": {
@@ -1361,6 +1394,38 @@
    ]
   },
   {
+   "nick": "White_Wolf_GDN",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Gdańsk",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik z Gdańska (GDN w nicku).",
+   "pewnosc": "Miejscowość tylko z nicku.",
+   "wiadomosci": 16,
+   "pierwszy": "2026-12-12 05:12",
+   "ostatni": "2026-12-18 17:51",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-13"
+   ],
+   "tematy": [
+    "Pogoda i śnieg",
+    "Łączność awaryjna i blackout"
+   ]
+  },
+  {
    "nick": "Jekamon",
    "imie": null,
    "miejscowosc": {
@@ -1393,33 +1458,6 @@
    ]
   },
   {
-   "nick": "CGR_Witek🇵🇱",
-   "imie": "Witek",
-   "miejscowosc": {
-    "wartosc": "Grudziądz (powiat)",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Witek z powiatu grudziądzkiego (CGR w nicku).",
-   "pewnosc": "Imię i miejscowość z nicku.",
-   "wiadomosci": 15,
-   "pierwszy": "2026-12-12 14:25",
-   "ostatni": "2026-12-17 21:48",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-17"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Raport mesh-raport i publikacja rozmów"
-   ]
-  },
-  {
    "nick": "Mak1tor",
    "imie": null,
    "miejscowosc": null,
@@ -1443,38 +1481,6 @@
    "tematy": [
     "Raport mesh-raport i publikacja rozmów",
     "Wycieki danych i prywatność online"
-   ]
-  },
-  {
-   "nick": "White_Wolf_GDN",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Gdańsk",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik z Gdańska (GDN w nicku).",
-   "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 15,
-   "pierwszy": "2026-12-12 05:12",
-   "ostatni": "2026-12-18 15:12",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-13"
-   ],
-   "tematy": [
-    "Pogoda i śnieg",
-    "Łączność awaryjna i blackout"
    ]
   },
   {
