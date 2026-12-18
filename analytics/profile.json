@@ -179,9 +179,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 77,
+   "wiadomosci": 80,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-18 06:04",
+   "ostatni": "2026-12-18 11:41",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -946,17 +946,19 @@
    "repeatery": [],
    "opis": "Uczestnik z Sierakowic, pracuje w Gdańsku (wyjazd o 5, powrót po 18); ma drona DJI Neo 2 i testuje zasięg z okolic Sierakowic.",
    "pewnosc": "Sierakowice i praca w Gdańsku z własnych wiadomości.",
-   "wiadomosci": 25,
+   "wiadomosci": 27,
    "pierwszy": "2026-12-14 10:45",
-   "ostatni": "2026-12-16 18:23",
+   "ostatni": "2026-12-18 11:04",
    "dni_aktywnosci": [
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-18"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-18"
    ],
    "tematy": [
     "Anteny: ATK-10 i rurki pod antenę",
@@ -966,7 +968,8 @@
     "Pogoda i śnieg: 7°C, Kartuzy i słońce",
     "Testy zasięgu po 13:00",
     "Testy zasięgu poranne",
-    "Święta i przygotowania"
+    "Święta i przygotowania",
+    "Regiony MeshCore"
    ]
   },
   {
@@ -1403,6 +1406,32 @@
    ]
   },
   {
+   "nick": "Mak1tor",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Aktywny uczestnik kanału.",
+   "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
+   "wiadomosci": 15,
+   "pierwszy": "2026-12-16 23:47",
+   "ostatni": "2026-12-18 10:56",
+   "dni_aktywnosci": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-18"
+   ],
+   "tematy": [
+    "Raport mesh-raport i publikacja rozmów",
+    "Wycieki danych i prywatność online"
+   ]
+  },
+  {
    "nick": "White_Wolf_GDN",
    "imie": null,
    "miejscowosc": {
@@ -1431,32 +1460,6 @@
    "tematy": [
     "Pogoda i śnieg",
     "Łączność awaryjna i blackout"
-   ]
-  },
-  {
-   "nick": "Mak1tor",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Aktywny uczestnik kanału.",
-   "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "wiadomosci": 15,
-   "pierwszy": "2026-12-16 23:47",
-   "ostatni": "2026-12-18 10:56",
-   "dni_aktywnosci": [
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-18"
-   ],
-   "tematy": [
-    "Raport mesh-raport i publikacja rozmów",
-    "Wycieki danych i prywatność online"
    ]
   },
   {
@@ -2099,6 +2102,32 @@
    ]
   },
   {
+   "nick": "GPU_LC86⚡",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; testował Meshtastic w Gdańsku i porównywał ruch Meshtastica w okolicach Pucka i Redy z MeshCore.",
+   "pewnosc": "Testowanie w Gdańsku i uwagi o okolicach Pucka nie dowodzą miejscowości zamieszkania.",
+   "tematy": [
+    "Meshtastic a MeshCore",
+    "Testy zasięgu",
+    "Regiony MeshCore"
+   ],
+   "wiadomosci": 8,
+   "pierwszy": "2026-12-17 22:29",
+   "ostatni": "2026-12-18 10:28",
+   "dni_aktywnosci": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-18"
+   ]
+  },
+  {
    "nick": "AM",
    "imie": null,
    "miejscowosc": null,
@@ -2619,32 +2648,6 @@
    "tematy": [
     "Anteny: zmiana na stacjonarną",
     "Lokalne węzły i repeatery: Sierakowice i Kraków"
-   ]
-  },
-  {
-   "nick": "GPU_LC86⚡",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik kanału; testował Meshtastic w Gdańsku i porównywał ruch Meshtastica w okolicach Pucka i Redy z MeshCore.",
-   "pewnosc": "Testowanie w Gdańsku i uwagi o okolicach Pucka nie dowodzą miejscowości zamieszkania.",
-   "tematy": [
-    "Meshtastic a MeshCore",
-    "Testy zasięgu",
-    "Regiony MeshCore"
-   ],
-   "wiadomosci": 8,
-   "pierwszy": "2026-12-17 22:29",
-   "ostatni": "2026-12-18 10:28",
-   "dni_aktywnosci": [
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-18"
    ]
   },
   {
@@ -3487,6 +3490,29 @@
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
     "Home Assistant"
+   ]
+  },
+  {
+   "nick": "mark",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Użytkownik kanału Public; 18.12.2026 żartował o pytaniu o to, co słychać, i nazwał KSU legendą polskiego punk rocka z Ustrzyk, zaznaczając, że to trochę nie jego klimaty, ale szanuje zespół. Brak pewnych danych o imieniu, miejscowości, pracy, hobby i urządzeniach.",
+   "pewnosc": "brak danych",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-18 11:20",
+   "ostatni": "2026-12-18 11:44",
+   "dni_aktywnosci": [
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-18"
+   ],
+   "tematy": [
+    "Rozrywka, żarty i linki"
    ]
   }
  ]
