@@ -59,6 +59,53 @@
    ]
   },
   {
+   "nick": "SQ2MTG T-Deck",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [
+    "wędzenie",
+    "pszczoły (planowane ule)",
+    "radio (od 2006 roku)",
+    "pasmo 27 MHz",
+    "grawerowanie laserem"
+   ],
+   "urzadzenia": [
+    "T-Deck",
+    "Alan 560"
+   ],
+   "repeatery": [],
+   "opis": "Twórca strony raportu dobowego kanału #public (mesh-raport); używa T-Deck. Ma wędzarkę i planuje kupić ule na wiosnę. Na radiu od 2006 roku, ma Alana 560 w szafie rackowej; dawniej pracował na 27 MHz dużą mocą.",
+   "pewnosc": "Urządzenie z nicku; znak SQ2 to tylko region.",
+   "wiadomosci": 101,
+   "pierwszy": "2026-12-12 18:45",
+   "ostatni": "2026-12-18 01:47",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "tematy": [
+    "Najaktywniejsi",
+    "Raport mesh-raport i publikacja rozmów",
+    "Rozrywka, żarty i linki",
+    "Pogoda i śnieg",
+    "Testy zasięgu",
+    "Meshtastic a MeshCore",
+    "Wycieki danych i prywatność online",
+    "Życie codzienne, praca i kuchnia"
+   ]
+  },
+  {
    "nick": "GWE_RUM_G4",
    "imie": null,
    "miejscowosc": {
@@ -109,50 +156,6 @@
     "Anteny",
     "Lokalne węzły i repeatery",
     "Raport mesh-raport i publikacja rozmów"
-   ]
-  },
-  {
-   "nick": "SQ2MTG T-Deck",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [
-    "wędzenie",
-    "pszczoły (planowane ule)",
-    "radio (od 2006 roku)",
-    "pasmo 27 MHz"
-   ],
-   "urzadzenia": [
-    "T-Deck",
-    "Alan 560"
-   ],
-   "repeatery": [],
-   "opis": "Twórca strony raportu dobowego kanału #public (mesh-raport); używa T-Deck. Ma wędzarkę i planuje kupić ule na wiosnę. Na radiu od 2006 roku, ma Alana 560 w szafie rackowej; dawniej pracował na 27 MHz dużą mocą.",
-   "pewnosc": "Urządzenie z nicku; znak SQ2 to tylko region.",
-   "wiadomosci": 90,
-   "pierwszy": "2026-12-12 18:45",
-   "ostatni": "2026-12-18 00:19",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-17"
-   ],
-   "tematy": [
-    "Najaktywniejsi",
-    "Raport mesh-raport i publikacja rozmów",
-    "Rozrywka, żarty i linki",
-    "Pogoda i śnieg",
-    "Testy zasięgu",
-    "Meshtastic a MeshCore",
-    "Wycieki danych i prywatność online"
    ]
   },
   {
@@ -834,6 +837,38 @@
    ]
   },
   {
+   "nick": "CCH DiVeR 🏠",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Chełmno (powiat)",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik promujący regiony MeshCore i stronę diver.net.pl; prefiks CCH w nicku wskazuje powiat chełmiński.",
+   "pewnosc": "Miejscowość tylko z prefiksu CCH w nicku.",
+   "wiadomosci": 27,
+   "pierwszy": "2026-12-12 00:56",
+   "ostatni": "2026-12-18 00:21",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-17"
+   ],
+   "tematy": [
+    "Najaktywniejsi",
+    "Regiony MeshCore",
+    "Repeatery — lokalizacje i zgody",
+    "Rozrywka, żarty i linki",
+    "Wycieki danych i prywatność online"
+   ]
+  },
+  {
    "nick": "MichaelC7",
    "imie": "Michael",
    "miejscowosc": {
@@ -958,35 +993,38 @@
    ]
   },
   {
-   "nick": "CCH DiVeR 🏠",
+   "nick": "GPU_Daris 🇵🇱",
    "imie": null,
    "miejscowosc": {
-    "wartosc": "Chełmno (powiat)",
+    "wartosc": "Puck",
     "zrodlo": "nick"
    },
    "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
+   "hobby": [
+    "naprawa radia lampowego"
+   ],
+   "urzadzenia": [
+    "T-Deck (zostawi jako zapas)"
+   ],
    "repeatery": [],
-   "opis": "Uczestnik promujący regiony MeshCore i stronę diver.net.pl; prefiks CCH w nicku wskazuje powiat chełmiński.",
-   "pewnosc": "Miejscowość tylko z prefiksu CCH w nicku.",
-   "wiadomosci": 27,
-   "pierwszy": "2026-12-12 00:56",
-   "ostatni": "2026-12-18 00:21",
+   "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki). Ma T-Decka; klawiatura jest dla niego za mała do szybkiego pisania, ale zostawi urządzenie jako zapas.",
+   "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
+   "wiadomosci": 23,
+   "pierwszy": "2026-12-13 23:44",
+   "ostatni": "2026-12-18 01:40",
    "dni_aktywnosci": [
-    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
     "2026-12-17",
     "2026-12-18"
    ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-17"
-   ],
+   "rozpoczete_rozmowy_dni": [],
    "tematy": [
-    "Najaktywniejsi",
-    "Regiony MeshCore",
-    "Repeatery — lokalizacje i zgody",
-    "Rozrywka, żarty i linki",
-    "Wycieki danych i prywatność online"
+    "Sprzęt i oprogramowanie",
+    "Wycieki danych i prywatność online",
+    "Życie codzienne, praca i kuchnia"
    ]
   },
   {
@@ -1346,38 +1384,6 @@
    ]
   },
   {
-   "nick": "GPU_Daris 🇵🇱",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Puck",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [
-    "T-Deck (zostawi jako zapas)"
-   ],
-   "repeatery": [],
-   "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki). Ma T-Decka; klawiatura jest dla niego za mała do szybkiego pisania, ale zostawi urządzenie jako zapas.",
-   "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
-   "wiadomosci": 17,
-   "pierwszy": "2026-12-13 23:44",
-   "ostatni": "2026-12-18 00:34",
-   "dni_aktywnosci": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Sprzęt i oprogramowanie",
-    "Wycieki danych i prywatność online"
-   ]
-  },
-  {
    "nick": "White_Wolf_GDN",
    "imie": null,
    "miejscowosc": {
@@ -1406,6 +1412,32 @@
    "tematy": [
     "Pogoda i śnieg",
     "Łączność awaryjna i blackout"
+   ]
+  },
+  {
+   "nick": "Mak1tor",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Aktywny uczestnik kanału.",
+   "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
+   "wiadomosci": 14,
+   "pierwszy": "2026-12-16 23:47",
+   "ostatni": "2026-12-18 00:11",
+   "dni_aktywnosci": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-18"
+   ],
+   "tematy": [
+    "Raport mesh-raport i publikacja rozmów",
+    "Wycieki danych i prywatność online"
    ]
   },
   {
@@ -1564,32 +1596,6 @@
     "Rozrywka, żarty i linki",
     "Zasilanie solarne i akumulatory",
     "Mapa mesh i narzędzia sieciowe"
-   ]
-  },
-  {
-   "nick": "Mak1tor",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Aktywny uczestnik kanału.",
-   "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "wiadomosci": 14,
-   "pierwszy": "2026-12-16 23:47",
-   "ostatni": "2026-12-18 00:11",
-   "dni_aktywnosci": [
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-18"
-   ],
-   "tematy": [
-    "Raport mesh-raport i publikacja rozmów",
-    "Wycieki danych i prywatność online"
    ]
   },
   {
