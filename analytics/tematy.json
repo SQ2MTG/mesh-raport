@@ -250,12 +250,16 @@
     {
      "date": "2026-12-17",
      "count": 4
+    },
+    {
+     "date": "2026-12-18",
+     "count": 1
     }
    ],
-   "total": 9,
-   "days": 4,
+   "total": 10,
+   "days": 5,
    "first": "2026-12-14",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   {
    "name": "Zasilanie solarne i akumulatory",
@@ -581,10 +585,10 @@
     },
     {
      "date": "2026-12-18",
-     "count": 2
+     "count": 3
     }
    ],
-   "total": 6,
+   "total": 7,
    "days": 3,
    "first": "2026-12-12",
    "last": "2026-12-18"
