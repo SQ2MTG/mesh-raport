@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -31,13 +31,17 @@
     },
     {
      "date": "2026-12-18",
-     "count": 8
+     "count": 9
+    },
+    {
+     "date": "2026-12-19",
+     "count": 1
     }
    ],
-   "total": 39,
-   "days": 7,
+   "total": 41,
+   "days": 8,
    "first": "2026-12-12",
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   {
    "name": "Ustawienia 2-byte / ścieżki",
@@ -65,10 +69,10 @@
     },
     {
      "date": "2026-12-18",
-     "count": 3
+     "count": 4
     }
    ],
-   "total": 19,
+   "total": 20,
    "days": 6,
    "first": "2026-12-13",
    "last": "2026-12-18"
@@ -223,10 +227,10 @@
     },
     {
      "date": "2026-12-18",
-     "count": 8
+     "count": 9
     }
    ],
-   "total": 12,
+   "total": 13,
    "days": 3,
    "first": "2026-12-12",
    "last": "2026-12-18"
@@ -356,12 +360,16 @@
     {
      "date": "2026-12-18",
      "count": 2
+    },
+    {
+     "date": "2026-12-19",
+     "count": 1
     }
    ],
-   "total": 7,
-   "days": 6,
+   "total": 8,
+   "days": 7,
    "first": "2026-12-13",
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   {
    "name": "Boty, adverty i moderacja",
@@ -711,10 +719,10 @@
    "occurrences": [
     {
      "date": "2026-12-18",
-     "count": 3
+     "count": 4
     }
    ],
-   "total": 3,
+   "total": 4,
    "days": 1,
    "first": "2026-12-18",
    "last": "2026-12-18"
