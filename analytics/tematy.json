@@ -31,10 +31,10 @@
         },
         {
           "date": "2026-12-18",
-          "count": 1
+          "count": 2
         }
       ],
-      "total": 32,
+      "total": 33,
       "days": 7,
       "first": "2026-12-12",
       "last": "2026-12-18"
@@ -99,10 +99,10 @@
         },
         {
           "date": "2026-12-18",
-          "count": 1
+          "count": 3
         }
       ],
-      "total": 14,
+      "total": 16,
       "days": 7,
       "first": "2026-12-12",
       "last": "2026-12-18"
@@ -220,12 +220,16 @@
         {
           "date": "2026-12-17",
           "count": 4
+        },
+        {
+          "date": "2026-12-18",
+          "count": 1
         }
       ],
-      "total": 9,
-      "days": 5,
+      "total": 10,
+      "days": 6,
       "first": "2026-12-12",
-      "last": "2026-12-17"
+      "last": "2026-12-18"
     },
     {
       "name": "Sprzęt i oprogramowanie",
@@ -522,12 +526,16 @@
         {
           "date": "2026-12-16",
           "count": 1
+        },
+        {
+          "date": "2026-12-18",
+          "count": 1
         }
       ],
-      "total": 2,
-      "days": 2,
+      "total": 3,
+      "days": 3,
       "first": "2026-12-13",
-      "last": "2026-12-16"
+      "last": "2026-12-18"
     },
     {
       "name": "Święta i przygotowania",
