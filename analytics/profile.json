@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17",
- "range": "2026-12-12 – 2026-12-17",
+ "generated": "2026-12-18",
+ "range": "2026-12-12 – 2026-12-18",
  "profiles": [
   {
    "nick": "RED-01 SOLAR-YAGI",
@@ -129,15 +129,16 @@
    "repeatery": [],
    "opis": "Twórca strony raportu dobowego kanału #public (mesh-raport); używa T-Deck. Ma wędzarkę i planuje kupić ule na wiosnę. Na radiu od 2006 roku, ma Alana 560 w szafie rackowej; dawniej pracował na 27 MHz dużą mocą.",
    "pewnosc": "Urządzenie z nicku; znak SQ2 to tylko region.",
-   "wiadomosci": 84,
+   "wiadomosci": 90,
    "pierwszy": "2026-12-12 18:45",
-   "ostatni": "2026-12-17 23:25",
+   "ostatni": "2026-12-18 00:19",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
@@ -150,7 +151,8 @@
     "Rozrywka, żarty i linki",
     "Pogoda i śnieg",
     "Testy zasięgu",
-    "Meshtastic a MeshCore"
+    "Meshtastic a MeshCore",
+    "Wycieki danych i prywatność online"
    ]
   },
   {
@@ -219,21 +221,23 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 71,
+   "wiadomosci": 72,
    "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-17 23:21",
+   "ostatni": "2026-12-18 00:55",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "tematy": [
     "Najaktywniejsi",
@@ -966,12 +970,13 @@
    "repeatery": [],
    "opis": "Uczestnik promujący regiony MeshCore i stronę diver.net.pl; prefiks CCH w nicku wskazuje powiat chełmiński.",
    "pewnosc": "Miejscowość tylko z prefiksu CCH w nicku.",
-   "wiadomosci": 22,
+   "wiadomosci": 27,
    "pierwszy": "2026-12-12 00:56",
-   "ostatni": "2026-12-17 23:51",
+   "ostatni": "2026-12-18 00:21",
    "dni_aktywnosci": [
     "2026-12-12",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-17"
@@ -980,7 +985,8 @@
     "Najaktywniejsi",
     "Regiony MeshCore",
     "Repeatery — lokalizacje i zgody",
-    "Rozrywka, żarty i linki"
+    "Rozrywka, żarty i linki",
+    "Wycieki danych i prywatność online"
    ]
   },
   {
@@ -1354,19 +1360,21 @@
    "repeatery": [],
    "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki). Ma T-Decka; klawiatura jest dla niego za mała do szybkiego pisania, ale zostawi urządzenie jako zapas.",
    "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
-   "wiadomosci": 15,
+   "wiadomosci": 17,
    "pierwszy": "2026-12-13 23:44",
-   "ostatni": "2026-12-17 23:31",
+   "ostatni": "2026-12-18 00:34",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
-    "Sprzęt i oprogramowanie"
+    "Sprzęt i oprogramowanie",
+    "Wycieki danych i prywatność online"
    ]
   },
   {
@@ -1568,16 +1576,20 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału.",
    "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "wiadomosci": 12,
+   "wiadomosci": 14,
    "pierwszy": "2026-12-16 23:47",
-   "ostatni": "2026-12-17 23:13",
+   "ostatni": "2026-12-18 00:11",
    "dni_aktywnosci": [
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
-   "rozpoczete_rozmowy_dni": [],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-18"
+   ],
    "tematy": [
-    "Raport mesh-raport i publikacja rozmów"
+    "Raport mesh-raport i publikacja rozmów",
+    "Wycieki danych i prywatność online"
    ]
   },
   {
