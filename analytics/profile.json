@@ -123,16 +123,17 @@
       ],
       "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
       "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-      "wiadomosci": 84,
+      "wiadomosci": 85,
       "pierwszy": "2026-12-12 09:34",
-      "ostatni": "2026-12-17 21:53",
+      "ostatni": "2026-12-18 09:06",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-14",
@@ -348,6 +349,57 @@
       ]
     },
     {
+      "nick": "BlueBitHomev4",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Koleczkowo",
+        "zrodlo": "wiadomosci"
+      },
+      "praca": null,
+      "hobby": [
+        "narty / turystyka zimowa"
+      ],
+      "urzadzenia": [
+        "RAK4631"
+      ],
+      "repeatery": [
+        "własne repeatery (Koleczkowo)"
+      ],
+      "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem. Testował antenę Fiberglass 40 w repeaterze, po której zasięg względem stockowej mocno mu spadł.",
+      "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
+      "wiadomosci": 47,
+      "pierwszy": "2026-12-12 13:23",
+      "ostatni": "2026-12-18 09:23",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "tematy": [
+        "Home Assistant",
+        "Najaktywniejsi",
+        "Ogrzewanie domu: pellet a pompa ciepła",
+        "Pogoda i śnieg: 7°C, Kartuzy i słońce",
+        "Pogoda i śnieg: ciepło i odwilż",
+        "Pogoda i śnieg: deszcz, breja i ocieplenie",
+        "Regiony MeshCore",
+        "Testy zasięgu",
+        "Łączność awaryjna i blackout: kopalnie węgla",
+        "Sprzęt i oprogramowanie: drugi repeater na RAK4631",
+        "Anteny",
+        "Aktywność na kanale i statystyki"
+      ]
+    },
+    {
       "nick": "Maniek_Ostroda_PL",
       "imie": "Maniek",
       "miejscowosc": {
@@ -376,55 +428,6 @@
         "Raport mesh-raport i publikacja rozmów",
         "Testy zasięgu nocne i poranne",
         "Święta i przygotowania"
-      ]
-    },
-    {
-      "nick": "BlueBitHomev4",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Koleczkowo",
-        "zrodlo": "wiadomosci"
-      },
-      "praca": null,
-      "hobby": [
-        "narty / turystyka zimowa"
-      ],
-      "urzadzenia": [
-        "RAK4631"
-      ],
-      "repeatery": [
-        "własne repeatery (Koleczkowo)"
-      ],
-      "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem. Testował antenę Fiberglass 40 w repeaterze, po której zasięg względem stockowej mocno mu spadł.",
-      "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
-      "wiadomosci": 46,
-      "pierwszy": "2026-12-12 13:23",
-      "ostatni": "2026-12-18 08:59",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-15",
-        "2026-12-17"
-      ],
-      "tematy": [
-        "Home Assistant",
-        "Najaktywniejsi",
-        "Ogrzewanie domu: pellet a pompa ciepła",
-        "Pogoda i śnieg: 7°C, Kartuzy i słońce",
-        "Pogoda i śnieg: ciepło i odwilż",
-        "Pogoda i śnieg: deszcz, breja i ocieplenie",
-        "Regiony MeshCore",
-        "Testy zasięgu",
-        "Łączność awaryjna i blackout: kopalnie węgla",
-        "Sprzęt i oprogramowanie: drugi repeater na RAK4631",
-        "Anteny"
       ]
     },
     {
@@ -1018,9 +1021,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki). Ma T-Decka; klawiatura jest dla niego za mała do szybkiego pisania, ale zostawi urządzenie jako zapas.",
       "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
-      "wiadomosci": 23,
+      "wiadomosci": 24,
       "pierwszy": "2026-12-13 23:44",
-      "ostatni": "2026-12-18 01:40",
+      "ostatni": "2026-12-18 09:49",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -1076,36 +1079,6 @@
       ]
     },
     {
-      "nick": "OM0AJA - Jozef🏡☀️",
-      "imie": "Jozef",
-      "miejscowosc": {
-        "wartosc": "Šarišské Michalany (Słowacja)",
-        "zrodlo": "wiadomosci"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; odbiera w Šarišských Michalian; znak OM0 to Słowacja.",
-      "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
-      "wiadomosci": 21,
-      "pierwszy": "2026-12-12 07:08",
-      "ostatni": "2026-12-17 21:20",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-16",
-        "2026-12-17"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-17"
-      ],
-      "tematy": [
-        "Życie codzienne, praca i kuchnia",
-        "Testy zasięgu"
-      ]
-    },
-    {
       "nick": "Ravek-GKS🏍️",
       "imie": null,
       "miejscowosc": {
@@ -1140,6 +1113,36 @@
         "Ogrzewanie domu: pellet a pompa ciepła",
         "Święta i przygotowania",
         "Lokalne węzły i repeatery"
+      ]
+    },
+    {
+      "nick": "OM0AJA - Jozef🏡☀️",
+      "imie": "Jozef",
+      "miejscowosc": {
+        "wartosc": "Šarišské Michalany (Słowacja)",
+        "zrodlo": "wiadomosci"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; odbiera w Šarišských Michalian; znak OM0 to Słowacja.",
+      "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
+      "wiadomosci": 21,
+      "pierwszy": "2026-12-12 07:08",
+      "ostatni": "2026-12-17 21:20",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-17"
+      ],
+      "tematy": [
+        "Życie codzienne, praca i kuchnia",
+        "Testy zasięgu"
       ]
     },
     {
@@ -1456,6 +1459,32 @@
       ]
     },
     {
+      "nick": "161CT006",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": null,
+      "wiadomosci": 14,
+      "pierwszy": "2026-12-14 04:42",
+      "ostatni": "2026-12-18 07:04",
+      "dni_aktywnosci": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc",
+        "Ustawienia 2-byte / ścieżki"
+      ]
+    },
+    {
       "nick": "GKW_SP2BRO",
       "imie": null,
       "miejscowosc": {
@@ -1583,29 +1612,37 @@
       ]
     },
     {
-      "nick": "161CT006",
+      "nick": "SQ2SIT-PORTABLE",
       "imie": null,
       "miejscowosc": null,
       "praca": null,
       "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-      "pewnosc": null,
-      "wiadomosci": 14,
-      "pierwszy": "2026-12-14 04:42",
-      "ostatni": "2026-12-18 07:04",
+      "urzadzenia": [
+        "antena dookólna 8 dBi"
+      ],
+      "repeatery": [
+        "testowy repeater we Władysławowie (wystawiony przez siebie, przeniesiony do wyższej lokalizacji)"
+      ],
+      "opis": "Wystawił testowy repeater we Władysławowie, a 17 grudnia 2026 przeniósł go do wyższej lokalizacji i pytał o jego widoczność oraz ustawienie filtra NF przy dookólnej antenie 8 dBi.",
+      "pewnosc": "Lokalizacja repeatera nie oznacza zamieszkania we Władysławowie.",
+      "wiadomosci": 13,
+      "pierwszy": "2026-12-15 07:48",
+      "ostatni": "2026-12-18 09:34",
       "dni_aktywnosci": [
-        "2026-12-14",
         "2026-12-15",
-        "2026-12-16",
         "2026-12-17",
         "2026-12-18"
       ],
-      "rozpoczete_rozmowy_dni": [],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-15",
+        "2026-12-18"
+      ],
       "tematy": [
-        "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc",
-        "Ustawienia 2-byte / ścieżki"
+        "Lokalne węzły i repeatery: Władysławowo",
+        "Testy zasięgu: raporty z Rumi",
+        "Lokalne węzły i repeatery",
+        "Anteny",
+        "Aktywność na kanale i statystyki"
       ]
     },
     {
@@ -1637,6 +1674,38 @@
         "Rozrywka, żarty i linki",
         "Zasilanie solarne i akumulatory",
         "Mapa mesh i narzędzia sieciowe"
+      ]
+    },
+    {
+      "nick": "Marcho",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [
+        "solar node P1"
+      ],
+      "repeatery": [
+        "własny repeater (widzi Szymbark)"
+      ],
+      "opis": "Używa solar node P1 z anteną z zestawu przy północnym oknie, gdzie panel solarny się nie ładuje; odbiera repeater z 25 km tylko w jednym miejscu na parapecie.",
+      "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
+      "tematy": [
+        "Anteny",
+        "Testy zasięgu",
+        "Raport mesh-raport i publikacja rozmów",
+        "Lokalne węzły i repeatery",
+        "Aktywność na kanale i statystyki"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-17"
+      ],
+      "wiadomosci": 12,
+      "pierwszy": "2026-12-17 10:59",
+      "ostatni": "2026-12-18 09:47",
+      "dni_aktywnosci": [
+        "2026-12-17",
+        "2026-12-18"
       ]
     },
     {
@@ -1847,34 +1916,35 @@
       ]
     },
     {
-      "nick": "Marcho",
+      "nick": "CCH DiVeR 🚘",
       "imie": null,
-      "miejscowosc": null,
+      "miejscowosc": {
+        "wartosc": "Chełmno",
+        "zrodlo": "nick"
+      },
       "praca": null,
       "hobby": [],
-      "urzadzenia": [
-        "solar node P1"
-      ],
-      "repeatery": [
-        "własny repeater (widzi Szymbark)"
-      ],
-      "opis": "Używa solar node P1 z anteną z zestawu przy północnym oknie, gdzie panel solarny się nie ładuje; odbiera repeater z 25 km tylko w jednym miejscu na parapecie.",
-      "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-      "tematy": [
-        "Anteny",
-        "Testy zasięgu",
-        "Raport mesh-raport i publikacja rozmów",
-        "Lokalne węzły i repeatery"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-17"
-      ],
-      "wiadomosci": 11,
-      "pierwszy": "2026-12-17 10:59",
-      "ostatni": "2026-12-18 08:33",
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału oznaczony prefiksem CCH (powiat chełmiński), w wersji mobilnej/automobilowej nicku.",
+      "pewnosc": "CCH = prefiks tablic powiatu chełmińskiego.",
+      "wiadomosci": 9,
+      "pierwszy": "2026-12-12 14:03",
+      "ostatni": "2026-12-18 09:48",
       "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-15",
         "2026-12-17",
         "2026-12-18"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-15"
+      ],
+      "tematy": [
+        "Mapa mesh i narzędzia sieciowe",
+        "Pogoda i śnieg: deszcz, breja i ocieplenie",
+        "Testy zasięgu: raporty z Rumi"
       ]
     },
     {
@@ -1954,37 +2024,6 @@
       ]
     },
     {
-      "nick": "CCH DiVeR 🚘",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Chełmno",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik kanału oznaczony prefiksem CCH (powiat chełmiński), w wersji mobilnej/automobilowej nicku.",
-      "pewnosc": "CCH = prefiks tablic powiatu chełmińskiego.",
-      "wiadomosci": 8,
-      "pierwszy": "2026-12-12 14:03",
-      "ostatni": "2026-12-17 16:28",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-17"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-15"
-      ],
-      "tematy": [
-        "Mapa mesh i narzędzia sieciowe",
-        "Pogoda i śnieg: deszcz, breja i ocieplenie",
-        "Testy zasięgu: raporty z Rumi"
-      ]
-    },
-    {
       "nick": "HrabioMESH",
       "imie": null,
       "miejscowosc": null,
@@ -2029,6 +2068,33 @@
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
         "Testy zasięgu"
+      ]
+    },
+    {
+      "nick": "NONAME",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [
+        "T-Deck (planuje sprzedać na OLX; woli node z telefonem)"
+      ],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; ma od niedawna T-Decka, nie może przyzwyczaić się do jego klawiatury i planuje wystawić go na OLX, woli node z telefonem.",
+      "pewnosc": "Brak pewnych danych o imieniu, miejscowości, pracy i hobby.",
+      "wiadomosci": 8,
+      "pierwszy": "2026-12-12 21:20",
+      "ostatni": "2026-12-18 09:51",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-17"
+      ],
+      "tematy": [
+        "Sprzęt i oprogramowanie"
       ]
     },
     {
@@ -2201,32 +2267,6 @@
       ]
     },
     {
-      "nick": "NONAME",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [
-        "T-Deck (planuje sprzedać na OLX; woli node z telefonem)"
-      ],
-      "repeatery": [],
-      "opis": "Uczestnik kanału; ma od niedawna T-Decka, nie może przyzwyczaić się do jego klawiatury i planuje wystawić go na OLX, woli node z telefonem.",
-      "pewnosc": "Brak pewnych danych o imieniu, miejscowości, pracy i hobby.",
-      "wiadomosci": 7,
-      "pierwszy": "2026-12-12 21:20",
-      "ostatni": "2026-12-17 23:30",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-17"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-17"
-      ],
-      "tematy": [
-        "Sprzęt i oprogramowanie"
-      ]
-    },
-    {
       "nick": "🎴PARAF (T1000-E)",
       "imie": null,
       "miejscowosc": null,
@@ -2257,6 +2297,31 @@
       ]
     },
     {
+      "nick": "Ella_1A",
+      "imie": "Ella",
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Ella; aktywna uczestniczka kanału, głównie poranne powitania.",
+      "pewnosc": "Jednorazowo napisała „Rzeszów” w odpowiedzi — za mało, by uznać za miejscowość zamieszkania.",
+      "wiadomosci": 7,
+      "pierwszy": "2026-12-12 07:53",
+      "ostatni": "2026-12-18 07:50",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-18"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc"
+      ]
+    },
+    {
       "nick": "ELB_TM3RTR66",
       "imie": null,
       "miejscowosc": {
@@ -2283,31 +2348,6 @@
       "tematy": [
         "Pogoda i śnieg: deszcz, breja i ocieplenie",
         "Testy zasięgu po 13:00"
-      ]
-    },
-    {
-      "nick": "Ella_1A",
-      "imie": "Ella",
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Ella; aktywna uczestniczka kanału, głównie poranne powitania.",
-      "pewnosc": "Jednorazowo napisała „Rzeszów” w odpowiedzi — za mało, by uznać za miejscowość zamieszkania.",
-      "wiadomosci": 7,
-      "pierwszy": "2026-12-12 07:53",
-      "ostatni": "2026-12-18 07:50",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-18"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc"
       ]
     },
     {
@@ -2499,39 +2539,6 @@
       ]
     },
     {
-      "nick": "SQ2SIT-PORTABLE",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [
-        "antena dookólna 8 dBi"
-      ],
-      "repeatery": [
-        "testowy repeater we Władysławowie (wystawiony przez siebie, przeniesiony do wyższej lokalizacji)"
-      ],
-      "opis": "Wystawił testowy repeater we Władysławowie, a 17 grudnia 2026 przeniósł go do wyższej lokalizacji i pytał o jego widoczność oraz ustawienie filtra NF przy dookólnej antenie 8 dBi.",
-      "pewnosc": "Lokalizacja repeatera nie oznacza zamieszkania we Władysławowie.",
-      "wiadomosci": 12,
-      "pierwszy": "2026-12-15 07:48",
-      "ostatni": "2026-12-18 08:32",
-      "dni_aktywnosci": [
-        "2026-12-15",
-        "2026-12-17",
-        "2026-12-18"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-15",
-        "2026-12-18"
-      ],
-      "tematy": [
-        "Lokalne węzły i repeatery: Władysławowo",
-        "Testy zasięgu: raporty z Rumi",
-        "Lokalne węzły i repeatery",
-        "Anteny"
-      ]
-    },
-    {
       "nick": "PL-KMY-Glogoczow-0001",
       "imie": null,
       "miejscowosc": {
@@ -2612,6 +2619,29 @@
         "Anteny: zmiana na stacjonarną",
         "Lokalne węzły i repeatery: Sierakowice i Kraków"
       ]
+    },
+    {
+      "nick": "GPU_LC86⚡",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; testował Meshtastic w Gdańsku i porównywał ruch Meshtastica w okolicach Pucka i Redy z MeshCore.",
+      "pewnosc": "Testowanie w Gdańsku i uwagi o okolicach Pucka nie dowodzą miejscowości zamieszkania.",
+      "tematy": [
+        "Meshtastic a MeshCore",
+        "Testy zasięgu"
+      ],
+      "wiadomosci": 6,
+      "pierwszy": "2026-12-17 22:29",
+      "ostatni": "2026-12-18 08:10",
+      "dni_aktywnosci": [
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "rozpoczete_rozmowy_dni": []
     },
     {
       "nick": "GDA_Staszek ML4630 🇵🇱",
@@ -2927,29 +2957,6 @@
       ]
     },
     {
-      "nick": "GPU_LC86⚡",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik kanału; testował Meshtastic w Gdańsku i porównywał ruch Meshtastica w okolicach Pucka i Redy z MeshCore.",
-      "pewnosc": "Testowanie w Gdańsku i uwagi o okolicach Pucka nie dowodzą miejscowości zamieszkania.",
-      "tematy": [
-        "Meshtastic a MeshCore",
-        "Testy zasięgu"
-      ],
-      "wiadomosci": 6,
-      "pierwszy": "2026-12-17 22:29",
-      "ostatni": "2026-12-18 08:10",
-      "dni_aktywnosci": [
-        "2026-12-17",
-        "2026-12-18"
-      ],
-      "rozpoczete_rozmowy_dni": []
-    },
-    {
       "nick": "Stames NS",
       "imie": null,
       "miejscowosc": null,
@@ -2969,6 +2976,61 @@
         "2026-12-18"
       ],
       "rozpoczete_rozmowy_dni": []
+    },
+    {
+      "nick": "PL-KT-BŁONIE",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Błonie",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Z Błonia (nick PL-KT-BŁONIE).",
+      "pewnosc": "Jednorazowe „6h Tarnów” to zgłoszenie hopów, nie miejscowość zamieszkania.",
+      "wiadomosci": 5,
+      "pierwszy": "2026-12-13 00:42",
+      "ostatni": "2026-12-18 08:33",
+      "dni_aktywnosci": [
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-18"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Testy zasięgu popołudniowe i wieczorne"
+      ]
+    },
+    {
+      "nick": "b4dm45h",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Użytkownik testujący zasięg na kanale Public; jego testy odebrano m.in. w Lublinie, Zamościu i Rzeszowie.",
+      "pewnosc": "Brak pewnych danych o imieniu, miejscowości, pracy, hobby i urządzeniach z własnych wiadomości użytkownika.",
+      "wiadomosci": 5,
+      "pierwszy": "2026-12-16 17:11",
+      "ostatni": "2026-12-18 08:40",
+      "dni_aktywnosci": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-16",
+        "2026-12-17"
+      ],
+      "tematy": [
+        "Testy zasięgu",
+        "Ustawienia 2-byte / ścieżki"
+      ]
     },
     {
       "nick": "Gc",
@@ -3149,34 +3211,6 @@
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": []
-    },
-    {
-      "nick": "PL-KT-BŁONIE",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Błonie",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Z Błonia (nick PL-KT-BŁONIE).",
-      "pewnosc": "Jednorazowe „6h Tarnów” to zgłoszenie hopów, nie miejscowość zamieszkania.",
-      "wiadomosci": 5,
-      "pierwszy": "2026-12-13 00:42",
-      "ostatni": "2026-12-18 08:33",
-      "dni_aktywnosci": [
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-18"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Testy zasięgu popołudniowe i wieczorne"
-      ]
     },
     {
       "nick": "PL-RZ-KENAJ®️",
@@ -3399,33 +3433,6 @@
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": []
-    },
-    {
-      "nick": "b4dm45h",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Użytkownik testujący zasięg na kanale Public; jego testy odebrano m.in. w Lublinie, Zamościu i Rzeszowie.",
-      "pewnosc": "Brak pewnych danych o imieniu, miejscowości, pracy, hobby i urządzeniach z własnych wiadomości użytkownika.",
-      "wiadomosci": 5,
-      "pierwszy": "2026-12-16 17:11",
-      "ostatni": "2026-12-18 08:40",
-      "dni_aktywnosci": [
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-16",
-        "2026-12-17"
-      ],
-      "tematy": [
-        "Testy zasięgu",
-        "Ustawienia 2-byte / ścieżki"
-      ]
     },
     {
       "nick": "KBR-PL-Tymowa",
