@@ -21,9 +21,9 @@
    ],
    "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
    "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-   "wiadomosci": 285,
+   "wiadomosci": 286,
    "pierwszy": "2026-12-12 08:24",
-   "ostatni": "2026-12-18 20:49",
+   "ostatni": "2026-12-18 21:05",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -39,7 +39,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "tematy": [
     "Anteny",
@@ -416,9 +417,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
    "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-   "wiadomosci": 48,
+   "wiadomosci": 49,
    "pierwszy": "2026-12-13 07:30",
-   "ostatni": "2026-12-18 20:01",
+   "ostatni": "2026-12-18 21:12",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -604,15 +605,15 @@
     "wartosc": "Grudziądz",
     "zrodlo": "nick"
    },
-   "praca": null,
+   "praca": "domofonowiec",
    "hobby": [],
    "urzadzenia": [],
    "repeatery": [],
-   "opis": "Uczestnik z Grudziądza (prefiks CG w nicku).",
-   "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 35,
+   "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
+   "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
+   "wiadomosci": 36,
    "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2026-12-18 19:25",
+   "ostatni": "2026-12-18 21:39",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -622,12 +623,14 @@
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "tematy": [
     "Najaktywniejsi",
     "Raport mesh-raport i publikacja rozmów",
-    "Meshtastic a MeshCore"
+    "Meshtastic a MeshCore",
+    "Życie codzienne, praca i kuchnia"
    ]
   },
   {
@@ -643,11 +646,11 @@
    "repeatery": [
     "własny repeater (Jantar)"
    ],
-   "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek.",
+   "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
    "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-   "wiadomosci": 35,
+   "wiadomosci": 38,
    "pierwszy": "2026-12-12 10:45",
-   "ostatni": "2026-12-18 19:55",
+   "ostatni": "2026-12-18 21:51",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -660,7 +663,8 @@
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-18"
    ],
    "tematy": [
     "Anteny",
@@ -672,7 +676,8 @@
     "Repeater na Helu: odbiór bezpośredni i airtime",
     "Testy zasięgu między regionami",
     "Meshtastic a MeshCore",
-    "Sprzęt i oprogramowanie"
+    "Sprzęt i oprogramowanie",
+    "Święta i przygotowania"
    ]
   },
   {
@@ -849,9 +854,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki). Ma T-Decka; klawiatura jest dla niego za mała do szybkiego pisania, ale zostawi urządzenie jako zapas.",
    "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
-   "wiadomosci": 30,
+   "wiadomosci": 31,
    "pierwszy": "2026-12-13 23:44",
-   "ostatni": "2026-12-18 20:33",
+   "ostatni": "2026-12-18 21:57",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -1041,11 +1046,11 @@
    "repeatery": [
     "własny repeater (Pszczółki, chwilowo zdjęty)"
    ],
-   "opis": "Uczestnik z Pszczółek z ThinkNode M1 i własnym (chwilowo zdjętym) repeaterem.",
+   "opis": "Uczestnik z Pszczółek z ThinkNode M1 i własnym (chwilowo zdjętym) repeaterem. Za domem ma sosnę oświetloną 200 metrami lampek, widoczną z pociągu na trasie Gdynia–Tczew; w domu trwa u niego remont.",
    "pewnosc": "Miejscowość wprost w nicku.",
-   "wiadomosci": 27,
+   "wiadomosci": 32,
    "pierwszy": "2026-12-12 20:04",
-   "ostatni": "2026-12-18 19:58",
+   "ostatni": "2026-12-18 21:53",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1061,7 +1066,8 @@
     "Pogoda i śnieg",
     "Testy zasięgu",
     "Regiony MeshCore",
-    "Raport mesh-raport i publikacja rozmów"
+    "Raport mesh-raport i publikacja rozmów",
+    "Święta i przygotowania"
    ]
   },
   {
@@ -1150,9 +1156,9 @@
    "repeatery": [],
    "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; odbiera w Šarišských Michalian; znak OM0 to Słowacja.",
    "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
-   "wiadomosci": 24,
+   "wiadomosci": 26,
    "pierwszy": "2026-12-12 07:08",
-   "ostatni": "2026-12-18 20:30",
+   "ostatni": "2026-12-18 21:10",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1165,7 +1171,8 @@
    ],
    "tematy": [
     "Życie codzienne, praca i kuchnia",
-    "Testy zasięgu"
+    "Testy zasięgu",
+    "Lokalne węzły i repeatery"
    ]
   },
   {
@@ -1181,11 +1188,11 @@
     "repeater solarny",
     "repeater w Warznie"
    ],
-   "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą.",
+   "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 24,
+   "wiadomosci": 27,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-18 20:40",
+   "ostatni": "2026-12-18 21:47",
    "dni_aktywnosci": [
     "2026-12-18"
    ],
@@ -1196,7 +1203,9 @@
     "Lokalne węzły i repeatery",
     "Raport mesh-raport i publikacja rozmów",
     "Sprzęt i oprogramowanie",
-    "Testy zasięgu"
+    "Testy zasięgu",
+    "Życie codzienne, praca i kuchnia",
+    "Święta i przygotowania"
    ]
   },
   {
@@ -1316,9 +1325,9 @@
    "repeatery": [],
    "opis": "Daniel z Moszczenicy.",
    "pewnosc": "Imię i miejscowość wprost w nicku.",
-   "wiadomosci": 20,
+   "wiadomosci": 21,
    "pierwszy": "2026-12-13 19:05",
-   "ostatni": "2026-12-18 19:36",
+   "ostatni": "2026-12-18 21:13",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -1479,9 +1488,9 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału.",
    "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "wiadomosci": 16,
+   "wiadomosci": 17,
    "pierwszy": "2026-12-16 23:47",
-   "ostatni": "2026-12-18 19:37",
+   "ostatni": "2026-12-18 21:50",
    "dni_aktywnosci": [
     "2026-12-16",
     "2026-12-17",
@@ -2057,9 +2066,9 @@
    "repeatery": [],
    "opis": "Użytkownik kanału Public; 18.12.2026 żartował o pytaniu o to, co słychać, i nazwał KSU legendą polskiego punk rocka z Ustrzyk, zaznaczając, że to trochę nie jego klimaty, ale szanuje zespół. Brak pewnych danych o imieniu, miejscowości, pracy, hobby i urządzeniach.",
    "pewnosc": "brak danych",
-   "wiadomosci": 10,
+   "wiadomosci": 11,
    "pierwszy": "2026-12-18 11:20",
-   "ostatni": "2026-12-18 20:27",
+   "ostatni": "2026-12-18 21:02",
    "dni_aktywnosci": [
     "2026-12-18"
    ],
@@ -3241,13 +3250,15 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; 18.12.2026 wskazał MK-LoRa, że sygnał poleciał pewnie przez Olsztyn. Brak pewnych danych o imieniu, miejscowości, pracy, hobby i urządzeniach.",
    "pewnosc": "brak danych",
-   "rozpoczete_rozmowy_dni": [],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-18"
+   ],
    "tematy": [
     "Testy zasięgu"
    ],
-   "wiadomosci": 5,
+   "wiadomosci": 6,
    "pierwszy": "2026-12-15 08:41",
-   "ostatni": "2026-12-18 20:32",
+   "ostatni": "2026-12-18 21:56",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-18"
