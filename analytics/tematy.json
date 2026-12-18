@@ -31,10 +31,10 @@
     },
     {
      "date": "2026-12-18",
-     "count": 4
+     "count": 5
     }
    ],
-   "total": 35,
+   "total": 36,
    "days": 7,
    "first": "2026-12-12",
    "last": "2026-12-18"
@@ -62,12 +62,16 @@
     {
      "date": "2026-12-17",
      "count": 8
+    },
+    {
+     "date": "2026-12-18",
+     "count": 1
     }
    ],
-   "total": 16,
-   "days": 5,
+   "total": 17,
+   "days": 6,
    "first": "2026-12-13",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   {
    "name": "Lokalne węzły i repeatery",
@@ -164,12 +168,16 @@
     {
      "date": "2026-12-17",
      "count": 1
+    },
+    {
+     "date": "2026-12-18",
+     "count": 1
     }
    ],
-   "total": 7,
-   "days": 5,
+   "total": 8,
+   "days": 6,
    "first": "2026-12-12",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   {
    "name": "Boty, adverty i moderacja",
@@ -253,10 +261,10 @@
     },
     {
      "date": "2026-12-18",
-     "count": 1
+     "count": 2
     }
    ],
-   "total": 10,
+   "total": 11,
    "days": 5,
    "first": "2026-12-14",
    "last": "2026-12-18"
@@ -585,10 +593,10 @@
     },
     {
      "date": "2026-12-18",
-     "count": 3
+     "count": 4
     }
    ],
-   "total": 7,
+   "total": 8,
    "days": 3,
    "first": "2026-12-12",
    "last": "2026-12-18"
