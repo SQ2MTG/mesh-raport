@@ -664,6 +664,20 @@
       "days": 2,
       "first": "2026-12-17",
       "last": "2026-12-18"
+    },
+    {
+      "name": "Aktywność na kanale i statystyki",
+      "slug": "aktywnosc-na-kanale-i-statystyki",
+      "occurrences": [
+        {
+          "date": "2026-12-18",
+          "count": 1
+        }
+      ],
+      "total": 1,
+      "days": 1,
+      "first": "2026-12-18",
+      "last": "2026-12-18"
     }
   ]
 }
