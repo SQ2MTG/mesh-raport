@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -92,12 +92,16 @@
     {
      "date": "2026-12-17",
      "count": 4
+    },
+    {
+     "date": "2026-12-18",
+     "count": 1
     }
    ],
-   "total": 13,
-   "days": 6,
+   "total": 14,
+   "days": 7,
    "first": "2026-12-12",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   {
    "name": "Pogoda i śnieg",
@@ -626,6 +630,24 @@
    "days": 1,
    "first": "2026-12-17",
    "last": "2026-12-17"
+  },
+  {
+   "name": "Wycieki danych i prywatność online",
+   "slug": "wycieki-danych-i-prywatnosc-online",
+   "occurrences": [
+    {
+     "date": "2026-12-17",
+     "count": 1
+    },
+    {
+     "date": "2026-12-18",
+     "count": 1
+    }
+   ],
+   "total": 2,
+   "days": 2,
+   "first": "2026-12-17",
+   "last": "2026-12-18"
   }
  ]
 }
