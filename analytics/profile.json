@@ -694,6 +694,42 @@
    ]
   },
   {
+   "nick": "PL_RZE_KENAJ®️",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Rzeszów",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
+   "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
+   "wiadomosci": 31,
+   "pierwszy": "2026-12-13 07:30",
+   "ostatni": "2026-12-18 04:29",
+   "dni_aktywnosci": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-16"
+   ],
+   "tematy": [
+    "Najaktywniejsi",
+    "Rozrywka, żarty i linki",
+    "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
+    "Testy zasięgu nocne i poranne",
+    "Wysyłanie i ponawianie wiadomości: 1B a 2B",
+    "Zasilanie solarne i akumulatory"
+   ]
+  },
+  {
    "nick": "PL-KGR-LIP²🚶‍♂️🛻",
    "imie": null,
    "miejscowosc": {
@@ -723,41 +759,6 @@
     "Pogoda i śnieg: lód i droga do pracy",
     "Testy zasięgu nocne i poranne",
     "Życie codzienne, praca i kuchnia"
-   ]
-  },
-  {
-   "nick": "PL_RZE_KENAJ®️",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Rzeszów",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
-   "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-   "wiadomosci": 30,
-   "pierwszy": "2026-12-13 07:30",
-   "ostatni": "2026-12-17 17:50",
-   "dni_aktywnosci": [
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-16"
-   ],
-   "tematy": [
-    "Najaktywniejsi",
-    "Rozrywka, żarty i linki",
-    "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
-    "Testy zasięgu nocne i poranne",
-    "Wysyłanie i ponawianie wiadomości: 1B a 2B",
-    "Zasilanie solarne i akumulatory"
    ]
   },
   {
@@ -2185,6 +2186,28 @@
    ]
   },
   {
+   "nick": "👉Jekamon👈",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik raportujący odbiór z Łysuli i zasięg do Krosna.",
+   "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
+   "wiadomosci": 7,
+   "pierwszy": "2026-12-17 04:17",
+   "ostatni": "2026-12-18 04:37",
+   "dni_aktywnosci": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Testy zasięgu"
+   ]
+  },
+  {
    "nick": "ELB_TM3RTR66",
    "imie": null,
    "miejscowosc": {
@@ -2450,27 +2473,6 @@
    "tematy": [
     "Lokalne węzły i repeatery: Władysławowo",
     "Testy zasięgu: raporty z Rumi"
-   ]
-  },
-  {
-   "nick": "👉Jekamon👈",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik raportujący odbiór z Łysuli i zasięg do Krosna.",
-   "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "wiadomosci": 6,
-   "pierwszy": "2026-12-17 04:17",
-   "ostatni": "2026-12-17 17:45",
-   "dni_aktywnosci": [
-    "2026-12-17"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Testy zasięgu"
    ]
   },
   {
