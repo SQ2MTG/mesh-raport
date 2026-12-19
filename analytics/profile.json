@@ -586,9 +586,9 @@
    ],
    "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
    "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-   "wiadomosci": 38,
+   "wiadomosci": 40,
    "pierwszy": "2026-12-12 10:45",
-   "ostatni": "2026-12-18 21:51",
+   "ostatni": "2026-12-19 08:47",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -596,7 +596,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
@@ -631,9 +632,9 @@
    "repeatery": [],
    "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
    "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-   "wiadomosci": 38,
+   "wiadomosci": 39,
    "pierwszy": "2026-12-12 06:12",
-   "ostatni": "2026-12-19 07:42",
+   "ostatni": "2026-12-19 08:55",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -780,14 +781,15 @@
    ],
    "opis": "Uczestnik z Pszczółek z ThinkNode M1 i własnym (chwilowo zdjętym) repeaterem. Za domem ma sosnę oświetloną 200 metrami lampek, widoczną z pociągu na trasie Gdynia–Tczew; w domu trwa u niego remont.",
    "pewnosc": "Miejscowość wprost w nicku.",
-   "wiadomosci": 32,
+   "wiadomosci": 33,
    "pierwszy": "2026-12-12 20:04",
-   "ostatni": "2026-12-18 21:53",
+   "ostatni": "2026-12-19 08:18",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
@@ -904,16 +906,17 @@
    "repeatery": [],
    "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki). Ma T-Decka; klawiatura jest dla niego za mała do szybkiego pisania, ale zostawi urządzenie jako zapas.",
    "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
-   "wiadomosci": 31,
+   "wiadomosci": 32,
    "pierwszy": "2026-12-13 23:44",
-   "ostatni": "2026-12-18 21:57",
+   "ostatni": "2026-12-19 08:08",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
@@ -940,9 +943,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 29,
+   "wiadomosci": 30,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-19 06:49",
+   "ostatni": "2026-12-19 08:46",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19"
@@ -1451,9 +1454,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdańska (GDN w nicku).",
    "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 19,
+   "wiadomosci": 21,
    "pierwszy": "2026-12-12 05:12",
-   "ostatni": "2026-12-19 06:59",
+   "ostatni": "2026-12-19 08:09",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -2139,9 +2142,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; komentował zasięg i pogodę oraz potwierdził odbiór sygnału z Heltec V4 z anteną colinear.",
    "pewnosc": "Brak pewnych danych osobowych w wiadomościach.",
-   "wiadomosci": 10,
+   "wiadomosci": 11,
    "pierwszy": "2026-12-15 21:36",
-   "ostatni": "2026-12-19 00:15",
+   "ostatni": "2026-12-19 08:15",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
@@ -2639,27 +2642,32 @@
    "miejscowosc": null,
    "praca": null,
    "hobby": [],
-   "urzadzenia": [],
+   "urzadzenia": [
+    "Heltec"
+   ],
    "repeatery": [
     "własny repeater (z powerbankiem, akumulator fabryczny 7000 mAh)"
    ],
    "opis": "Deklaruje repeater, do którego doczepił powerbank; akumulator fabryczny 7000 mAh. Pracuje na nocnych dyżurach (dwa przed nim 18.12.2026).",
    "pewnosc": null,
-   "wiadomosci": 7,
+   "wiadomosci": 8,
    "pierwszy": "2026-12-12 08:28",
-   "ostatni": "2026-12-18 22:07",
+   "ostatni": "2026-12-19 08:32",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-19"
    ],
    "tematy": [
     "Zasilanie solarne i akumulatory: powerbank przy repeaterze",
-    "Życie codzienne, praca i kuchnia"
+    "Życie codzienne, praca i kuchnia",
+    "Sprzęt i oprogramowanie"
    ]
   },
   {
@@ -2973,15 +2981,16 @@
    "repeatery": [],
    "opis": "Staszek oznaczony prefiksem GDA (Gdańsk).",
    "pewnosc": null,
-   "wiadomosci": 6,
+   "wiadomosci": 7,
    "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2026-12-18 14:45",
+   "ostatni": "2026-12-19 08:21",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
@@ -3684,12 +3693,13 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": null,
-   "wiadomosci": 4,
+   "wiadomosci": 5,
    "pierwszy": "2026-12-15 13:48",
-   "ostatni": "2026-12-16 12:17",
+   "ostatni": "2026-12-19 08:33",
    "dni_aktywnosci": [
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": []
