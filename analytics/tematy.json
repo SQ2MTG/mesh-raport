@@ -262,12 +262,16 @@
     {
      "date": "2026-12-18",
      "count": 2
+    },
+    {
+     "date": "2026-12-19",
+     "count": 1
     }
    ],
-   "total": 9,
-   "days": 5,
+   "total": 10,
+   "days": 6,
    "first": "2026-12-12",
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   {
    "name": "Pogoda i śnieg",
@@ -300,12 +304,16 @@
     {
      "date": "2026-12-18",
      "count": 2
+    },
+    {
+     "date": "2026-12-19",
+     "count": 1
     }
    ],
-   "total": 9,
-   "days": 7,
+   "total": 10,
+   "days": 8,
    "first": "2026-12-12",
-   "last": "2026-12-18"
+   "last": "2026-12-19"
   },
   {
    "name": "Zasilanie solarne i akumulatory",
