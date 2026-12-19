@@ -417,16 +417,17 @@
    "repeatery": [],
    "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
    "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-   "wiadomosci": 49,
+   "wiadomosci": 50,
    "pierwszy": "2026-12-13 07:30",
-   "ostatni": "2026-12-18 21:12",
+   "ostatni": "2026-12-19 06:47",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-16"
@@ -539,9 +540,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdańska (prefiks GDA), robi własne kimchi i lubi ostre jedzenie.",
    "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 38,
+   "wiadomosci": 43,
    "pierwszy": "2026-12-12 11:29",
-   "ostatni": "2026-12-18 18:19",
+   "ostatni": "2026-12-19 06:53",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -549,10 +550,12 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-19"
    ],
    "tematy": [
     "Najaktywniejsi",
@@ -561,7 +564,8 @@
     "Room servery i kanały",
     "Rozrywka, żarty i linki",
     "Testy zasięgu popołudniowe i wieczorne",
-    "Życie codzienne, praca i kuchnia"
+    "Życie codzienne, praca i kuchnia",
+    "Pogoda i śnieg"
    ]
   },
   {
@@ -978,14 +982,16 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 28,
+   "wiadomosci": 29,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-18 21:57",
+   "ostatni": "2026-12-19 06:49",
    "dni_aktywnosci": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "tematy": [
     "Lokalne węzły i repeatery",
@@ -1524,16 +1530,17 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdańska (GDN w nicku).",
    "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 16,
+   "wiadomosci": 18,
    "pierwszy": "2026-12-12 05:12",
-   "ostatni": "2026-12-18 17:51",
+   "ostatni": "2026-12-19 06:49",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13"
@@ -3796,12 +3803,13 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 4,
+   "wiadomosci": 5,
    "pierwszy": "2026-12-17 08:30",
-   "ostatni": "2026-12-18 18:54",
+   "ostatni": "2026-12-19 06:48",
    "dni_aktywnosci": [
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-18"
