@@ -1378,6 +1378,40 @@
    ]
   },
   {
+   "nick": "Marcho",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [
+    "solar node P1"
+   ],
+   "repeatery": [
+    "własny repeater (widzi Szymbark)"
+   ],
+   "opis": "Używa solar node P1 z anteną z zestawu przy północnym oknie, gdzie panel solarny się nie ładuje; odbiera repeater z 25 km tylko w jednym miejscu na parapecie.",
+   "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
+   "tematy": [
+    "Anteny",
+    "Testy zasięgu",
+    "Raport mesh-raport i publikacja rozmów",
+    "Lokalne węzły i repeatery",
+    "Aktywność na kanale i statystyki",
+    "Sprzęt i oprogramowanie"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "wiadomosci": 18,
+   "pierwszy": "2026-12-17 10:59",
+   "ostatni": "2026-12-18 23:40",
+   "dni_aktywnosci": [
+    "2026-12-17",
+    "2026-12-18"
+   ]
+  },
+  {
    "nick": "GA_RUSTI_⚓",
    "imie": null,
    "miejscowosc": {
@@ -1760,37 +1794,27 @@
    ]
   },
   {
-   "nick": "Marcho",
+   "nick": "mark",
    "imie": null,
    "miejscowosc": null,
    "praca": null,
    "hobby": [],
-   "urzadzenia": [
-    "solar node P1"
-   ],
-   "repeatery": [
-    "własny repeater (widzi Szymbark)"
-   ],
-   "opis": "Używa solar node P1 z anteną z zestawu przy północnym oknie, gdzie panel solarny się nie ładuje; odbiera repeater z 25 km tylko w jednym miejscu na parapecie.",
-   "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "tematy": [
-    "Anteny",
-    "Testy zasięgu",
-    "Raport mesh-raport i publikacja rozmów",
-    "Lokalne węzły i repeatery",
-    "Aktywność na kanale i statystyki",
-    "Sprzęt i oprogramowanie"
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Użytkownik kanału Public; 18.12.2026 żartował o pytaniu o to, co słychać, i nazwał KSU legendą polskiego punk rocka z Ustrzyk, zaznaczając, że to trochę nie jego klimaty, ale szanuje zespół. Brak pewnych danych o imieniu, miejscowości, pracy, hobby i urządzeniach.",
+   "pewnosc": "brak danych",
+   "wiadomosci": 13,
+   "pierwszy": "2026-12-18 11:20",
+   "ostatni": "2026-12-18 23:01",
+   "dni_aktywnosci": [
+    "2026-12-18"
    ],
    "rozpoczete_rozmowy_dni": [
-    "2026-12-17",
     "2026-12-18"
    ],
-   "wiadomosci": 18,
-   "pierwszy": "2026-12-17 10:59",
-   "ostatni": "2026-12-18 23:40",
-   "dni_aktywnosci": [
-    "2026-12-17",
-    "2026-12-18"
+   "tematy": [
+    "Rozrywka, żarty i linki",
+    "Życie codzienne, praca i kuchnia"
    ]
   },
   {
@@ -1818,30 +1842,6 @@
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": []
-  },
-  {
-   "nick": "mark",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Użytkownik kanału Public; 18.12.2026 żartował o pytaniu o to, co słychać, i nazwał KSU legendą polskiego punk rocka z Ustrzyk, zaznaczając, że to trochę nie jego klimaty, ale szanuje zespół. Brak pewnych danych o imieniu, miejscowości, pracy, hobby i urządzeniach.",
-   "pewnosc": "brak danych",
-   "wiadomosci": 13,
-   "pierwszy": "2026-12-18 11:20",
-   "ostatni": "2026-12-18 23:01",
-   "dni_aktywnosci": [
-    "2026-12-18"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-18"
-   ],
-   "tematy": [
-    "Rozrywka, żarty i linki",
-    "Życie codzienne, praca i kuchnia"
-   ]
   },
   {
    "nick": "GKS-Ravek-WK-Bot🤖",
@@ -2081,6 +2081,33 @@
    "tematy": [
     "Lokalne węzły i repeatery: nowy soft, RMI i przekaźnik Gc",
     "Pomoc i poradniki dla użytkowników"
+   ]
+  },
+  {
+   "nick": "PL-VKNT",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; komentował zasięg i pogodę oraz potwierdził odbiór sygnału z Heltec V4 z anteną colinear.",
+   "pewnosc": "Brak pewnych danych osobowych w wiadomościach.",
+   "wiadomosci": 10,
+   "pierwszy": "2026-12-15 21:36",
+   "ostatni": "2026-12-19 00:15",
+   "dni_aktywnosci": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-19"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-19"
+   ],
+   "tematy": [
+    "Anteny: Heltec V4 z anteną colinear",
+    "Pogoda i śnieg: 7°C, Kartuzy i słońce",
+    "Rozrywka, żarty i linki"
    ]
   },
   {
@@ -2963,6 +2990,35 @@
    ]
   },
   {
+   "nick": "b4dm45h",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Użytkownik testujący zasięg na kanale Public; jego testy odebrano m.in. w Lublinie, Zamościu i Rzeszowie.",
+   "pewnosc": "Brak pewnych danych o imieniu, miejscowości, pracy, hobby i urządzeniach z własnych wiadomości użytkownika.",
+   "wiadomosci": 6,
+   "pierwszy": "2026-12-16 17:11",
+   "ostatni": "2026-12-19 00:05",
+   "dni_aktywnosci": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-19"
+   ],
+   "tematy": [
+    "Testy zasięgu",
+    "Ustawienia 2-byte / ścieżki"
+   ]
+  },
+  {
    "nick": "GKW_Granda",
    "imie": null,
    "miejscowosc": {
@@ -3063,33 +3119,6 @@
    ],
    "tematy": [
     "Testy zasięgu popołudniowe"
-   ]
-  },
-  {
-   "nick": "PL-VKNT",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik kanału; komentował zasięg i pogodę oraz potwierdził odbiór sygnału z Heltec V4 z anteną colinear.",
-   "pewnosc": "Brak pewnych danych osobowych w wiadomościach.",
-   "wiadomosci": 8,
-   "pierwszy": "2026-12-15 21:36",
-   "ostatni": "2026-12-19 00:04",
-   "dni_aktywnosci": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-19"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-19"
-   ],
-   "tematy": [
-    "Anteny: Heltec V4 z anteną colinear",
-    "Pogoda i śnieg: 7°C, Kartuzy i słońce",
-    "Rozrywka, żarty i linki"
    ]
   },
   {
@@ -3221,35 +3250,6 @@
    "rozpoczete_rozmowy_dni": []
   },
   {
-   "nick": "b4dm45h",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Użytkownik testujący zasięg na kanale Public; jego testy odebrano m.in. w Lublinie, Zamościu i Rzeszowie.",
-   "pewnosc": "Brak pewnych danych o imieniu, miejscowości, pracy, hobby i urządzeniach z własnych wiadomości użytkownika.",
-   "wiadomosci": 6,
-   "pierwszy": "2026-12-16 17:11",
-   "ostatni": "2026-12-19 00:05",
-   "dni_aktywnosci": [
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-19"
-   ],
-   "tematy": [
-    "Testy zasięgu",
-    "Ustawienia 2-byte / ścieżki"
-   ]
-  },
-  {
    "nick": "LZ(Henryk)",
    "imie": "Henryk",
    "miejscowosc": {
@@ -3301,6 +3301,30 @@
    "ostatni": "2026-12-18 20:21",
    "dni_aktywnosci": [
     "2026-12-18"
+   ]
+  },
+  {
+   "nick": "MR-Rze🛩",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; potwierdził odbiór 10 h w Rzeszowie i odpowiadał PL-VKNT żartobliwymi wersami piosenek.",
+   "pewnosc": "Brak pewnych danych o imieniu, miejscowości zamieszkania, pracy, hobby i urządzeniach z własnych wiadomości użytkownika.",
+   "wiadomosci": 5,
+   "pierwszy": "2026-12-14 01:29",
+   "ostatni": "2026-12-19 00:18",
+   "dni_aktywnosci": [
+    "2026-12-14",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Testy zasięgu",
+    "Rozrywka, żarty i linki"
    ]
   },
   {
