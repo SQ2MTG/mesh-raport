@@ -895,23 +895,26 @@
    "repeatery": [],
    "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
    "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-   "wiadomosci": 30,
+   "wiadomosci": 32,
    "pierwszy": "2026-12-12 06:12",
-   "ostatni": "2026-12-13 10:12",
+   "ostatni": "2026-12-19 01:35",
    "dni_aktywnosci": [
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-19"
    ],
    "tematy": [
     "Najaktywniejsi",
     "Pogoda i śnieg",
     "Pogoda i śnieg: lód i droga do pracy",
     "Testy zasięgu nocne i poranne",
-    "Życie codzienne, praca i kuchnia"
+    "Życie codzienne, praca i kuchnia",
+    "Testy zasięgu"
    ]
   },
   {
@@ -2267,12 +2270,14 @@
    "opis": "Uczestnik kanału; 18.12.2026 dostał lorkę i zaczął się nią bawić, rozmawia też przez radio PMR. Brak pewnych danych o miejscowości i pracy.",
    "pewnosc": "Urządzenie i PMR z własnych wiadomości; brak pewnych danych o miejscowości.",
    "rozpoczete_rozmowy_dni": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "tematy": [
     "Sprzęt i oprogramowanie",
     "Pogoda i śnieg",
-    "Święta i przygotowania"
+    "Święta i przygotowania",
+    "Testy zasięgu"
    ],
    "wiadomosci": 9,
    "pierwszy": "2026-12-18 19:32",
