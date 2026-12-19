@@ -232,9 +232,9 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 72,
+   "wiadomosci": 73,
    "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-18 00:55",
+   "ostatni": "2026-12-19 09:42",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -242,7 +242,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
@@ -284,9 +285,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
    "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 66,
+   "wiadomosci": 68,
    "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2026-12-18 08:50",
+   "ostatni": "2026-12-19 09:47",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -294,7 +295,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15"
@@ -313,7 +315,8 @@
     "Room servery i kanały",
     "Rozrywka, żarty i linki",
     "Raport mesh-raport: nowe funkcje",
-    "Sprzęt i oprogramowanie: drugi repeater na RAK4631"
+    "Sprzęt i oprogramowanie: drugi repeater na RAK4631",
+    "Święta i przygotowania"
    ]
   },
   {
@@ -329,9 +332,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
    "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-   "wiadomosci": 52,
+   "wiadomosci": 54,
    "pierwszy": "2026-12-13 07:30",
-   "ostatni": "2026-12-19 07:54",
+   "ostatni": "2026-12-19 09:56",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -354,7 +357,8 @@
     "Zasilanie solarne i akumulatory",
     "Życie codzienne, praca i kuchnia",
     "Święta i przygotowania",
-    "Lokalne węzły i repeatery"
+    "Lokalne węzły i repeatery",
+    "Testy zasięgu"
    ]
   },
   {
@@ -413,9 +417,9 @@
    ],
    "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem. Testował antenę Fiberglass 40 w repeaterze, po której zasięg względem stockowej mocno mu spadł. Ma córkę; 18.12.2026 przerabiał dla niej garaż na dyskotekę i szukał aplikacji do obsługi lasera.",
    "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
-   "wiadomosci": 50,
+   "wiadomosci": 51,
    "pierwszy": "2026-12-12 13:23",
-   "ostatni": "2026-12-18 17:11",
+   "ostatni": "2026-12-19 09:27",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -423,12 +427,14 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "tematy": [
     "Home Assistant",
@@ -443,7 +449,8 @@
     "Sprzęt i oprogramowanie: drugi repeater na RAK4631",
     "Anteny",
     "Aktywność na kanale i statystyki",
-    "Sprzęt i oprogramowanie"
+    "Sprzęt i oprogramowanie",
+    "Święta i przygotowania"
    ]
   },
   {
@@ -632,9 +639,9 @@
    "repeatery": [],
    "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
    "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-   "wiadomosci": 39,
+   "wiadomosci": 42,
    "pierwszy": "2026-12-12 06:12",
-   "ostatni": "2026-12-19 08:55",
+   "ostatni": "2026-12-19 09:53",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -702,15 +709,16 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
    "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-   "wiadomosci": 36,
+   "wiadomosci": 37,
    "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2026-12-18 21:39",
+   "ostatni": "2026-12-19 09:22",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13",
@@ -943,9 +951,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 30,
+   "wiadomosci": 32,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-19 08:46",
+   "ostatni": "2026-12-19 09:23",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19"
@@ -960,7 +968,8 @@
     "Sprzęt i oprogramowanie",
     "Testy zasięgu",
     "Życie codzienne, praca i kuchnia",
-    "Święta i przygotowania"
+    "Święta i przygotowania",
+    "Rozrywka, żarty i linki"
    ]
   },
   {
@@ -1087,16 +1096,17 @@
    ],
    "opis": "Michael z Mielca, używa ThinkNode M1; ma własny repeater z płytki pod zasilaczem z anteną ok. 12 cm zmierzoną pod SWR i planuje solarny repeater łączący Mielec z Sandomierzem.",
    "pewnosc": "Imię z nicku; Mielec z własnych powitań i raportów.",
-   "wiadomosci": 27,
+   "wiadomosci": 28,
    "pierwszy": "2026-12-12 09:29",
-   "ostatni": "2026-12-18 06:59",
+   "ostatni": "2026-12-19 09:54",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-14",
@@ -1484,22 +1494,25 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału.",
    "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "wiadomosci": 18,
+   "wiadomosci": 20,
    "pierwszy": "2026-12-16 23:47",
-   "ostatni": "2026-12-18 22:55",
+   "ostatni": "2026-12-19 09:25",
    "dni_aktywnosci": [
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "tematy": [
     "Raport mesh-raport i publikacja rozmów",
     "Wycieki danych i prywatność online",
     "Testy zasięgu",
-    "Ustawienia 2-byte / ścieżki"
+    "Ustawienia 2-byte / ścieżki",
+    "Rozrywka, żarty i linki"
    ]
   },
   {
@@ -3065,9 +3078,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 6,
+   "wiadomosci": 7,
    "pierwszy": "2026-12-17 08:30",
-   "ostatni": "2026-12-19 06:59",
+   "ostatni": "2026-12-19 09:21",
    "dni_aktywnosci": [
     "2026-12-17",
     "2026-12-18",
@@ -3079,7 +3092,8 @@
    "tematy": [
     "Testy zasięgu",
     "Lokalne węzły i repeatery oraz raport mesh-raport: powrót Pavelczi",
-    "Raport mesh-raport i publikacja rozmów"
+    "Raport mesh-raport i publikacja rozmów",
+    "Lokalne węzły i repeatery"
    ]
   },
   {
@@ -3916,6 +3930,34 @@
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": []
+  },
+  {
+   "nick": "PL-KGR-EZE²🐉M1",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "powiat gorlicki",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału z powiatu gorlickiego (prefiks KGR w nicku); zgłasza łączności z Gorlic i okolic Nowego Sącza. Brak pewnych danych o pracy i hobby.",
+   "pewnosc": "Miejscowość tylko z prefiksu KGR w nicku (powiat gorlicki).",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-17 19:27",
+   "ostatni": "2026-12-19 09:53",
+   "dni_aktywnosci": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-19"
+   ],
+   "tematy": [
+    "Testy zasięgu"
+   ]
   }
  ]
 }
