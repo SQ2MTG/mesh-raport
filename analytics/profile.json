@@ -129,9 +129,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 87,
+   "wiadomosci": 92,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-19 07:37",
+   "ostatni": "2026-12-19 12:20",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -146,7 +146,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "tematy": [
     "Boty, adverty i moderacja",
@@ -236,9 +237,9 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 73,
+   "wiadomosci": 74,
    "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-19 09:42",
+   "ostatni": "2026-12-19 12:14",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -273,7 +274,8 @@
     "Testy zasięgu",
     "Boty, adverty i moderacja",
     "Lokalne węzły i repeatery",
-    "Ustawienia 2-byte / ścieżki"
+    "Ustawienia 2-byte / ścieżki",
+    "Rozrywka, żarty i linki"
    ]
   },
   {
@@ -1771,14 +1773,15 @@
    "repeatery": [],
    "opis": "Uczestnik z Rzeszowa, raportuje zasięg z Rzeszowa.",
    "pewnosc": "Rzeszów z własnych raportów zasięgu.",
-   "wiadomosci": 13,
+   "wiadomosci": 14,
    "pierwszy": "2026-12-13 22:50",
-   "ostatni": "2026-12-17 14:40",
+   "ostatni": "2026-12-19 12:28",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
@@ -1790,7 +1793,8 @@
     "Sprzęt i oprogramowanie: Bluetooth, analyzer i GAT",
     "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
     "Testy zasięgu nocne",
-    "Testy zasięgu"
+    "Testy zasięgu",
+    "Rozrywka, żarty i linki"
    ]
   },
   {
@@ -2187,9 +2191,9 @@
    "repeatery": [],
    "opis": "Rafał, aktywny uczestnik kanału.",
    "pewnosc": "Imię z nicku.",
-   "wiadomosci": 10,
+   "wiadomosci": 11,
    "pierwszy": "2026-12-12 21:05",
-   "ostatni": "2026-12-19 07:57",
+   "ostatni": "2026-12-19 12:09",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -3246,16 +3250,18 @@
    "repeatery": [],
    "opis": "MeshCorian; ma domowy companion L1, który nasłuchuje i zapisuje historię na wypadek braku zasięgu w pracy.",
    "pewnosc": "Wspomina pracę, ale nie podaje zawodu ani miejsca pracy — praca=null.",
-   "wiadomosci": 5,
+   "wiadomosci": 7,
    "pierwszy": "2026-12-15 17:41",
-   "ostatni": "2026-12-17 21:38",
+   "ostatni": "2026-12-19 12:28",
    "dni_aktywnosci": [
     "2026-12-15",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
-    "Sprzęt i oprogramowanie: L1, baterie i aplikacja"
+    "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
+    "Rozrywka, żarty i linki"
    ]
   },
   {
@@ -3354,9 +3360,9 @@
     "Aktywność na kanale i statystyki",
     "Testy zasięgu"
    ],
-   "wiadomosci": 6,
+   "wiadomosci": 7,
    "pierwszy": "2026-12-13 17:23",
-   "ostatni": "2026-12-19 11:47",
+   "ostatni": "2026-12-19 12:10",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-18",
@@ -4007,6 +4013,30 @@
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": []
+  },
+  {
+   "nick": "No_Berbery",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; pytał o region dla Olsztyna i nadał wiadomość z nazwą Olsztyna, bez pewnej deklaracji zamieszkania.",
+   "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach; Olsztyn tylko jako temat pytania i wiadomości, bez deklaracji zamieszkania.",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-13 12:55",
+   "ostatni": "2026-12-19 12:11",
+   "dni_aktywnosci": [
+    "2026-12-13",
+    "2026-12-19"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-19"
+   ],
+   "tematy": [
+    "Testy zasięgu"
+   ]
   }
  ]
 }
