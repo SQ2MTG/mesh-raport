@@ -186,9 +186,9 @@
    ],
    "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
    "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-   "wiadomosci": 86,
+   "wiadomosci": 87,
    "pierwszy": "2026-12-12 09:34",
-   "ostatni": "2026-12-18 17:29",
+   "ostatni": "2026-12-19 11:40",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -196,11 +196,13 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-19"
    ],
    "tematy": [
     "Lokalne węzły i repeatery: Sierakowice bez zasięgu",
@@ -220,7 +222,8 @@
     "Boty, adverty i moderacja",
     "Anteny",
     "Lokalne węzły i repeatery",
-    "Raport mesh-raport i publikacja rozmów"
+    "Raport mesh-raport i publikacja rozmów",
+    "Pogoda i śnieg"
    ]
   },
   {
@@ -333,9 +336,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
    "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-   "wiadomosci": 54,
+   "wiadomosci": 55,
    "pierwszy": "2026-12-13 07:30",
-   "ostatni": "2026-12-19 09:56",
+   "ostatni": "2026-12-19 11:28",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -867,9 +870,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 32,
+   "wiadomosci": 34,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-19 09:23",
+   "ostatni": "2026-12-19 11:50",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19"
@@ -992,9 +995,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Sierakowic, pracuje w Gdańsku (wyjazd o 5, powrót po 18); ma drona DJI Neo 2 i testuje zasięg z okolic Sierakowic.",
    "pewnosc": "Sierakowice i praca w Gdańsku z własnych wiadomości.",
-   "wiadomosci": 29,
+   "wiadomosci": 30,
    "pierwszy": "2026-12-14 10:45",
-   "ostatni": "2026-12-19 10:23",
+   "ostatni": "2026-12-19 11:39",
    "dni_aktywnosci": [
     "2026-12-14",
     "2026-12-15",
@@ -1321,9 +1324,9 @@
    "repeatery": [],
    "opis": "Daniel z Moszczenicy.",
    "pewnosc": "Imię i miejscowość wprost w nicku.",
-   "wiadomosci": 23,
+   "wiadomosci": 24,
    "pierwszy": "2026-12-13 19:05",
-   "ostatni": "2026-12-19 07:27",
+   "ostatni": "2026-12-19 11:47",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -1647,9 +1650,9 @@
    "repeatery": [],
    "opis": "Uczestnik raportujący odbiór z Łysuli i zasięg do Krosna.",
    "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "wiadomosci": 14,
+   "wiadomosci": 15,
    "pierwszy": "2026-12-17 04:17",
-   "ostatni": "2026-12-19 07:38",
+   "ostatni": "2026-12-19 11:49",
    "dni_aktywnosci": [
     "2026-12-17",
     "2026-12-18",
@@ -2527,14 +2530,15 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 8,
+   "wiadomosci": 9,
    "pierwszy": "2026-12-15 11:30",
-   "ostatni": "2026-12-18 18:20",
+   "ostatni": "2026-12-19 11:44",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-17"
@@ -3350,12 +3354,13 @@
     "Aktywność na kanale i statystyki",
     "Testy zasięgu"
    ],
-   "wiadomosci": 5,
+   "wiadomosci": 6,
    "pierwszy": "2026-12-13 17:23",
-   "ostatni": "2026-12-18 19:01",
+   "ostatni": "2026-12-19 11:47",
    "dni_aktywnosci": [
     "2026-12-13",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ]
   },
   {
@@ -3981,6 +3986,27 @@
    "tematy": [
     "Testy zasięgu"
    ]
+  },
+  {
+   "nick": "Wędrowny Druciarz",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; brak pewnych danych osobowych w jego własnych wiadomościach.",
+   "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-17 21:19",
+   "ostatni": "2026-12-19 11:23",
+   "dni_aktywnosci": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": []
   }
  ]
 }
