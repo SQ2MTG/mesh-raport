@@ -81,16 +81,17 @@
    "repeatery": [],
    "opis": "Twórca strony raportu dobowego kanału #public (mesh-raport); używa T-Deck. Ma wędzarkę i planuje kupić ule na wiosnę. Na radiu od 2006 roku, ma Alana 560 w szafie rackowej; dawniej pracował na 27 MHz dużą mocą.",
    "pewnosc": "Urządzenie z nicku; znak SQ2 to tylko region.",
-   "wiadomosci": 118,
+   "wiadomosci": 119,
    "pierwszy": "2026-12-12 18:45",
-   "ostatni": "2026-12-18 23:36",
+   "ostatni": "2026-12-19 14:53",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
@@ -129,9 +130,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 92,
+   "wiadomosci": 93,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-19 12:20",
+   "ostatni": "2026-12-19 14:04",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -291,9 +292,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
    "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 68,
+   "wiadomosci": 70,
    "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2026-12-19 09:47",
+   "ostatni": "2026-12-19 14:33",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -472,13 +473,14 @@
    "repeatery": [],
    "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
    "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-   "wiadomosci": 45,
+   "wiadomosci": 47,
    "pierwszy": "2026-12-12 22:40",
-   "ostatni": "2026-12-17 20:24",
+   "ostatni": "2026-12-19 14:30",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
@@ -835,9 +837,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału oznaczony prefiksem GPU (powiat pucki). Ma T-Decka; klawiatura jest dla niego za mała do szybkiego pisania, ale zostawi urządzenie jako zapas.",
    "pewnosc": "GPU=Puck wg przyjętej konwencji; Daris nie uznano za jednoznaczne imię.",
-   "wiadomosci": 32,
+   "wiadomosci": 33,
    "pierwszy": "2026-12-13 23:44",
-   "ostatni": "2026-12-19 08:08",
+   "ostatni": "2026-12-19 14:19",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -872,9 +874,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 34,
+   "wiadomosci": 36,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-19 11:50",
+   "ostatni": "2026-12-19 14:40",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19"
@@ -997,9 +999,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Sierakowic, pracuje w Gdańsku (wyjazd o 5, powrót po 18); ma drona DJI Neo 2 i testuje zasięg z okolic Sierakowic.",
    "pewnosc": "Sierakowice i praca w Gdańsku z własnych wiadomości.",
-   "wiadomosci": 30,
+   "wiadomosci": 32,
    "pierwszy": "2026-12-14 10:45",
-   "ostatni": "2026-12-19 11:39",
+   "ostatni": "2026-12-19 14:34",
    "dni_aktywnosci": [
     "2026-12-14",
     "2026-12-15",
@@ -2305,15 +2307,16 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": null,
-   "wiadomosci": 9,
+   "wiadomosci": 10,
    "pierwszy": "2026-12-12 13:49",
-   "ostatni": "2026-12-18 16:56",
+   "ostatni": "2026-12-19 14:18",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
@@ -4030,6 +4033,29 @@
    "ostatni": "2026-12-19 12:11",
    "dni_aktywnosci": [
     "2026-12-13",
+    "2026-12-19"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-19"
+   ],
+   "tematy": [
+    "Testy zasięgu"
+   ]
+  },
+  {
+   "nick": "🕷️elcardmesh",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "brak danych",
+   "pewnosc": "brak danych",
+   "wiadomosci": 5,
+   "pierwszy": "2026-12-19 14:26",
+   "ostatni": "2026-12-19 14:44",
+   "dni_aktywnosci": [
     "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [
