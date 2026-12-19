@@ -2346,12 +2346,13 @@
    "repeatery": [],
    "opis": "Uczestnik raportujący odbiór z Łysuli i zasięg do Krosna.",
    "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "wiadomosci": 8,
+   "wiadomosci": 9,
    "pierwszy": "2026-12-17 04:17",
-   "ostatni": "2026-12-18 05:15",
+   "ostatni": "2026-12-19 05:08",
    "dni_aktywnosci": [
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
