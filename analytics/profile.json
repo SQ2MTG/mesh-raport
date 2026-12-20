@@ -110,9 +110,9 @@
       "repeatery": [],
       "opis": "Twórca strony raportu dobowego kanału #public (mesh-raport); używa T-Deck. Ma wędzarkę i planuje kupić ule na wiosnę. Na radiu od 2006 roku, ma Alana 560 w szafie rackowej; dawniej pracował na 27 MHz dużą mocą. Nie ogląda telewizji od 20 lat i ma każdą część Harry'ego Pottera na DVD. Jest automatykiem i elektronikiem z wykształcenia, udziałowcem spółki i inwestorem oraz strażakiem w OSP; ma ESP32 z E22 1 W. Gra w World of Tanks, m.in. szwedzkim niszczycielem czołgów STRV-103B.",
       "pewnosc": "Urządzenie z nicku; znak SQ2 to tylko region.",
-      "wiadomosci": 185,
+      "wiadomosci": 226,
       "pierwszy": "2026-12-12 18:45",
-      "ostatni": "2026-12-20 21:23",
+      "ostatni": "2026-12-20 23:57",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -160,7 +160,8 @@
         "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
         "Lokalne węzły i repeatery: lodówka, interline horizon i łączność",
         "Życie codzienne, praca i kuchnia: praca w poniedziałek, urlop i L4",
-        "Rozrywka, żarty i linki: World of Tanks i niedzielny wieczór"
+        "Rozrywka, żarty i linki: World of Tanks i niedzielny wieczór",
+        "Raport mesh-raport i publikacja rozmów: dalsza krytyka archiwizacji i profilowania"
       ]
     },
     {
@@ -338,9 +339,9 @@
       ],
       "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
       "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-      "wiadomosci": 112,
+      "wiadomosci": 130,
       "pierwszy": "2026-12-18 16:56",
-      "ostatni": "2026-12-20 22:56",
+      "ostatni": "2026-12-20 23:47",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
@@ -1140,9 +1141,9 @@
       "repeatery": [],
       "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; odbiera w Šarišských Michalian; znak OM0 to Słowacja.",
       "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
-      "wiadomosci": 40,
+      "wiadomosci": 42,
       "pierwszy": "2026-12-12 07:08",
-      "ostatni": "2026-12-20 22:04",
+      "ostatni": "2026-12-20 23:13",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1162,7 +1163,8 @@
         "Raport mesh-raport i publikacja rozmów",
         "Sprzęt i oprogramowanie",
         "Ustawienia 2-byte / ścieżki",
-        "Rozrywka, żarty i linki: najdłuższa noc przed wigilią"
+        "Rozrywka, żarty i linki: najdłuższa noc przed wigilią",
+        "Sprzęt i oprogramowanie: przenoszenie historii i kontaktów"
       ]
     },
     {
@@ -2637,13 +2639,14 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; komentował zasięg i pogodę oraz potwierdził odbiór sygnału z Heltec V4 z anteną colinear.",
       "pewnosc": "Brak pewnych danych osobowych w wiadomościach.",
-      "wiadomosci": 11,
+      "wiadomosci": 12,
       "pierwszy": "2026-12-15 21:36",
-      "ostatni": "2026-12-19 08:15",
+      "ostatni": "2026-12-20 23:55",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-19"
@@ -2654,7 +2657,8 @@
         "Rozrywka, żarty i linki",
         "Anteny",
         "Pogoda i śnieg",
-        "Testy zasięgu"
+        "Testy zasięgu",
+        "Rozrywka, żarty i linki: nocna zmiana"
       ]
     },
     {
@@ -3000,15 +3004,16 @@
       "repeatery": [],
       "opis": "Nadawał z Puław, w tym z centrum miasta.",
       "pewnosc": "Powtarzalnie: „Pozdro z Puław” i „Puławy centrum”; brak wprost deklaracji zamieszkania.",
-      "wiadomosci": 9,
+      "wiadomosci": 10,
       "pierwszy": "2026-12-12 13:25",
-      "ostatni": "2026-12-19 07:23",
+      "ostatni": "2026-12-20 23:14",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-20"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13"
@@ -3019,7 +3024,8 @@
         "Testy zasięgu poranne",
         "Testy zasięgu",
         "Lot do Tromsø",
-        "Propagacja i anomalie sieci"
+        "Propagacja i anomalie sieci",
+        "Sprzęt i oprogramowanie: przenoszenie historii i kontaktów"
       ]
     },
     {
@@ -3669,9 +3675,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Wspominał Oleśnicę i Zasanie jako miejsca, gdzie widzi innych — nie jako własne miejsce zamieszkania.",
-      "wiadomosci": 7,
+      "wiadomosci": 8,
       "pierwszy": "2026-12-12 00:08",
-      "ostatni": "2026-12-20 22:42",
+      "ostatni": "2026-12-20 23:11",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-16",
@@ -3680,7 +3686,8 @@
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
         "Rozrywka, żarty i linki",
-        "Lokalne węzły i repeatery: dostęp SQ6FHI do repeatera"
+        "Lokalne węzły i repeatery: dostęp SQ6FHI do repeatera",
+        "Sprzęt i oprogramowanie: przenoszenie historii i kontaktów"
       ]
     },
     {
@@ -3907,9 +3914,9 @@
       "repeatery": [],
       "opis": "Użytkownik companion stale włączonego w domu; zmienił nazwę węzła po zobaczeniu własnych wpisów analizowanych przez AI na stronie internetowej i krytycznie ocenił profilowanie użytkowników. Nie ma kanału testowego, bo obawia się zapychania companion.",
       "pewnosc": "brak danych",
-      "wiadomosci": 10,
+      "wiadomosci": 27,
       "pierwszy": "2026-12-20 16:07",
-      "ostatni": "2026-12-20 22:56",
+      "ostatni": "2026-12-20 23:41",
       "dni_aktywnosci": [
         "2026-12-20"
       ],
@@ -4147,9 +4154,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": null,
-      "wiadomosci": 10,
+      "wiadomosci": 11,
       "pierwszy": "2026-12-15 13:48",
-      "ostatni": "2026-12-20 22:38",
+      "ostatni": "2026-12-20 23:43",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -4220,9 +4227,9 @@
       "repeatery": [],
       "opis": "Użytkownik companion w wersji 1.15; 20.12.2026 dnb8☕️ pytał o sens aktualizacji oprogramowania companion.",
       "pewnosc": null,
-      "wiadomosci": 13,
+      "wiadomosci": 21,
       "pierwszy": "2026-12-20 09:32",
-      "ostatni": "2026-12-20 22:54",
+      "ostatni": "2026-12-20 23:44",
       "dni_aktywnosci": [
         "2026-12-20"
       ],
