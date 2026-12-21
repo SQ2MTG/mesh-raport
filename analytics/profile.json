@@ -1381,9 +1381,9 @@
    "repeatery": [],
    "opis": "Z Błonia (nick PL-KT-BŁONIE).",
    "pewnosc": "Jednorazowe „6h Tarnów” to zgłoszenie hopów, nie miejscowość zamieszkania.",
-   "wiadomosci": 32,
+   "wiadomosci": 33,
    "pierwszy": "2026-12-13 00:42",
-   "ostatni": "2026-12-20 22:14",
+   "ostatni": "2026-12-21 14:28",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -1391,7 +1391,8 @@
     "2026-12-16",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
@@ -1401,7 +1402,8 @@
     "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
     "Regiony MeshCore i ustawienia 2-byte / ścieżki: region pl i testy na #bot i #test",
     "Ustawienia 2-byte / ścieżki: nowi użytkownicy, kanały testowe i bajty w repeaterze",
-    "Sprzęt i oprogramowanie: filmy o MeshCore i strona flashowania .uk a .io"
+    "Sprzęt i oprogramowanie: filmy o MeshCore i strona flashowania .uk a .io",
+    "Ustawienia 2-byte / ścieżki: hash ścieżki i brak ksywy"
    ]
   },
   {
@@ -2163,16 +2165,17 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 16,
+   "wiadomosci": 18,
    "pierwszy": "2026-12-15 11:30",
-   "ostatni": "2026-12-20 17:45",
+   "ostatni": "2026-12-21 14:15",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-17"
@@ -2186,7 +2189,8 @@
     "Testy zasięgu i ocena mesh",
     "Życie codzienne, praca i kuchnia",
     "Propagacja i anomalie sieci: trasy przez Liwocz i Łysulę, regiony i tryb oszczędzania energii",
-    "Ustawienia 2-byte / ścieżki: nowi użytkownicy, kanały testowe i bajty w repeaterze"
+    "Ustawienia 2-byte / ścieżki: nowi użytkownicy, kanały testowe i bajty w repeaterze",
+    "Ustawienia 2-byte / ścieżki: hash ścieżki i brak ksywy"
    ]
   },
   {
@@ -3754,20 +3758,22 @@
    "repeatery": [],
    "opis": "MeshCorian; ma domowy companion L1, który nasłuchuje i zapisuje historię na wypadek braku zasięgu w pracy.",
    "pewnosc": "Wspomina pracę, ale nie podaje zawodu ani miejsca pracy — praca=null.",
-   "wiadomosci": 7,
+   "wiadomosci": 8,
    "pierwszy": "2026-12-15 17:41",
-   "ostatni": "2026-12-19 12:28",
+   "ostatni": "2026-12-21 14:42",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-17",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-21"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
     "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
     "Rozrywka, żarty i linki",
     "Sprzęt i oprogramowanie",
-    "Zasilanie solarne i akumulatory"
+    "Zasilanie solarne i akumulatory",
+    "Ustawienia 2-byte / ścieżki: hash ścieżki i brak ksywy"
    ]
   },
   {
@@ -4324,18 +4330,20 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Jednorazowo zgłosił Kraków północ (Kamienna, 2 hopy) — nie uznano za miejscowość zamieszkania.",
-   "wiadomosci": 5,
+   "wiadomosci": 6,
    "pierwszy": "2026-12-15 11:29",
-   "ostatni": "2026-12-19 13:42",
+   "ostatni": "2026-12-21 14:25",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-21"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
     "Testy zasięgu: Leśny Dziadek",
-    "Testy zasięgu"
+    "Testy zasięgu",
+    "Ustawienia 2-byte / ścieżki: hash ścieżki i brak ksywy"
    ]
   },
   {
@@ -4516,9 +4524,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału oznaczony prefiksem LU (Lublin); deklaruje dolot do centrum Lublina.",
    "pewnosc": "LU = prefiks tablic Lublina.",
-   "wiadomosci": 5,
+   "wiadomosci": 6,
    "pierwszy": "2026-12-14 07:36",
-   "ostatni": "2026-12-21 10:50",
+   "ostatni": "2026-12-21 14:16",
    "dni_aktywnosci": [
     "2026-12-14",
     "2026-12-15",
@@ -4531,7 +4539,8 @@
     "Lokalne węzły i repeatery: Sierakowice i Kraków",
     "Rozrywka, żarty i linki",
     "Testy zasięgu poranne",
-    "Anteny"
+    "Anteny",
+    "Ustawienia 2-byte / ścieżki: hash ścieżki i brak ksywy"
    ]
   },
   {
@@ -5125,11 +5134,11 @@
    "hobby": [],
    "urzadzenia": [],
    "repeatery": [],
-   "opis": "Korzysta z PipePipe zamiast YouTube Premium i polecał tę aplikację jako w pełni sprawdzającą się u niego.",
+   "opis": "Korzysta z PipePipe zamiast YouTube Premium i polecał tę aplikację jako w pełni sprawdzającą się u niego; polecał też odtwarzanie YouTube w przeglądarce Brave jako skuteczny sposób na reklamy.",
    "pewnosc": "Brak pewnych danych o imieniu i miejscowości w wiadomościach.",
-   "wiadomosci": 4,
+   "wiadomosci": 5,
    "pierwszy": "2026-12-20 18:57",
-   "ostatni": "2026-12-21 13:47",
+   "ostatni": "2026-12-21 14:11",
    "dni_aktywnosci": [
     "2026-12-20",
     "2026-12-21"
