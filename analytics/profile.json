@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 316,
+      "wiadomosci": 317,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-21 07:32",
+      "ostatni": "2026-12-21 08:07",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -89,7 +89,8 @@
         "Życie codzienne, praca i kuchnia: praca w poniedziałek, urlop i L4",
         "Rozrywka, żarty i linki: World of Tanks i niedzielny wieczór",
         "Pogoda i śnieg: znikająca mgła",
-        "Pogoda i śnieg: znikająca mgła i 6°C"
+        "Pogoda i śnieg: znikająca mgła i 6°C",
+        "Pogoda i śnieg: ciemny poranek, słońce i panele"
       ]
     },
     {
@@ -192,9 +193,9 @@
       ],
       "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
       "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-      "wiadomosci": 131,
+      "wiadomosci": 134,
       "pierwszy": "2026-12-18 16:56",
-      "ostatni": "2026-12-21 07:28",
+      "ostatni": "2026-12-21 08:33",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
@@ -229,7 +230,8 @@
         "Lokalne węzły i repeatery: lodówka, interline horizon i łączność",
         "Życie codzienne, praca i kuchnia: praca w poniedziałek, urlop i L4",
         "Rozrywka, żarty i linki: World of Tanks i niedzielny wieczór",
-        "Raport mesh-raport i publikacja rozmów: dalsza krytyka archiwizacji i profilowania"
+        "Raport mesh-raport i publikacja rozmów: dalsza krytyka archiwizacji i profilowania",
+        "Pogoda i śnieg: ciemny poranek, słońce i panele"
       ]
     },
     {
@@ -251,9 +253,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
       "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-      "wiadomosci": 126,
+      "wiadomosci": 127,
       "pierwszy": "2026-12-12 07:33",
-      "ostatni": "2026-12-21 05:40",
+      "ostatni": "2026-12-21 08:52",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
@@ -271,7 +273,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-21"
       ],
       "tematy": [
         "Boty, adverty i moderacja",
@@ -309,7 +312,8 @@
         "Ustawienia 2-byte / ścieżki: nowi użytkownicy, kanały testowe i bajty w repeaterze",
         "Sprzęt i oprogramowanie: filmy o MeshCore i strona flashowania .uk a .io",
         "Radiosondy i balony meteorologiczne",
-        "Rozrywka, żarty i linki: najdłuższa noc przed wigilią"
+        "Rozrywka, żarty i linki: najdłuższa noc przed wigilią",
+        "Ustawienia 2-byte / ścieżki: prośba o zmianę pakietów i test"
       ]
     },
     {
@@ -1686,9 +1690,9 @@
       "repeatery": [],
       "opis": "Daniel z Moszczenicy.",
       "pewnosc": "Imię i miejscowość wprost w nicku.",
-      "wiadomosci": 27,
+      "wiadomosci": 28,
       "pierwszy": "2026-12-13 19:05",
-      "ostatni": "2026-12-20 08:02",
+      "ostatni": "2026-12-21 08:14",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -1697,7 +1701,8 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-14",
@@ -2117,21 +2122,24 @@
       "repeatery": [],
       "opis": "Użytkownik kanału Public; imię i miejscowość wynikają z nicku.",
       "pewnosc": "Imię i miejscowość wg nicku.",
-      "wiadomosci": 16,
+      "wiadomosci": 21,
       "pierwszy": "2026-12-20 08:54",
-      "ostatni": "2026-12-20 13:59",
+      "ostatni": "2026-12-21 08:34",
       "dni_aktywnosci": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "tematy": [
         "Rozrywka, żarty i linki",
         "Sprzęt i oprogramowanie",
         "Rozrywka, żarty i linki: powrót Pavelczi ◼️𓃠 po siedmiu tygodniach",
         "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
-        "Rozrywka, żarty i linki: niedziela jak poniedziałek"
+        "Rozrywka, żarty i linki: niedziela jak poniedziałek",
+        "Pogoda i śnieg: ciemny poranek, słońce i panele"
       ]
     },
     {
@@ -2256,15 +2264,16 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": null,
-      "wiadomosci": 15,
+      "wiadomosci": 16,
       "pierwszy": "2026-12-14 04:42",
-      "ostatni": "2026-12-18 14:13",
+      "ostatni": "2026-12-21 08:00",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
@@ -2600,16 +2609,17 @@
       "repeatery": [],
       "opis": "Uczestnik z Tczewa (TC w nicku).",
       "pewnosc": "Miejscowość tylko z oznaczenia TC w nicku.",
-      "wiadomosci": 13,
+      "wiadomosci": 14,
       "pierwszy": "2026-12-12 09:23",
-      "ostatni": "2026-12-20 17:32",
+      "ostatni": "2026-12-21 08:12",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": []
