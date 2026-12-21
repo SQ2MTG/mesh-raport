@@ -126,8 +126,7 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20",
-        "2026-12-21"
+        "2026-12-20"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -193,9 +192,9 @@
       ],
       "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
       "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-      "wiadomosci": 134,
+      "wiadomosci": 137,
       "pierwszy": "2026-12-18 16:56",
-      "ostatni": "2026-12-21 08:33",
+      "ostatni": "2026-12-21 12:43",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
@@ -471,7 +470,6 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20"
       ],
@@ -631,6 +629,7 @@
       "pierwszy": "2026-12-12 00:55",
       "ostatni": "2026-12-20 22:50",
       "dni_aktywnosci": [
+        "2026-12-11",
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
@@ -722,9 +721,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
       "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-      "wiadomosci": 56,
+      "wiadomosci": 58,
       "pierwszy": "2026-12-12 07:11",
-      "ostatni": "2026-12-20 21:25",
+      "ostatni": "2026-12-21 12:50",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -732,7 +731,8 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13",
@@ -931,6 +931,7 @@
       "pierwszy": "2026-12-12 00:21",
       "ostatni": "2026-12-18 18:18",
       "dni_aktywnosci": [
+        "2026-12-11",
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
@@ -1291,6 +1292,7 @@
       "pierwszy": "2026-12-12 00:04",
       "ostatni": "2026-12-20 10:21",
       "dni_aktywnosci": [
+        "2026-12-11",
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
@@ -1380,7 +1382,7 @@
       "pierwszy": "2026-12-13 00:42",
       "ostatni": "2026-12-20 22:14",
       "dni_aktywnosci": [
-        "2026-12-13",
+        "2026-12-12",
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
@@ -1633,9 +1635,9 @@
       "pierwszy": "2026-12-12 00:56",
       "ostatni": "2026-12-20 11:48",
       "dni_aktywnosci": [
+        "2026-12-11",
         "2026-12-12",
         "2026-12-17",
-        "2026-12-18",
         "2026-12-20"
       ],
       "rozpoczete_rozmowy_dni": [
@@ -2125,9 +2127,9 @@
       "repeatery": [],
       "opis": "Użytkownik kanału Public; imię i miejscowość wynikają z nicku.",
       "pewnosc": "Imię i miejscowość wg nicku.",
-      "wiadomosci": 21,
+      "wiadomosci": 23,
       "pierwszy": "2026-12-20 08:54",
-      "ostatni": "2026-12-21 08:34",
+      "ostatni": "2026-12-21 12:16",
       "dni_aktywnosci": [
         "2026-12-20",
         "2026-12-21"
@@ -2202,8 +2204,7 @@
         "2026-12-13",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-20",
-        "2026-12-21"
+        "2026-12-20"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-21"
@@ -2457,9 +2458,9 @@
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
+        "2026-12-18",
         "2026-12-19",
-        "2026-12-20",
-        "2026-12-21"
+        "2026-12-20"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-19",
@@ -3281,7 +3282,7 @@
       "dni_aktywnosci": [
         "2026-12-16",
         "2026-12-19",
-        "2026-12-21"
+        "2026-12-20"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-21"
@@ -3548,6 +3549,7 @@
       "pierwszy": "2026-12-12 00:08",
       "ostatni": "2026-12-20 23:11",
       "dni_aktywnosci": [
+        "2026-12-11",
         "2026-12-12",
         "2026-12-16",
         "2026-12-20"
@@ -4127,7 +4129,6 @@
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-18",
-        "2026-12-19",
         "2026-12-20"
       ],
       "rozpoczete_rozmowy_dni": [],
@@ -4479,6 +4480,7 @@
       "pierwszy": "2026-12-13 00:31",
       "ostatni": "2026-12-15 13:47",
       "dni_aktywnosci": [
+        "2026-12-12",
         "2026-12-13",
         "2026-12-15"
       ],
