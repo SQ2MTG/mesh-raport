@@ -132,12 +132,16 @@
         {
           "date": "2026-12-20",
           "count": 2
+        },
+        {
+          "date": "2026-12-21",
+          "count": 1
         }
       ],
-      "total": 27,
-      "days": 8,
+      "total": 28,
+      "days": 9,
       "first": "2026-12-13",
-      "last": "2026-12-20"
+      "last": "2026-12-21"
     },
     {
       "name": "Życie codzienne, praca i kuchnia",
@@ -337,10 +341,10 @@
         },
         {
           "date": "2026-12-21",
-          "count": 1
+          "count": 2
         }
       ],
-      "total": 17,
+      "total": 18,
       "days": 10,
       "first": "2026-12-12",
       "last": "2026-12-21"
