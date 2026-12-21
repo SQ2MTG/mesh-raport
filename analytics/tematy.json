@@ -254,12 +254,16 @@
         {
           "date": "2026-12-20",
           "count": 7
+        },
+        {
+          "date": "2026-12-21",
+          "count": 1
         }
       ],
-      "total": 22,
-      "days": 7,
+      "total": 23,
+      "days": 8,
       "first": "2026-12-14",
-      "last": "2026-12-20"
+      "last": "2026-12-21"
     },
     {
       "name": "Raport mesh-raport i publikacja rozmów",
