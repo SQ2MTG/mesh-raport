@@ -196,9 +196,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 148,
+   "wiadomosci": 153,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-21 20:40",
+   "ostatni": "2026-12-21 21:52",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -239,7 +239,8 @@
     "Rozrywka, żarty i linki: bojowy nastrój",
     "Rozrywka, żarty i linki: zdjęcie i kaszalot",
     "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik",
-    "Życie codzienne, praca i kuchnia: leasing i oczekiwanie na rejestrację auta"
+    "Życie codzienne, praca i kuchnia: leasing i oczekiwanie na rejestrację auta",
+    "Testy zasięgu: testy z Gdańska"
    ]
   },
   {
@@ -261,9 +262,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 130,
+   "wiadomosci": 131,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-21 20:07",
+   "ostatni": "2026-12-21 21:28",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -324,7 +325,8 @@
     "Ustawienia 2-byte / ścieżki: prośba o zmianę pakietów i test",
     "Testy zasięgu: widoczność nowego użytkownika i rady 2-byte",
     "Lokalne węzły i repeatery: erpt Węgorzyce i żart o NFZ",
-    "Testy zasięgu: zasięg testu i ścieżka na około"
+    "Testy zasięgu: zasięg testu i ścieżka na około",
+    "Ustawienia 2-byte / ścieżki: zmiana krakowskiego klucza"
    ]
   },
   {
@@ -345,9 +347,9 @@
    ],
    "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
    "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-   "wiadomosci": 103,
+   "wiadomosci": 105,
    "pierwszy": "2026-12-12 09:34",
-   "ostatni": "2026-12-21 15:32",
+   "ostatni": "2026-12-21 21:40",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -402,7 +404,8 @@
     "Regiony MeshCore i ustawienia 2-byte / ścieżki: region pl i testy na #bot i #test",
     "Sprzęt i oprogramowanie: automatyczna zmiana nazwy węzła",
     "Raport mesh-raport i publikacja rozmów: zmiana nazwy SP02WSX a profilowanie przez AI",
-    "Room servery i kanały"
+    "Room servery i kanały",
+    "Testy zasięgu: testy z Gdańska"
    ]
   },
   {
@@ -418,9 +421,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
    "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 82,
+   "wiadomosci": 84,
    "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2026-12-20 22:22",
+   "ostatni": "2026-12-21 21:34",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -430,7 +433,8 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15"
@@ -460,7 +464,8 @@
     "Testy zasięgu",
     "Testy zasięgu po 13",
     "Ustawienia 2-byte / ścieżki wieczorem",
-    "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC"
+    "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
+    "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik"
    ]
   },
   {
@@ -736,9 +741,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
    "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-   "wiadomosci": 60,
+   "wiadomosci": 61,
    "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2026-12-21 18:49",
+   "ostatni": "2026-12-21 21:27",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -764,7 +769,8 @@
     "Lokalne węzły i repeatery",
     "Rozrywka, żarty i linki",
     "Rozrywka, żarty i linki: bojowy nastrój",
-    "Rozrywka, żarty i linki: zdjęcie i kaszalot"
+    "Rozrywka, żarty i linki: zdjęcie i kaszalot",
+    "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik"
    ]
   },
   {
@@ -4707,12 +4713,13 @@
    "repeatery": [],
    "opis": "Z Kolbuszowej — miejscowość w nicku, potwierdzona zgłoszeniami „Kolbuszowa 10h/8h”.",
    "pewnosc": "Astro w nicku nie uznano za pewną deklarację hobby.",
-   "wiadomosci": 4,
+   "wiadomosci": 5,
    "pierwszy": "2026-12-13 00:31",
-   "ostatni": "2026-12-15 13:47",
+   "ostatni": "2026-12-21 21:36",
    "dni_aktywnosci": [
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-21"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13"
@@ -4720,7 +4727,8 @@
    "tematy": [
     "Testy zasięgu nocne i poranne",
     "Testy zasięgu nocne",
-    "Testy zasięgu popołudniowe"
+    "Testy zasięgu popołudniowe",
+    "Boty, adverty i moderacja: obawa o bana za bota"
    ]
   },
   {
@@ -5299,6 +5307,30 @@
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
     "Testy zasięgu: widoczność nowego użytkownika i rady 2-byte"
+   ]
+  },
+  {
+   "nick": "Kondziu1",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Brak pewnych danych z własnych wiadomości; aktywny na kanale Public, zgłaszał odbiór i żartował o piwku jako symbolu jedności.",
+   "pewnosc": "Brak danych",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-21 21:17",
+   "ostatni": "2026-12-21 21:55",
+   "dni_aktywnosci": [
+    "2026-12-21"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-21"
+   ],
+   "tematy": [
+    "Testy zasięgu: testy z Gdańska",
+    "Rozrywka, żarty i linki: piwko jako symbol jedności"
    ]
   }
  ]
