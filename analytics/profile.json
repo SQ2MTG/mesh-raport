@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 313,
+      "wiadomosci": 315,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-20 20:47",
+      "ostatni": "2026-12-21 06:23",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -33,7 +33,8 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -44,7 +45,8 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "tematy": [
         "Anteny",
@@ -85,7 +87,8 @@
         "Pogoda i śnieg: ciepły i wietrzny niedzielny poranek, mgła w GDA i u EPOK🇵🇱 oraz słońce u Jenot",
         "Sprzęt i oprogramowanie: dawny znak POL1PE, Packet Radio i presety companion",
         "Życie codzienne, praca i kuchnia: praca w poniedziałek, urlop i L4",
-        "Rozrywka, żarty i linki: World of Tanks i niedzielny wieczór"
+        "Rozrywka, żarty i linki: World of Tanks i niedzielny wieczór",
+        "Pogoda i śnieg: znikająca mgła"
       ]
     },
     {
@@ -515,14 +518,15 @@
       "repeatery": [],
       "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
       "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-      "wiadomosci": 73,
+      "wiadomosci": 74,
       "pierwszy": "2026-12-12 06:12",
-      "ostatni": "2026-12-20 18:19",
+      "ostatni": "2026-12-21 06:44",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -989,6 +993,50 @@
       ]
     },
     {
+      "nick": "🇵🇱FX",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
+      "wiadomosci": 40,
+      "pierwszy": "2026-12-12 08:08",
+      "ostatni": "2026-12-21 05:14",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Lot do Tromsø",
+        "Loty i łączność z samolotu: LO492 i zorza",
+        "Najaktywniejsi",
+        "Pogoda i śnieg: ciepło i odwilż",
+        "Prywatne wiadomości i kontakt",
+        "Regiony MeshCore",
+        "Testy zasięgu po 13:00",
+        "Testy zasięgu: Budka_GPU",
+        "Lokalne węzły i repeatery",
+        "Lokalne węzły i repeatery przed północą",
+        "Loty i łączność z samolotu",
+        "Pogoda i śnieg",
+        "Testy zasięgu",
+        "Testy zasięgu po 13",
+        "Testy zasięgu poranne"
+      ]
+    },
+    {
       "nick": "GPU_Daris 🇵🇱",
       "imie": null,
       "miejscowosc": {
@@ -1031,50 +1079,6 @@
         "Święta i przygotowania",
         "Nocne majsterkowanie",
         "Święta i przygotowania: grudzień, zakupy i dni wolne"
-      ]
-    },
-    {
-      "nick": "🇵🇱FX",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-      "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
-      "wiadomosci": 40,
-      "pierwszy": "2026-12-12 08:08",
-      "ostatni": "2026-12-21 05:14",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Lot do Tromsø",
-        "Loty i łączność z samolotu: LO492 i zorza",
-        "Najaktywniejsi",
-        "Pogoda i śnieg: ciepło i odwilż",
-        "Prywatne wiadomości i kontakt",
-        "Regiony MeshCore",
-        "Testy zasięgu po 13:00",
-        "Testy zasięgu: Budka_GPU",
-        "Lokalne węzły i repeatery",
-        "Lokalne węzły i repeatery przed północą",
-        "Loty i łączność z samolotu",
-        "Pogoda i śnieg",
-        "Testy zasięgu",
-        "Testy zasięgu po 13",
-        "Testy zasięgu poranne"
       ]
     },
     {
@@ -1305,6 +1309,45 @@
         "Lot do Tromsø",
         "Łączność awaryjna i blackout",
         "Życie codzienne, praca i kuchnia"
+      ]
+    },
+    {
+      "nick": "White_Wolf_GDN",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Gdańsk",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik z Gdańska (GDN w nicku).",
+      "pewnosc": "Miejscowość tylko z nicku.",
+      "wiadomosci": 33,
+      "pierwszy": "2026-12-12 05:12",
+      "ostatni": "2026-12-21 05:43",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-13"
+      ],
+      "tematy": [
+        "Pogoda i śnieg",
+        "Łączność awaryjna i blackout",
+        "Lot do Tromsø",
+        "Testy zasięgu",
+        "Życie codzienne, praca i kuchnia",
+        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica"
       ]
     },
     {
@@ -1591,45 +1634,6 @@
         "Repeatery — lokalizacje i zgody",
         "Rozrywka, żarty i linki",
         "Wycieki danych i prywatność online"
-      ]
-    },
-    {
-      "nick": "White_Wolf_GDN",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Gdańsk",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik z Gdańska (GDN w nicku).",
-      "pewnosc": "Miejscowość tylko z nicku.",
-      "wiadomosci": 33,
-      "pierwszy": "2026-12-12 05:12",
-      "ostatni": "2026-12-21 05:43",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-13"
-      ],
-      "tematy": [
-        "Pogoda i śnieg",
-        "Łączność awaryjna i blackout",
-        "Lot do Tromsø",
-        "Testy zasięgu",
-        "Życie codzienne, praca i kuchnia",
-        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica"
       ]
     },
     {
@@ -2604,6 +2608,35 @@
       "tematy": []
     },
     {
+      "nick": "Rafał ZEZULIN👀",
+      "imie": "Rafał",
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Rafał, aktywny uczestnik kanału.",
+      "pewnosc": "Imię z nicku.",
+      "wiadomosci": 13,
+      "pierwszy": "2026-12-12 21:05",
+      "ostatni": "2026-12-21 05:19",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Rozrywka, żarty i linki"
+      ]
+    },
+    {
       "nick": "Damian SP8DM",
       "imie": "Damian",
       "miejscowosc": null,
@@ -2700,35 +2733,6 @@
         "Łączność awaryjna i blackout",
         "Testy zasięgu",
         "Pogoda i śnieg: pytanie o śnieg"
-      ]
-    },
-    {
-      "nick": "Rafał ZEZULIN👀",
-      "imie": "Rafał",
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Rafał, aktywny uczestnik kanału.",
-      "pewnosc": "Imię z nicku.",
-      "wiadomosci": 13,
-      "pierwszy": "2026-12-12 21:05",
-      "ostatni": "2026-12-21 05:19",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Rozrywka, żarty i linki"
       ]
     },
     {
@@ -3780,6 +3784,32 @@
       ]
     },
     {
+      "nick": "Lofix007",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "brak danych",
+      "pewnosc": null,
+      "wiadomosci": 7,
+      "pierwszy": "2026-12-13 20:28",
+      "ostatni": "2026-12-21 05:26",
+      "dni_aktywnosci": [
+        "2026-12-13",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-21"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Życie codzienne, praca i kuchnia"
+      ]
+    },
+    {
       "nick": "ELB_TM3RTR66",
       "imie": null,
       "miejscowosc": {
@@ -4003,32 +4033,6 @@
         "2026-12-14",
         "2026-12-17",
         "2026-12-18"
-      ]
-    },
-    {
-      "nick": "Lofix007",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "brak danych",
-      "pewnosc": null,
-      "wiadomosci": 7,
-      "pierwszy": "2026-12-13 20:28",
-      "ostatni": "2026-12-21 05:26",
-      "dni_aktywnosci": [
-        "2026-12-13",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-19",
-        "2026-12-21"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Życie codzienne, praca i kuchnia"
       ]
     },
     {
