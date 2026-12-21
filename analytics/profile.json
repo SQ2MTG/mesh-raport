@@ -194,9 +194,9 @@
       ],
       "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
       "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-      "wiadomosci": 140,
+      "wiadomosci": 141,
       "pierwszy": "2026-12-18 16:56",
-      "ostatni": "2026-12-21 15:32",
+      "ostatni": "2026-12-21 17:42",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
@@ -776,9 +776,9 @@
       ],
       "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem. Testował antenę Fiberglass 40 w repeaterze, po której zasięg względem stockowej mocno mu spadł. Ma córkę; 18.12.2026 przerabiał dla niej garaż na dyskotekę i szukał aplikacji do obsługi lasera.",
       "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
-      "wiadomosci": 55,
+      "wiadomosci": 56,
       "pierwszy": "2026-12-12 13:23",
-      "ostatni": "2026-12-21 10:29",
+      "ostatni": "2026-12-21 17:41",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -819,7 +819,8 @@
         "Pogoda i śnieg",
         "Raport mesh-raport i publikacja rozmów",
         "Łączność awaryjna i blackout",
-        "Ustawienia 2-byte / ścieżki: DM między stacjami nie dociera"
+        "Ustawienia 2-byte / ścieżki: DM między stacjami nie dociera",
+        "Święta i przygotowania: zakupy i choinka"
       ]
     },
     {
@@ -1875,9 +1876,9 @@
       "repeatery": [],
       "opis": "Prowadzi własną firmę i naprawia elektronikę w spokojnym tempie, ceniąc brak uwiązania i czas z rodziną w domu albo przy hobby. Ma inwestycje, które według niego zaczną zarabiać za około dziesięć lat.",
       "pewnosc": "Brak pewnych danych o imieniu i miejscowości w wiadomościach.",
-      "wiadomosci": 23,
+      "wiadomosci": 25,
       "pierwszy": "2026-12-20 23:45",
-      "ostatni": "2026-12-21 09:12",
+      "ostatni": "2026-12-21 17:42",
       "dni_aktywnosci": [
         "2026-12-20",
         "2026-12-21"
@@ -1886,7 +1887,8 @@
       "tematy": [
         "Raport mesh-raport i publikacja rozmów: żarty o wersji Pro i subskrypcjach",
         "Życie codzienne, praca i kuchnia: subskrypcje i krytyka konsumpcji",
-        "Życie codzienne, praca i kuchnia: własna firma, inwestycje i niezależność"
+        "Życie codzienne, praca i kuchnia: własna firma, inwestycje i niezależność",
+        "Święta i przygotowania: zakupy i choinka"
       ]
     },
     {
@@ -2105,9 +2107,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-      "wiadomosci": 18,
+      "wiadomosci": 20,
       "pierwszy": "2026-12-15 11:30",
-      "ostatni": "2026-12-21 14:15",
+      "ostatni": "2026-12-21 17:37",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -2130,7 +2132,8 @@
         "Życie codzienne, praca i kuchnia",
         "Propagacja i anomalie sieci: trasy przez Liwocz i Łysulę, regiony i tryb oszczędzania energii",
         "Ustawienia 2-byte / ścieżki: nowi użytkownicy, kanały testowe i bajty w repeaterze",
-        "Ustawienia 2-byte / ścieżki: hash ścieżki i brak ksywy"
+        "Ustawienia 2-byte / ścieżki: hash ścieżki i brak ksywy",
+        "Testy zasięgu: kopalnia piasku koło Żołyni"
       ]
     },
     {
