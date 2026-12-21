@@ -40,12 +40,16 @@
         {
           "date": "2026-12-20",
           "count": 4
+        },
+        {
+          "date": "2026-12-21",
+          "count": 1
         }
       ],
-      "total": 57,
-      "days": 9,
+      "total": 58,
+      "days": 10,
       "first": "2026-12-12",
-      "last": "2026-12-20"
+      "last": "2026-12-21"
     },
     {
       "name": "Lokalne węzły i repeatery",
