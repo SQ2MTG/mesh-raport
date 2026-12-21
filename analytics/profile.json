@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 315,
+      "wiadomosci": 316,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-21 06:23",
+      "ostatni": "2026-12-21 07:32",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -88,7 +88,8 @@
         "Sprzęt i oprogramowanie: dawny znak POL1PE, Packet Radio i presety companion",
         "Życie codzienne, praca i kuchnia: praca w poniedziałek, urlop i L4",
         "Rozrywka, żarty i linki: World of Tanks i niedzielny wieczór",
-        "Pogoda i śnieg: znikająca mgła"
+        "Pogoda i śnieg: znikająca mgła",
+        "Pogoda i śnieg: znikająca mgła i 6°C"
       ]
     },
     {
@@ -191,13 +192,14 @@
       ],
       "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
       "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-      "wiadomosci": 130,
+      "wiadomosci": 131,
       "pierwszy": "2026-12-18 16:56",
-      "ostatni": "2026-12-20 23:47",
+      "ostatni": "2026-12-21 07:28",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-18",
@@ -518,9 +520,9 @@
       "repeatery": [],
       "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
       "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-      "wiadomosci": 74,
+      "wiadomosci": 78,
       "pierwszy": "2026-12-12 06:12",
-      "ostatni": "2026-12-21 06:44",
+      "ostatni": "2026-12-21 07:51",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -532,7 +534,8 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "tematy": [
         "Najaktywniejsi",
@@ -550,7 +553,8 @@
         "Pogoda i śnieg: ciepły i wietrzny niedzielny poranek, mgła w GDA i u EPOK🇵🇱 oraz słońce u Jenot",
         "Życie codzienne, praca i kuchnia: koniec pracy Jenot i poranek PL-KGR-LIP²🚶‍♂️🛻",
         "Propagacja i anomalie sieci: trasy przez Liwocz i Łysulę, regiony i tryb oszczędzania energii",
-        "Sprzęt i oprogramowanie: filmy o MeshCore i strona flashowania .uk a .io"
+        "Sprzęt i oprogramowanie: filmy o MeshCore i strona flashowania .uk a .io",
+        "Testy zasięgu: poranny test spod Gorlic"
       ]
     },
     {
@@ -1098,16 +1102,17 @@
       ],
       "opis": "Uczestnik z Pszczółek z ThinkNode M1 i własnym (chwilowo zdjętym) repeaterem. Za domem ma sosnę oświetloną 200 metrami lampek, widoczną z pociągu na trasie Gdynia–Tczew; w domu trwa u niego remont.",
       "pewnosc": "Miejscowość wprost w nicku.",
-      "wiadomosci": 35,
+      "wiadomosci": 36,
       "pierwszy": "2026-12-12 20:04",
-      "ostatni": "2026-12-20 07:44",
+      "ostatni": "2026-12-21 07:51",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -1180,16 +1185,17 @@
       "repeatery": [],
       "opis": "Uczestnik z Sierakowic, pracuje w Gdańsku (wyjazd o 5, powrót po 18); ma drona DJI Neo 2 i testuje zasięg z okolic Sierakowic.",
       "pewnosc": "Sierakowice i praca w Gdańsku z własnych wiadomości.",
-      "wiadomosci": 34,
+      "wiadomosci": 35,
       "pierwszy": "2026-12-14 10:45",
-      "ostatni": "2026-12-20 08:53",
+      "ostatni": "2026-12-21 07:27",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-14",
@@ -1782,16 +1788,17 @@
       "repeatery": [],
       "opis": "Uczestnik z powiatu kartuskiego (GKS w nicku), jeździ motocyklem.",
       "pewnosc": "Miejscowość tylko z nicku; motocykl z emoji w nicku i własnych wiadomości.",
-      "wiadomosci": 24,
+      "wiadomosci": 25,
       "pierwszy": "2026-12-12 08:09",
-      "ostatni": "2026-12-19 07:39",
+      "ostatni": "2026-12-21 07:38",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
         "2026-12-15",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
@@ -3362,14 +3369,15 @@
       "repeatery": [],
       "opis": "Użytkownik T1000-E; nadawał test łączności awaryjnej z Zamościa (ul. Okrzei).",
       "pewnosc": "Zamość tylko w kontekście testu łączności — zgodnie z zasadą nie uznano za zamieszkanie.",
-      "wiadomosci": 8,
+      "wiadomosci": 9,
       "pierwszy": "2026-12-12 19:19",
-      "ostatni": "2026-12-18 15:42",
+      "ostatni": "2026-12-21 07:05",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13"
@@ -3434,19 +3442,21 @@
       "repeatery": [],
       "opis": "Nowy uczestnik kanału; wysyłał testy zasięgu i został skierowany na kanały #test i #bot.",
       "pewnosc": "Nowy na kanale według własnej wiadomości; brak danych o miejscowości.",
-      "wiadomosci": 8,
+      "wiadomosci": 9,
       "pierwszy": "2026-12-19 22:48",
-      "ostatni": "2026-12-20 13:18",
+      "ostatni": "2026-12-21 07:42",
       "dni_aktywnosci": [
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-20"
       ],
       "tematy": [
         "Testy zasięgu",
-        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica"
+        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
+        "Testy zasięgu: poranny test spod Gorlic"
       ]
     },
     {
@@ -3600,15 +3610,16 @@
       "repeatery": [],
       "opis": "Ella; aktywna uczestniczka kanału, głównie poranne powitania.",
       "pewnosc": "Jednorazowo napisała „Rzeszów” w odpowiedzi — za mało, by uznać za miejscowość zamieszkania.",
-      "wiadomosci": 7,
+      "wiadomosci": 8,
       "pierwszy": "2026-12-12 07:53",
-      "ostatni": "2026-12-18 07:50",
+      "ostatni": "2026-12-21 07:04",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
