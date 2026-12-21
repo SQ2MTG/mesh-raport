@@ -803,9 +803,9 @@
       ],
       "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem. Testował antenę Fiberglass 40 w repeaterze, po której zasięg względem stockowej mocno mu spadł. Ma córkę; 18.12.2026 przerabiał dla niej garaż na dyskotekę i szukał aplikacji do obsługi lasera.",
       "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
-      "wiadomosci": 53,
+      "wiadomosci": 55,
       "pierwszy": "2026-12-12 13:23",
-      "ostatni": "2026-12-21 09:54",
+      "ostatni": "2026-12-21 10:29",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -823,7 +823,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-21"
       ],
       "tematy": [
         "Home Assistant",
@@ -844,7 +845,8 @@
         "Ogrzewanie domu",
         "Pogoda i śnieg",
         "Raport mesh-raport i publikacja rozmów",
-        "Łączność awaryjna i blackout"
+        "Łączność awaryjna i blackout",
+        "Ustawienia 2-byte / ścieżki: DM między stacjami nie dociera"
       ]
     },
     {
@@ -3123,15 +3125,16 @@
       "repeatery": [],
       "opis": "Damian oznaczony prefiksem GKW (Kwidzyn); pozdrawiał po nocnej zmianie w pracy.",
       "pewnosc": "Praca na nocnych zmianach wynika z wiadomości, ale zawód/miejsce pracy nie podane — praca=null.",
-      "wiadomosci": 9,
+      "wiadomosci": 10,
       "pierwszy": "2026-12-14 13:43",
-      "ostatni": "2026-12-18 15:00",
+      "ostatni": "2026-12-21 10:27",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
@@ -3507,9 +3510,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-      "wiadomosci": 9,
+      "wiadomosci": 10,
       "pierwszy": "2026-12-17 08:30",
-      "ostatni": "2026-12-21 09:13",
+      "ostatni": "2026-12-21 10:55",
       "dni_aktywnosci": [
         "2026-12-17",
         "2026-12-18",
@@ -3526,7 +3529,8 @@
         "Raport mesh-raport i publikacja rozmów",
         "Lokalne węzły i repeatery",
         "Lokalne węzły i repeatery oraz raport mesh-raport",
-        "Testy zasięgu i ocena mesh"
+        "Testy zasięgu i ocena mesh",
+        "Ustawienia 2-byte / ścieżki: DM między stacjami nie dociera"
       ]
     },
     {
@@ -4499,13 +4503,14 @@
       "repeatery": [],
       "opis": "Uczestnik kanału oznaczony prefiksem LU (Lublin); deklaruje dolot do centrum Lublina.",
       "pewnosc": "LU = prefiks tablic Lublina.",
-      "wiadomosci": 4,
+      "wiadomosci": 5,
       "pierwszy": "2026-12-14 07:36",
-      "ostatni": "2026-12-16 13:25",
+      "ostatni": "2026-12-21 10:50",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-21"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
