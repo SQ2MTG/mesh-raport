@@ -437,9 +437,9 @@
    "repeatery": [],
    "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
    "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-   "wiadomosci": 95,
+   "wiadomosci": 97,
    "pierwszy": "2026-12-12 06:12",
-   "ostatni": "2026-12-22 12:16",
+   "ostatni": "2026-12-22 16:04",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1178,9 +1178,9 @@
    ],
    "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka). Wskazywał Nigerię jako najtańszą opcję YouTube Premium.",
    "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
-   "wiadomosci": 43,
+   "wiadomosci": 46,
    "pierwszy": "2026-12-12 00:04",
-   "ostatni": "2026-12-22 14:46",
+   "ostatni": "2026-12-22 16:42",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1217,7 +1217,8 @@
     "Życie codzienne, praca i kuchnia",
     "Sprzęt i oprogramowanie: YouTube Premium po taniości",
     "Sprzęt i oprogramowanie",
-    "Pomoc i poradniki dla użytkowników: nowy użytkownik z Olsztyna-Jarot nie widzi odpowiedzi"
+    "Pomoc i poradniki dla użytkowników: nowy użytkownik z Olsztyna-Jarot nie widzi odpowiedzi",
+    "Święta i przygotowania"
    ]
   },
   {
@@ -1822,9 +1823,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 30,
+   "wiadomosci": 31,
    "pierwszy": "2026-12-15 11:30",
-   "ostatni": "2026-12-22 14:59",
+   "ostatni": "2026-12-22 16:08",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
@@ -2175,9 +2176,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdyni (prefiks GA w nicku); przed świętami wędzi wędliny we własnej wędzarni.",
    "pewnosc": "Miejscowość tylko z prefiksu GA w nicku.",
-   "wiadomosci": 21,
+   "wiadomosci": 22,
    "pierwszy": "2026-12-12 22:53",
-   "ostatni": "2026-12-22 06:30",
+   "ostatni": "2026-12-22 16:42",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -2189,7 +2190,8 @@
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-22"
    ],
    "tematy": [
     "Pogoda i śnieg: lód i droga do pracy",
@@ -2707,9 +2709,9 @@
    "repeatery": [],
    "opis": "Nadawał z Puław, w tym z centrum miasta.",
    "pewnosc": "Powtarzalnie: „Pozdro z Puław” i „Puławy centrum”; brak wprost deklaracji zamieszkania.",
-   "wiadomosci": 15,
+   "wiadomosci": 16,
    "pierwszy": "2026-12-12 13:25",
-   "ostatni": "2026-12-22 08:21",
+   "ostatni": "2026-12-22 16:38",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -3670,13 +3672,14 @@
    "repeatery": [],
    "opis": "Nowy uczestnik kanału; wysyłał testy zasięgu i został skierowany na kanały #test i #bot.",
    "pewnosc": "Nowy na kanale według własnej wiadomości; brak danych o miejscowości.",
-   "wiadomosci": 9,
+   "wiadomosci": 11,
    "pierwszy": "2026-12-19 22:48",
-   "ostatni": "2026-12-21 07:42",
+   "ostatni": "2026-12-22 16:07",
    "dni_aktywnosci": [
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-20"
@@ -5617,6 +5620,51 @@
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
     "Pomoc i poradniki dla użytkowników: nowy użytkownik z Olsztyna-Jarot nie widzi odpowiedzi"
+   ]
+  },
+  {
+   "nick": "ZiWo4meDmoWR",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Użytkownik testujący zasięg na kanale; brak pewnych danych o miejscowości, pracy i urządzeniach.",
+   "pewnosc": "Brak pewnych danych z własnych wiadomości.",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-18 14:09",
+   "ostatni": "2026-12-22 16:01",
+   "dni_aktywnosci": [
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Testy zasięgu"
+   ]
+  },
+  {
+   "nick": "jawor_RP",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Zgłasza odbiór sygnałów z Przemyśla; brak pewnych danych o miejscowości zamieszkania, pracy i urządzeniach.",
+   "pewnosc": "Brak pewnych danych z własnych wiadomości.",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-20 14:23",
+   "ostatni": "2026-12-22 16:04",
+   "dni_aktywnosci": [
+    "2026-12-20",
+    "2026-12-22"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Testy zasięgu"
    ]
   }
  ]
