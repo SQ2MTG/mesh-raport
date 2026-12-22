@@ -44,12 +44,16 @@
         {
           "date": "2026-12-21",
           "count": 10
+        },
+        {
+          "date": "2026-12-22",
+          "count": 1
         }
       ],
-      "total": 67,
-      "days": 10,
+      "total": 68,
+      "days": 11,
       "first": "2026-12-12",
-      "last": "2026-12-21"
+      "last": "2026-12-22"
     },
     {
       "name": "Lokalne węzły i repeatery",
@@ -97,10 +101,10 @@
         },
         {
           "date": "2026-12-22",
-          "count": 1
+          "count": 2
         }
       ],
-      "total": 33,
+      "total": 34,
       "days": 11,
       "first": "2026-12-12",
       "last": "2026-12-22"
@@ -438,12 +442,16 @@
         {
           "date": "2026-12-18",
           "count": 2
+        },
+        {
+          "date": "2026-12-22",
+          "count": 1
         }
       ],
-      "total": 9,
-      "days": 6,
+      "total": 10,
+      "days": 7,
       "first": "2026-12-12",
-      "last": "2026-12-18"
+      "last": "2026-12-22"
     },
     {
       "name": "Boty, adverty i moderacja",
@@ -638,12 +646,16 @@
         {
           "date": "2026-12-21",
           "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 1
         }
       ],
-      "total": 6,
-      "days": 4,
+      "total": 7,
+      "days": 5,
       "first": "2026-12-14",
-      "last": "2026-12-21"
+      "last": "2026-12-22"
     },
     {
       "name": "Aktywność na kanale i statystyki",
