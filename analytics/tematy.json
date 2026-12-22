@@ -140,12 +140,16 @@
     {
      "date": "2026-12-21",
      "count": 7
+    },
+    {
+     "date": "2026-12-22",
+     "count": 1
     }
    ],
-   "total": 34,
-   "days": 9,
+   "total": 35,
+   "days": 10,
    "first": "2026-12-13",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   {
    "name": "Życie codzienne, praca i kuchnia",
@@ -460,12 +464,16 @@
     {
      "date": "2026-12-21",
      "count": 1
+    },
+    {
+     "date": "2026-12-22",
+     "count": 1
     }
    ],
-   "total": 9,
-   "days": 7,
+   "total": 10,
+   "days": 8,
    "first": "2026-12-13",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   {
    "name": "Zasilanie solarne i akumulatory",
@@ -524,12 +532,16 @@
     {
      "date": "2026-12-21",
      "count": 4
+    },
+    {
+     "date": "2026-12-22",
+     "count": 1
     }
    ],
-   "total": 11,
-   "days": 6,
+   "total": 12,
+   "days": 7,
    "first": "2026-12-13",
-   "last": "2026-12-21"
+   "last": "2026-12-22"
   },
   {
    "name": "Regiony MeshCore",
