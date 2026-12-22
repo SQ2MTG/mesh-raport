@@ -201,9 +201,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 170,
+   "wiadomosci": 171,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-22 20:55",
+   "ostatni": "2026-12-22 22:51",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -250,7 +250,8 @@
     "Pogoda i śnieg: długa „zima nuklearna”",
     "Ciemność zamiast słońca i pakiet e-petów",
     "Życie codzienne, praca i kuchnia: barszczyk i długi sen",
-    "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia"
+    "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia",
+    "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach"
    ]
   },
   {
@@ -273,9 +274,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 165,
+   "wiadomosci": 166,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-22 19:03",
+   "ostatni": "2026-12-22 22:24",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -496,9 +497,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
    "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 87,
+   "wiadomosci": 88,
    "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2026-12-22 08:47",
+   "ostatni": "2026-12-22 22:46",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -541,7 +542,8 @@
     "Testy zasięgu po 13",
     "Ustawienia 2-byte / ścieżki wieczorem",
     "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
-    "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik"
+    "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik",
+    "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach"
    ]
   },
   {
@@ -676,9 +678,9 @@
    "repeatery": [],
    "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
    "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-   "wiadomosci": 79,
+   "wiadomosci": 84,
    "pierwszy": "2026-12-12 00:55",
-   "ostatni": "2026-12-22 21:55",
+   "ostatni": "2026-12-22 22:30",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -706,7 +708,8 @@
     "Pogoda i śnieg",
     "Raport mesh-raport i publikacja rozmów",
     "Testy zasięgu po 13",
-    "Święta i przygotowania: grudzień, zakupy i dni wolne"
+    "Święta i przygotowania: grudzień, zakupy i dni wolne",
+    "Życie codzienne, praca i kuchnia: praca przed świętami i godziny marketów"
    ]
   },
   {
@@ -722,9 +725,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
    "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-   "wiadomosci": 63,
+   "wiadomosci": 66,
    "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2026-12-22 07:48",
+   "ostatni": "2026-12-22 22:52",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -740,7 +743,8 @@
     "2026-12-13",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-22"
    ],
    "tematy": [
     "Najaktywniejsi",
@@ -753,7 +757,8 @@
     "Rozrywka, żarty i linki: bojowy nastrój",
     "Rozrywka, żarty i linki: zdjęcie i kaszalot",
     "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik",
-    "Rozrywka, żarty i linki: rola użytkownika, Betlejem i Bentley"
+    "Rozrywka, żarty i linki: rola użytkownika, Betlejem i Bentley",
+    "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach"
    ]
   },
   {
@@ -773,9 +778,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdańska (prefiks GDA), robi własne kimchi i lubi ostre jedzenie.",
    "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 63,
+   "wiadomosci": 67,
    "pierwszy": "2026-12-12 11:29",
-   "ostatni": "2026-12-22 19:35",
+   "ostatni": "2026-12-22 22:24",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -805,7 +810,8 @@
     "Anteny",
     "Lokalne węzły i repeatery",
     "Propagacja i anomalie sieci",
-    "Prywatne wiadomości i kontakt"
+    "Prywatne wiadomości i kontakt",
+    "Życie codzienne, praca i kuchnia: praca przed świętami i godziny marketów"
    ]
   },
   {
@@ -987,9 +993,9 @@
    "repeatery": [],
    "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; odbiera w Šarišských Michalian; znak OM0 to Słowacja.",
    "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
-   "wiadomosci": 55,
+   "wiadomosci": 56,
    "pierwszy": "2026-12-12 07:08",
-   "ostatni": "2026-12-22 21:15",
+   "ostatni": "2026-12-22 22:28",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1087,9 +1093,9 @@
    ],
    "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka). Wskazywał Nigerię jako najtańszą opcję YouTube Premium.",
    "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
-   "wiadomosci": 49,
+   "wiadomosci": 50,
    "pierwszy": "2026-12-12 00:04",
-   "ostatni": "2026-12-22 20:54",
+   "ostatni": "2026-12-22 22:35",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1340,9 +1346,9 @@
    "repeatery": [],
    "opis": "Witek z powiatu grudziądzkiego (CGR w nicku).",
    "pewnosc": "Imię i miejscowość z nicku.",
-   "wiadomosci": 38,
+   "wiadomosci": 47,
    "pierwszy": "2026-12-12 14:25",
-   "ostatni": "2026-12-22 21:52",
+   "ostatni": "2026-12-22 22:50",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -1353,7 +1359,9 @@
     "2026-12-21",
     "2026-12-22"
    ],
-   "rozpoczete_rozmowy_dni": [],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-22"
+   ],
    "tematy": [
     "Raport mesh-raport i publikacja rozmów",
     "Lokalne węzły i repeatery",
@@ -1365,7 +1373,9 @@
     "Życie codzienne, praca i kuchnia: praca w poniedziałek, urlop i L4",
     "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl, Brodnica, Słowacja, Łęczna i Chełm",
     "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik",
-    "Życie codzienne, praca i kuchnia: leasing i oczekiwanie na rejestrację auta"
+    "Życie codzienne, praca i kuchnia: leasing i oczekiwanie na rejestrację auta",
+    "Życie codzienne, praca i kuchnia: praca przed świętami i godziny marketów",
+    "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach"
    ]
   },
   {
@@ -5765,11 +5775,12 @@
     "2026-12-22"
    ],
    "tematy": [
-    "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia"
+    "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia",
+    "Życie codzienne, praca i kuchnia: praca przed świętami i godziny marketów"
    ],
-   "wiadomosci": 8,
+   "wiadomosci": 9,
    "pierwszy": "2026-12-22 19:57",
-   "ostatni": "2026-12-22 20:58",
+   "ostatni": "2026-12-22 22:06",
    "dni_aktywnosci": [
     "2026-12-22"
    ]
