@@ -201,9 +201,9 @@
       ],
       "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
       "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-      "wiadomosci": 166,
+      "wiadomosci": 170,
       "pierwszy": "2026-12-18 16:56",
-      "ostatni": "2026-12-22 19:35",
+      "ostatni": "2026-12-22 20:55",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
@@ -249,7 +249,8 @@
         "Testy zasięgu: testy z Gdańska",
         "Pogoda i śnieg: długa „zima nuklearna”",
         "Ciemność zamiast słońca i pakiet e-petów",
-        "Życie codzienne, praca i kuchnia: barszczyk i długi sen"
+        "Życie codzienne, praca i kuchnia: barszczyk i długi sen",
+        "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia"
       ]
     },
     {
@@ -675,9 +676,9 @@
       "repeatery": [],
       "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
       "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-      "wiadomosci": 72,
+      "wiadomosci": 74,
       "pierwszy": "2026-12-12 00:55",
-      "ostatni": "2026-12-22 15:47",
+      "ostatni": "2026-12-22 20:54",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -826,9 +827,9 @@
       ],
       "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem. Testował antenę Fiberglass 40 w repeaterze, po której zasięg względem stockowej mocno mu spadł. Ma córkę; 18.12.2026 przerabiał dla niej garaż na dyskotekę i szukał aplikacji do obsługi lasera.",
       "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
-      "wiadomosci": 57,
+      "wiadomosci": 58,
       "pierwszy": "2026-12-12 13:23",
-      "ostatni": "2026-12-22 15:43",
+      "ostatni": "2026-12-22 20:26",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -871,7 +872,8 @@
         "Raport mesh-raport i publikacja rozmów",
         "Łączność awaryjna i blackout",
         "Ustawienia 2-byte / ścieżki: DM między stacjami nie dociera",
-        "Święta i przygotowania: zakupy i choinka"
+        "Święta i przygotowania: zakupy i choinka",
+        "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia"
       ]
     },
     {
@@ -950,15 +952,16 @@
       "repeatery": [],
       "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
       "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-      "wiadomosci": 52,
+      "wiadomosci": 53,
       "pierwszy": "2026-12-12 22:40",
-      "ostatni": "2026-12-20 09:00",
+      "ostatni": "2026-12-22 20:21",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
         "2026-12-17",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
@@ -984,9 +987,9 @@
       "repeatery": [],
       "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; odbiera w Šarišských Michalian; znak OM0 to Słowacja.",
       "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
-      "wiadomosci": 51,
+      "wiadomosci": 53,
       "pierwszy": "2026-12-12 07:08",
-      "ostatni": "2026-12-22 19:43",
+      "ostatni": "2026-12-22 20:25",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1011,7 +1014,8 @@
         "Rozrywka, żarty i linki: najdłuższa noc przed wigilią",
         "Sprzęt i oprogramowanie: przenoszenie historii i kontaktów",
         "Testy zasięgu: Gorlice, Słowacja i Świdnik",
-        "Pomoc i poradniki dla użytkowników: Jozef ze Słowacji i nauka tematu"
+        "Pomoc i poradniki dla użytkowników: Jozef ze Słowacji i nauka tematu",
+        "Testy zasięgu: sygnał z Sanoka wieczorem"
       ]
     },
     {
@@ -1083,9 +1087,9 @@
       ],
       "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka). Wskazywał Nigerię jako najtańszą opcję YouTube Premium.",
       "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
-      "wiadomosci": 46,
+      "wiadomosci": 49,
       "pierwszy": "2026-12-12 00:04",
-      "ostatni": "2026-12-22 16:42",
+      "ostatni": "2026-12-22 20:54",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1123,7 +1127,8 @@
         "Sprzęt i oprogramowanie: YouTube Premium po taniości",
         "Sprzęt i oprogramowanie",
         "Pomoc i poradniki dla użytkowników: nowy użytkownik z Olsztyna-Jarot nie widzi odpowiedzi",
-        "Święta i przygotowania"
+        "Święta i przygotowania",
+        "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia"
       ]
     },
     {
@@ -1798,9 +1803,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-      "wiadomosci": 31,
+      "wiadomosci": 32,
       "pierwszy": "2026-12-15 11:30",
-      "ostatni": "2026-12-22 16:08",
+      "ostatni": "2026-12-22 20:43",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -1831,7 +1836,8 @@
         "Room servery i kanały: tworzenie kanału na urządzeniu",
         "Testy zasięgu: Gorlice, Słowacja i Świdnik",
         "Testy zasięgu: zasięg testu i ścieżka na około",
-        "Propagacja i anomalie sieci: czy deszcz pogarsza propagację"
+        "Propagacja i anomalie sieci: czy deszcz pogarsza propagację",
+        "Testy zasięgu: sygnał z Sanoka wieczorem"
       ]
     },
     {
@@ -3779,9 +3785,9 @@
       "repeatery": [],
       "opis": "Nowy użytkownik z Olsztyna-Jarot; 22.12.2026 testował łączność i zgłaszał, że nie widzi odpowiedzi na urządzeniu, choć widzi je przez stronę. Nadaje na Xiao ESP32-S3 z podłączoną antenką 5 dBi, ma ustawione 2-byte.",
       "pewnosc": "Miejscowość i sprzęt z własnych wiadomości.",
-      "wiadomosci": 9,
+      "wiadomosci": 10,
       "pierwszy": "2026-12-22 13:41",
-      "ostatni": "2026-12-22 17:35",
+      "ostatni": "2026-12-22 20:50",
       "dni_aktywnosci": [
         "2026-12-22"
       ],
@@ -4781,14 +4787,15 @@
       "repeatery": [],
       "opis": "Uczestnik kanału z powiatu gorlickiego (prefiks KGR w nicku); zgłasza łączności z Gorlic i okolic Nowego Sącza. Brak pewnych danych o pracy i hobby.",
       "pewnosc": "Miejscowość tylko z prefiksu KGR w nicku (powiat gorlicki).",
-      "wiadomosci": 5,
+      "wiadomosci": 6,
       "pierwszy": "2026-12-17 19:27",
-      "ostatni": "2026-12-20 17:18",
+      "ostatni": "2026-12-22 20:16",
       "dni_aktywnosci": [
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-17",
@@ -4796,7 +4803,8 @@
       ],
       "tematy": [
         "Testy zasięgu",
-        "Sprzęt i oprogramowanie"
+        "Sprzęt i oprogramowanie",
+        "Testy zasięgu: sygnał z Sanoka wieczorem"
       ]
     },
     {
@@ -4809,15 +4817,16 @@
       "repeatery": [],
       "opis": "Nadawca z Rzeszowa; pisał o śniegu w Rzeszowie i nadawał test z Rzeszowa.",
       "pewnosc": "Miejscowość z własnych wiadomości (śnieg i test w Rzeszowie).",
-      "wiadomosci": 5,
+      "wiadomosci": 6,
       "pierwszy": "2026-12-12 09:26",
-      "ostatni": "2026-12-20 22:25",
+      "ostatni": "2026-12-22 20:55",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
         "2026-12-17",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-17"
@@ -5514,16 +5523,18 @@
       "repeatery": [],
       "opis": "Wysyła testy łączności i zgłasza liczbę hopów, w jakiej odbiera innych użytkowników.",
       "pewnosc": "brak danych",
-      "wiadomosci": 4,
+      "wiadomosci": 5,
       "pierwszy": "2026-12-18 14:37",
-      "ostatni": "2026-12-20 22:17",
+      "ostatni": "2026-12-22 20:27",
       "dni_aktywnosci": [
         "2026-12-18",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-22"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
-        "Testy zasięgu"
+        "Testy zasięgu",
+        "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia"
       ]
     },
     {
@@ -5728,12 +5739,131 @@
       ],
       "tematy": [
         "Testy zasięgu",
-        "Testy zasięgu: pierwszy test z Gdańska-Morena"
+        "Testy zasięgu: pierwszy test z Gdańska-Morena",
+        "Testy zasięgu: sygnał z Sanoka wieczorem",
+        "Pomoc i poradniki dla użytkowników: pierwszy raz w MeshCore z Zielonek"
+      ],
+      "wiadomosci": 9,
+      "pierwszy": "2026-12-22 16:02",
+      "ostatni": "2026-12-22 20:45",
+      "dni_aktywnosci": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "nick": "Kluskoff",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "22.12.2026 testował łączność, zgłosił problem z wyszukiwaniem kontaktów w sieci i pytał o znaczenie ustawienia dwóch bajtów; zauważył, że działa to lepiej niż Meshtastic.",
+      "pewnosc": null,
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-22"
+      ],
+      "tematy": [
+        "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia"
+      ],
+      "wiadomosci": 7,
+      "pierwszy": "2026-12-22 19:57",
+      "ostatni": "2026-12-22 20:29",
+      "dni_aktywnosci": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "nick": "Virdi💚",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "22.12.2026 testował zasięg i pytał o znaczenie ustawienia dwóch bajtów; odbiór potwierdzono m.in. w Chwaszczynie i Gdańsku-Morena.",
+      "pewnosc": null,
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-22"
+      ],
+      "tematy": [
+        "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia"
+      ],
+      "wiadomosci": 7,
+      "pierwszy": "2026-12-22 20:15",
+      "ostatni": "2026-12-22 20:34",
+      "dni_aktywnosci": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "nick": "PL-KRK Skbis",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Zielonki (okolice Krakowa)",
+        "zrodlo": "wiadomosci"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Nowy użytkownik; 22.12.2026 przyznał, że dopiero zaczyna w MeshCore i uruchomił go pierwszy raz dwadzieścia minut wcześniej, ze wzmianką o Zielonkach.",
+      "pewnosc": null,
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-22"
+      ],
+      "tematy": [
+        "Pomoc i poradniki dla użytkowników: pierwszy raz w MeshCore z Zielonek"
       ],
       "wiadomosci": 4,
-      "pierwszy": "2026-12-22 16:02",
-      "ostatni": "2026-12-22 18:27",
+      "pierwszy": "2026-12-22 20:35",
+      "ostatni": "2026-12-22 20:42",
       "dni_aktywnosci": [
+        "2026-12-22"
+      ]
+    },
+    {
+      "nick": "wojciech555👽",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Potwierdzał odbiór sygnałów w okolicach Krakowa, m.in. w czterech hopach z Zielonek 22.12.2026.",
+      "pewnosc": null,
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Testy zasięgu: sygnał z Sanoka wieczorem",
+        "Pomoc i poradniki dla użytkowników: pierwszy raz w MeshCore z Zielonek"
+      ],
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-12 18:42",
+      "ostatni": "2026-12-22 20:37",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-22"
+      ]
+    },
+    {
+      "nick": "P1ac3k",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Potwierdzał odbiór sygnałów, m.in. w Chwaszczynie 22.12.2026.",
+      "pewnosc": null,
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia"
+      ],
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-12 22:30",
+      "ostatni": "2026-12-22 20:20",
+      "dni_aktywnosci": [
+        "2026-12-12",
         "2026-12-22"
       ]
     }
