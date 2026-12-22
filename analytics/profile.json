@@ -359,9 +359,9 @@
       ],
       "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
       "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-      "wiadomosci": 107,
+      "wiadomosci": 108,
       "pierwszy": "2026-12-12 09:34",
-      "ostatni": "2026-12-22 10:56",
+      "ostatni": "2026-12-22 13:30",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -420,7 +420,8 @@
         "Raport mesh-raport i publikacja rozmów: zmiana nazwy SP02WSX a profilowanie przez AI",
         "Room servery i kanały",
         "Testy zasięgu: testy z Gdańska",
-        "Lokalne węzły i repeatery: czyj repeater w Rumi"
+        "Lokalne węzły i repeatery: czyj repeater w Rumi",
+        "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct"
       ]
     },
     {
@@ -669,9 +670,9 @@
       "repeatery": [],
       "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
       "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-      "wiadomosci": 70,
+      "wiadomosci": 71,
       "pierwszy": "2026-12-12 00:55",
-      "ostatni": "2026-12-22 11:56",
+      "ostatni": "2026-12-22 12:58",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -916,9 +917,9 @@
       ],
       "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
       "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-      "wiadomosci": 51,
+      "wiadomosci": 52,
       "pierwszy": "2026-12-12 10:45",
-      "ostatni": "2026-12-21 22:40",
+      "ostatni": "2026-12-22 13:47",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -929,7 +930,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -959,7 +961,8 @@
         "Święta i przygotowania: grudzień, zakupy i dni wolne",
         "Życie codzienne, praca i kuchnia: etat, działalność i pieniądze pracujące dla SQ2MTG T-Deck",
         "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
-        "Rozrywka, żarty i linki: rola użytkownika, Betlejem i Bentley"
+        "Rozrywka, żarty i linki: rola użytkownika, Betlejem i Bentley",
+        "Pomoc i poradniki dla użytkowników: nowy użytkownik z Olsztyna-Jarot nie widzi odpowiedzi"
       ]
     },
     {
@@ -2629,9 +2632,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": null,
-      "wiadomosci": 15,
+      "wiadomosci": 16,
       "pierwszy": "2026-12-12 13:49",
-      "ostatni": "2026-12-21 13:41",
+      "ostatni": "2026-12-22 13:40",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-15",
@@ -2640,7 +2643,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
@@ -5531,6 +5535,53 @@
       "tematy": [
         "Testy zasięgu",
         "Boty, adverty i moderacja: czy Kondziu1 to bot"
+      ]
+    },
+    {
+      "nick": "Budka_GPU",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Testował zasięg z Gnieżdżewa i mobilnie z Połchowa, pytał o widoczność repeatera ŁEBCZ_BDK_RPT, a 22 grudnia odpowiedział z Łebcza w pięciu hopach. Brak pewnych danych o miejscu zamieszkania, pracy i hobby.",
+      "pewnosc": "Miejscowości tylko z własnych raportów zasięgu, bez deklaracji zamieszkania.",
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-16 10:49",
+      "ostatni": "2026-12-22 13:54",
+      "dni_aktywnosci": [
+        "2026-12-16",
+        "2026-12-22"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Pomoc i poradniki dla użytkowników: nowy użytkownik z Olsztyna-Jarot nie widzi odpowiedzi"
+      ]
+    },
+    {
+      "nick": "Rigrep 🦆",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [
+        "własny repeater"
+      ],
+      "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
+      "wiadomosci": 5,
+      "pierwszy": "2026-12-22 13:01",
+      "ostatni": "2026-12-22 13:40",
+      "dni_aktywnosci": [
+        "2026-12-22"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-22"
+      ],
+      "tematy": [
+        "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct"
       ]
     }
   ]
