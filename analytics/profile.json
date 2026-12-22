@@ -4914,9 +4914,9 @@
    "repeatery": [],
    "opis": "Nowy użytkownik z Olsztyna-Jarot; 22.12.2026 testował łączność i zgłaszał, że nie widzi odpowiedzi na urządzeniu, choć widzi je przez stronę. Nadaje na Xiao ESP32-S3 z podłączoną antenką 5 dBi, ma ustawione 2-byte.",
    "pewnosc": "Miejscowość i sprzęt z własnych wiadomości.",
-   "wiadomosci": 8,
+   "wiadomosci": 9,
    "pierwszy": "2026-12-22 13:41",
-   "ostatni": "2026-12-22 15:47",
+   "ostatni": "2026-12-22 17:35",
    "dni_aktywnosci": [
     "2026-12-22"
    ],
@@ -4924,7 +4924,8 @@
     "2026-12-22"
    ],
    "tematy": [
-    "Pomoc i poradniki dla użytkowników: nowy użytkownik z Olsztyna-Jarot nie widzi odpowiedzi"
+    "Pomoc i poradniki dla użytkowników: nowy użytkownik z Olsztyna-Jarot nie widzi odpowiedzi",
+    "Święta i przygotowania"
    ]
   },
   {
