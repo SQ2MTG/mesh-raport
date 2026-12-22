@@ -132,8 +132,7 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20",
-    "2026-12-21"
+    "2026-12-20"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
@@ -267,9 +266,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 155,
+   "wiadomosci": 156,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-22 08:54",
+   "ostatni": "2026-12-22 08:57",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -553,7 +552,6 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-21"
@@ -668,6 +666,7 @@
    "pierwszy": "2026-12-12 00:55",
    "ostatni": "2026-12-21 20:11",
    "dni_aktywnosci": [
+    "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
@@ -1021,6 +1020,7 @@
    "pierwszy": "2026-12-12 00:21",
    "ostatni": "2026-12-18 18:18",
    "dni_aktywnosci": [
+    "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
@@ -1111,9 +1111,9 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Zainstalował oprogramowanie jhueberta i aktualizował firmware przez LoRa, z czego był bardzo zadowolony.",
    "pewnosc": null,
-   "wiadomosci": 42,
+   "wiadomosci": 43,
    "pierwszy": "2026-12-14 11:42",
-   "ostatni": "2026-12-22 08:48",
+   "ostatni": "2026-12-22 08:59",
    "dni_aktywnosci": [
     "2026-12-14",
     "2026-12-15",
@@ -1213,10 +1213,11 @@
    ],
    "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka). Wskazywał Nigerię jako najtańszą opcję YouTube Premium.",
    "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
-   "wiadomosci": 38,
+   "wiadomosci": 40,
    "pierwszy": "2026-12-12 00:04",
-   "ostatni": "2026-12-22 08:20",
+   "ostatni": "2026-12-22 09:29",
    "dni_aktywnosci": [
+    "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
@@ -1250,7 +1251,8 @@
     "Lot do Tromsø",
     "Łączność awaryjna i blackout",
     "Życie codzienne, praca i kuchnia",
-    "Sprzęt i oprogramowanie: YouTube Premium po taniości"
+    "Sprzęt i oprogramowanie: YouTube Premium po taniości",
+    "Sprzęt i oprogramowanie"
    ]
   },
   {
@@ -1270,9 +1272,9 @@
    ],
    "opis": "Uczestnik z Pszczółek z ThinkNode M1 i własnym (chwilowo zdjętym) repeaterem. Za domem ma sosnę oświetloną 200 metrami lampek, widoczną z pociągu na trasie Gdynia–Tczew; w domu trwa u niego remont.",
    "pewnosc": "Miejscowość wprost w nicku.",
-   "wiadomosci": 36,
+   "wiadomosci": 37,
    "pierwszy": "2026-12-12 20:04",
-   "ostatni": "2026-12-21 07:51",
+   "ostatni": "2026-12-22 09:35",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1280,7 +1282,8 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
@@ -1485,7 +1488,7 @@
    "pierwszy": "2026-12-13 00:42",
    "ostatni": "2026-12-21 20:20",
    "dni_aktywnosci": [
-    "2026-12-13",
+    "2026-12-12",
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
@@ -1701,9 +1704,9 @@
    "pierwszy": "2026-12-12 00:56",
    "ostatni": "2026-12-22 08:30",
    "dni_aktywnosci": [
+    "2026-12-11",
     "2026-12-12",
     "2026-12-17",
-    "2026-12-18",
     "2026-12-20",
     "2026-12-22"
    ],
@@ -2621,9 +2624,9 @@
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
+    "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21",
     "2026-12-22"
    ],
    "rozpoczete_rozmowy_dni": [
@@ -3338,15 +3341,16 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 10,
+   "wiadomosci": 11,
    "pierwszy": "2026-12-17 08:30",
-   "ostatni": "2026-12-21 10:55",
+   "ostatni": "2026-12-22 09:27",
    "dni_aktywnosci": [
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-18"
@@ -3534,7 +3538,7 @@
    "dni_aktywnosci": [
     "2026-12-16",
     "2026-12-19",
-    "2026-12-21"
+    "2026-12-20"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-21"
@@ -3726,6 +3730,7 @@
    "pierwszy": "2026-12-12 00:08",
    "ostatni": "2026-12-20 23:11",
    "dni_aktywnosci": [
+    "2026-12-11",
     "2026-12-12",
     "2026-12-16",
     "2026-12-20"
@@ -3840,7 +3845,6 @@
    "dni_aktywnosci": [
     "2026-12-14",
     "2026-12-18",
-    "2026-12-19",
     "2026-12-20",
     "2026-12-21"
    ],
@@ -4410,9 +4414,9 @@
    "repeatery": [],
    "opis": "Brak pewnych danych z własnych wiadomości; aktywny na kanale Public, zgłaszał odbiór i żartował o piwku jako symbolu jedności.",
    "pewnosc": "Brak danych",
-   "wiadomosci": 6,
+   "wiadomosci": 7,
    "pierwszy": "2026-12-21 21:17",
-   "ostatni": "2026-12-22 08:56",
+   "ostatni": "2026-12-22 09:53",
    "dni_aktywnosci": [
     "2026-12-21",
     "2026-12-22"
@@ -4776,6 +4780,7 @@
    "pierwszy": "2026-12-13 00:31",
    "ostatni": "2026-12-21 21:36",
    "dni_aktywnosci": [
+    "2026-12-12",
     "2026-12-13",
     "2026-12-15",
     "2026-12-21"
