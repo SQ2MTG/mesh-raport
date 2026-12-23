@@ -690,9 +690,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
       "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-      "wiadomosci": 81,
+      "wiadomosci": 82,
       "pierwszy": "2026-12-13 07:30",
-      "ostatni": "2026-12-23 11:06",
+      "ostatni": "2026-12-23 13:17",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -858,9 +858,9 @@
       ],
       "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem. Testował antenę Fiberglass 40 w repeaterze, po której zasięg względem stockowej mocno mu spadł. Ma córkę; 18.12.2026 przerabiał dla niej garaż na dyskotekę i szukał aplikacji do obsługi lasera.",
       "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
-      "wiadomosci": 58,
+      "wiadomosci": 59,
       "pierwszy": "2026-12-12 13:23",
-      "ostatni": "2026-12-22 20:26",
+      "ostatni": "2026-12-23 13:46",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -872,7 +872,8 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
@@ -920,9 +921,9 @@
       "repeatery": [],
       "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; odbiera w Šarišských Michalian; znak OM0 to Słowacja.",
       "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
-      "wiadomosci": 58,
+      "wiadomosci": 60,
       "pierwszy": "2026-12-12 07:08",
-      "ostatni": "2026-12-23 05:06",
+      "ostatni": "2026-12-23 13:18",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1073,9 +1074,9 @@
       ],
       "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka). Wskazywał Nigerię jako najtańszą opcję YouTube Premium.",
       "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
-      "wiadomosci": 60,
+      "wiadomosci": 61,
       "pierwszy": "2026-12-12 00:04",
-      "ostatni": "2026-12-23 11:08",
+      "ostatni": "2026-12-23 13:27",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1118,7 +1119,8 @@
         "Święta i przygotowania",
         "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia",
         "Anteny: 29-centymetrowa antena z Mikrobot",
-        "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt"
+        "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
+        "Prywatne wiadomości i kontakt: companion, wizytówka i kontakty"
       ]
     },
     {
@@ -2101,24 +2103,28 @@
       "imie": "Paulina",
       "miejscowosc": null,
       "praca": null,
-      "hobby": [],
+      "hobby": [
+        "narty"
+      ],
       "urzadzenia": [],
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": null,
-      "wiadomosci": 24,
+      "wiadomosci": 25,
       "pierwszy": "2026-12-15 16:25",
-      "ostatni": "2026-12-18 20:23",
+      "ostatni": "2026-12-23 13:53",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-23"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-23"
       ],
       "tematy": [
         "Ustawienia 2-byte / ścieżki późnym wieczorem",
@@ -2126,7 +2132,8 @@
         "Wysyłanie i ponawianie wiadomości: 1B a 2B",
         "Pogoda i śnieg",
         "Rozrywka, żarty i linki",
-        "Życie codzienne, praca i kuchnia"
+        "Życie codzienne, praca i kuchnia",
+        "Pogoda i śnieg: powrót z nart"
       ]
     },
     {
@@ -4363,17 +4370,20 @@
       ],
       "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 7,
+      "wiadomosci": 10,
       "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2026-12-22 19:32",
+      "ostatni": "2026-12-23 13:29",
       "dni_aktywnosci": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "rozpoczete_rozmowy_dni": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "tematy": [
-        "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct"
+        "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct",
+        "Prywatne wiadomości i kontakt: companion, wizytówka i kontakty"
       ]
     },
     {
@@ -4421,9 +4431,9 @@
         "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
         "Święta i przygotowania: tania choinka w Krakowie"
       ],
-      "wiadomosci": 7,
+      "wiadomosci": 8,
       "pierwszy": "2026-12-22 20:35",
-      "ostatni": "2026-12-23 08:10",
+      "ostatni": "2026-12-23 13:20",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23"
