@@ -356,12 +356,16 @@
         {
           "date": "2026-12-22",
           "count": 6
+        },
+        {
+          "date": "2026-12-23",
+          "count": 1
         }
       ],
-      "total": 24,
-      "days": 11,
+      "total": 25,
+      "days": 12,
       "first": "2026-12-12",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     {
       "name": "Raport mesh-raport i publikacja rozmów",
@@ -722,12 +726,16 @@
         {
           "date": "2026-12-20",
           "count": 1
+        },
+        {
+          "date": "2026-12-23",
+          "count": 1
         }
       ],
-      "total": 4,
-      "days": 4,
+      "total": 5,
+      "days": 5,
       "first": "2026-12-12",
-      "last": "2026-12-20"
+      "last": "2026-12-23"
     },
     {
       "name": "Home Assistant",
