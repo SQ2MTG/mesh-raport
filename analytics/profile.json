@@ -5447,13 +5447,14 @@
       "repeatery": [],
       "opis": "brak danych",
       "pewnosc": null,
-      "wiadomosci": 4,
+      "wiadomosci": 5,
       "pierwszy": "2026-12-18 06:50",
-      "ostatni": "2026-12-20 06:39",
+      "ostatni": "2026-12-23 01:25",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-23"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-18",
