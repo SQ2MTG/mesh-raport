@@ -256,7 +256,7 @@
     },
     {
       "nick": "👾MeshCorian👾",
-      "imie": null,
+      "imie": "Dominik",
       "miejscowosc": {
         "wartosc": "Nowy Sącz",
         "zrodlo": "wiadomosci"
@@ -272,11 +272,11 @@
         "kamera solarna na działce"
       ],
       "repeatery": [],
-      "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci.",
+      "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci. Ma na imię Dominik; do pracy dojeżdża małym elektrykiem na 14-calowych kołach, także w deszczu.",
       "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-      "wiadomosci": 166,
+      "wiadomosci": 172,
       "pierwszy": "2026-12-12 07:33",
-      "ostatni": "2026-12-22 22:24",
+      "ostatni": "2026-12-23 06:52",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
@@ -287,7 +287,8 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -343,7 +344,8 @@
         "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik",
         "Pogoda i śnieg: deszcz zamiast śniegu, rower i ruch",
         "Sprzęt i oprogramowanie: aktualizacje OTA i repeatery",
-        "Sprzęt i oprogramowanie: jhuebert i firmware przez LoRa"
+        "Sprzęt i oprogramowanie: jhuebert i firmware przez LoRa",
+        "Życie codzienne, praca i kuchnia: praca, imię i dojazd w deszczu"
       ]
     },
     {
@@ -443,9 +445,9 @@
       "repeatery": [],
       "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
       "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-      "wiadomosci": 98,
+      "wiadomosci": 101,
       "pierwszy": "2026-12-12 06:12",
-      "ostatni": "2026-12-23 05:54",
+      "ostatni": "2026-12-23 06:11",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -461,7 +463,8 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "tematy": [
         "Najaktywniejsi",
@@ -482,7 +485,8 @@
         "Sprzęt i oprogramowanie: filmy o MeshCore i strona flashowania .uk a .io",
         "Testy zasięgu: poranny test spod Gorlic",
         "Pogoda i śnieg: deszcz zamiast śniegu, rower i ruch",
-        "Sprzęt i oprogramowanie: aktualizacje OTA i repeatery"
+        "Sprzęt i oprogramowanie: aktualizacje OTA i repeatery",
+        "Życie codzienne, praca i kuchnia: praca, imię i dojazd w deszczu"
       ]
     },
     {
@@ -625,9 +629,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
       "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-      "wiadomosci": 77,
+      "wiadomosci": 79,
       "pierwszy": "2026-12-13 07:30",
-      "ostatni": "2026-12-22 19:19",
+      "ostatni": "2026-12-23 06:52",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -638,7 +642,8 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-16",
@@ -728,9 +733,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
       "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-      "wiadomosci": 66,
+      "wiadomosci": 67,
       "pierwszy": "2026-12-12 07:11",
-      "ostatni": "2026-12-22 22:52",
+      "ostatni": "2026-12-23 06:54",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -740,7 +745,8 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13",
@@ -1041,9 +1047,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Zainstalował oprogramowanie jhueberta i aktualizował firmware przez LoRa, z czego był bardzo zadowolony.",
       "pewnosc": null,
-      "wiadomosci": 47,
+      "wiadomosci": 48,
       "pierwszy": "2026-12-14 11:42",
-      "ostatni": "2026-12-22 21:32",
+      "ostatni": "2026-12-23 06:45",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
@@ -1052,7 +1058,8 @@
         "2026-12-18",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-14",
@@ -1076,7 +1083,8 @@
         "Testy zasięgu",
         "Rozrywka, żarty i linki: link do kanału radiomesh.pl",
         "Rozrywka, żarty i linki: najdłuższa noc przed wigilią",
-        "Sprzęt i oprogramowanie: jhuebert i firmware przez LoRa"
+        "Sprzęt i oprogramowanie: jhuebert i firmware przez LoRa",
+        "Życie codzienne, praca i kuchnia: praca, imię i dojazd w deszczu"
       ]
     },
     {
@@ -1160,16 +1168,17 @@
       ],
       "opis": "Operator repeatera HEL_RPT na Helu i Bajkowe_NW; miejscowość z prefiksu GDA w nicku.",
       "pewnosc": "Miejscowość tylko z nicku; często pisze o Pruszczu Gdańskim, gdzie ustawiał sprzęt.",
-      "wiadomosci": 45,
+      "wiadomosci": 46,
       "pierwszy": "2026-12-12 00:21",
-      "ostatni": "2026-12-18 18:18",
+      "ostatni": "2026-12-23 06:31",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-23"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13",
@@ -1206,9 +1215,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
-      "wiadomosci": 45,
+      "wiadomosci": 47,
       "pierwszy": "2026-12-12 08:08",
-      "ostatni": "2026-12-22 06:25",
+      "ostatni": "2026-12-23 06:08",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1220,7 +1229,8 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
@@ -1480,9 +1490,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Gdańska (GDN w nicku).",
       "pewnosc": "Miejscowość tylko z nicku.",
-      "wiadomosci": 35,
+      "wiadomosci": 38,
       "pierwszy": "2026-12-12 05:12",
-      "ostatni": "2026-12-21 18:00",
+      "ostatni": "2026-12-23 06:09",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1492,7 +1502,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13",
@@ -1596,9 +1607,9 @@
       "repeatery": [],
       "opis": "Daniel z Moszczenicy.",
       "pewnosc": "Imię i miejscowość wprost w nicku.",
-      "wiadomosci": 35,
+      "wiadomosci": 36,
       "pierwszy": "2026-12-13 19:05",
-      "ostatni": "2026-12-23 05:38",
+      "ostatni": "2026-12-23 06:51",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
