@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-23T15:57:04.782209+01:00",
  "range": "2026-12-12 – 2026-12-23",
  "profiles": [
   {
@@ -690,9 +690,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
    "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-   "wiadomosci": 83,
+   "wiadomosci": 84,
    "pierwszy": "2026-12-13 07:30",
-   "ostatni": "2026-12-23 14:26",
+   "ostatni": "2026-12-23 15:50",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -747,9 +747,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
    "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-   "wiadomosci": 71,
+   "wiadomosci": 72,
    "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2026-12-23 12:06",
+   "ostatni": "2026-12-23 15:28",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -3453,9 +3453,9 @@
    "repeatery": [],
    "opis": "Nowy uczestnik kanału; wysyłał testy zasięgu i został skierowany na kanały #test i #bot.",
    "pewnosc": "Nowy na kanale według własnej wiadomości; brak danych o miejscowości.",
-   "wiadomosci": 13,
+   "wiadomosci": 14,
    "pierwszy": "2026-12-19 22:48",
-   "ostatni": "2026-12-23 14:39",
+   "ostatni": "2026-12-23 15:13",
    "dni_aktywnosci": [
     "2026-12-19",
     "2026-12-20",
