@@ -747,9 +747,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
       "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-      "wiadomosci": 70,
+      "wiadomosci": 71,
       "pierwszy": "2026-12-12 07:11",
-      "ostatni": "2026-12-23 07:46",
+      "ostatni": "2026-12-23 12:06",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1420,9 +1420,9 @@
       "repeatery": [],
       "opis": "Użytkownik kanału Public; imię i miejscowość wynikają z nicku.",
       "pewnosc": "Imię i miejscowość wg nicku.",
-      "wiadomosci": 45,
+      "wiadomosci": 46,
       "pierwszy": "2026-12-20 08:54",
-      "ostatni": "2026-12-23 11:21",
+      "ostatni": "2026-12-23 12:07",
       "dni_aktywnosci": [
         "2026-12-20",
         "2026-12-21",
@@ -2400,9 +2400,9 @@
       ],
       "opis": "Wystawił testowy repeater we Władysławowie, a 17 grudnia 2026 przeniósł go do wyższej lokalizacji i pytał o jego widoczność oraz ustawienie filtra NF przy dookólnej antenie 8 dBi.",
       "pewnosc": "Lokalizacja repeatera nie oznacza zamieszkania we Władysławowie.",
-      "wiadomosci": 19,
+      "wiadomosci": 20,
       "pierwszy": "2026-12-15 07:48",
-      "ostatni": "2026-12-23 07:40",
+      "ostatni": "2026-12-23 12:30",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-17",
@@ -3074,9 +3074,9 @@
       "repeatery": [],
       "opis": "Damian oznaczony prefiksem GKW (Kwidzyn); pozdrawiał po nocnej zmianie w pracy.",
       "pewnosc": "Praca na nocnych zmianach wynika z wiadomości, ale zawód/miejsce pracy nie podane — praca=null.",
-      "wiadomosci": 12,
+      "wiadomosci": 14,
       "pierwszy": "2026-12-14 13:43",
-      "ostatni": "2026-12-22 12:37",
+      "ostatni": "2026-12-23 12:33",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
@@ -3084,13 +3084,17 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
-      "rozpoczete_rozmowy_dni": [],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-23"
+      ],
       "tematy": [
         "Testy zasięgu po 13:00",
         "Testy zasięgu popołudniowe i wieczorne",
-        "Testy zasięgu po 13"
+        "Testy zasięgu po 13",
+        "Życie codzienne, praca i kuchnia: direct i powrót do domu"
       ]
     },
     {
@@ -3742,9 +3746,9 @@
         "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia",
         "Życie codzienne, praca i kuchnia: praca przed świętami i godziny marketów"
       ],
-      "wiadomosci": 10,
+      "wiadomosci": 11,
       "pierwszy": "2026-12-22 19:57",
-      "ostatni": "2026-12-23 07:49",
+      "ostatni": "2026-12-23 12:21",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23"
@@ -5978,6 +5982,56 @@
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": []
+    },
+    {
+      "nick": "Karol_SO2KAZ",
+      "imie": "Karol",
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [
+        "łączności PMR"
+      ],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "19.12.2026 pytał, czy ktoś w Gdańsku byłby chętny na łączności przez PMR.",
+      "pewnosc": "Imię wg nicku; pytanie o Gdańsk nie oznacza zamieszkania tam.",
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-18 15:01",
+      "ostatni": "2026-12-23 12:20",
+      "dni_aktywnosci": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-23"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": []
+    },
+    {
+      "nick": "GKW _Andrzej",
+      "imie": "Andrzej",
+      "miejscowosc": {
+        "wartosc": "Kwidzyn",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Andrzej oznaczony prefiksem GKW (Kwidzyn); 23.12.2026 napisał, że po nadawaniu po direct jest już w domu.",
+      "pewnosc": "Imię i miejscowość wg nicku.",
+      "wiadomosci": 6,
+      "pierwszy": "2026-12-16 17:46",
+      "ostatni": "2026-12-23 12:44",
+      "dni_aktywnosci": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Życie codzienne, praca i kuchnia: direct i powrót do domu"
+      ]
     }
   ]
 }
