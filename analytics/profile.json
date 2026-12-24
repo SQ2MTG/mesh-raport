@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T00:00:00+01:00",
-  "range": "2026-12-12 – 2026-12-23",
+  "generated": "2026-12-24T01:00:00+01:00",
+  "range": "2026-12-12 – 2026-12-24",
   "profiles": [
     {
       "nick": "RED-01 SOLAR-YAGI",
@@ -520,6 +520,76 @@
       ]
     },
     {
+      "nick": "SVT",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
+      "wiadomosci": 96,
+      "pierwszy": "2026-12-12 18:56",
+      "ostatni": "2026-12-24 00:42",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21"
+      ],
+      "tematy": [
+        "Najaktywniejsi",
+        "Regiony MeshCore: repeatery DwightSchrute",
+        "Sprzęt i oprogramowanie: Bluetooth, analyzer i GAT",
+        "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
+        "Testy zasięgu nocne i poranne",
+        "Testy zasięgu popołudniowe i wieczorne",
+        "Testy zasięgu wieczorne i nocne",
+        "Ustawienia 2-byte / ścieżki po południu",
+        "Ustawienia 2-byte / ścieżki późnym wieczorem",
+        "Wysyłanie i ponawianie wiadomości: 1B a 2B",
+        "Zasilanie solarne i akumulatory",
+        "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
+        "Boty, adverty i moderacja: obciążenie sieci",
+        "Życie codzienne, praca i kuchnia: poranny start pracy",
+        "Testy zasięgu",
+        "Boty, adverty i moderacja",
+        "Lokalne węzły i repeatery",
+        "Ustawienia 2-byte / ścieżki",
+        "Rozrywka, żarty i linki",
+        "Lot do Tromsø",
+        "Regiony MeshCore",
+        "Sprzęt i oprogramowanie",
+        "Testy zasięgu i ustawienia 2-byte",
+        "Testy zasięgu i zasady testowania",
+        "Ustawienia 2-byte i pomoc",
+        "Wysyłanie i ponawianie wiadomości",
+        "Życie codzienne, praca i kuchnia",
+        "Ustawienia 2-byte / ścieżki: pytanie o 1B zamiast 2B",
+        "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Lokalne węzły i repeatery: nowe RPT po świętach",
+        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro i 1B zamiast 2B"
+      ]
+    },
+    {
       "nick": "CG_medzik",
       "imie": null,
       "miejscowosc": {
@@ -632,72 +702,6 @@
         "Życie codzienne, praca i kuchnia: praca przed świętami i godziny marketów",
         "Życie codzienne, praca i kuchnia: kto jeszcze nie śpi",
         "Życie codzienne, praca i kuchnia: koniec pracy i wolne święta"
-      ]
-    },
-    {
-      "nick": "SVT",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-      "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-      "wiadomosci": 87,
-      "pierwszy": "2026-12-12 18:56",
-      "ostatni": "2026-12-23 21:37",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-21"
-      ],
-      "tematy": [
-        "Najaktywniejsi",
-        "Regiony MeshCore: repeatery DwightSchrute",
-        "Sprzęt i oprogramowanie: Bluetooth, analyzer i GAT",
-        "Sprzęt i oprogramowanie: L1, baterie i aplikacja",
-        "Testy zasięgu nocne i poranne",
-        "Testy zasięgu popołudniowe i wieczorne",
-        "Testy zasięgu wieczorne i nocne",
-        "Ustawienia 2-byte / ścieżki po południu",
-        "Ustawienia 2-byte / ścieżki późnym wieczorem",
-        "Wysyłanie i ponawianie wiadomości: 1B a 2B",
-        "Zasilanie solarne i akumulatory",
-        "Ustawienia 2-byte / ścieżki: regiony i testy wieczorem",
-        "Boty, adverty i moderacja: obciążenie sieci",
-        "Życie codzienne, praca i kuchnia: poranny start pracy",
-        "Testy zasięgu",
-        "Boty, adverty i moderacja",
-        "Lokalne węzły i repeatery",
-        "Ustawienia 2-byte / ścieżki",
-        "Rozrywka, żarty i linki",
-        "Lot do Tromsø",
-        "Regiony MeshCore",
-        "Sprzęt i oprogramowanie",
-        "Testy zasięgu i ustawienia 2-byte",
-        "Testy zasięgu i zasady testowania",
-        "Ustawienia 2-byte i pomoc",
-        "Wysyłanie i ponawianie wiadomości",
-        "Życie codzienne, praca i kuchnia",
-        "Ustawienia 2-byte / ścieżki: pytanie o 1B zamiast 2B",
-        "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia"
       ]
     },
     {
@@ -1161,6 +1165,59 @@
       ]
     },
     {
+      "nick": "C2H50H",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Puck",
+        "zrodlo": "wiadomosci"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik z Pucka; companionem bezpośrednio widzi repeater na Helu.",
+      "pewnosc": "Puck z własnej deklaracji (ja z pucka).",
+      "wiadomosci": 53,
+      "pierwszy": "2026-12-14 18:35",
+      "ostatni": "2026-12-24 00:40",
+      "dni_aktywnosci": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-23"
+      ],
+      "tematy": [
+        "Lokalne węzły i repeatery: Władysławowo",
+        "Loty i łączność z samolotu: LO492 i zorza",
+        "Najaktywniejsi",
+        "Repeater na Helu",
+        "Repeater na Helu: trasa via Hel",
+        "Repeatery — lokalizacje i zgody: węzeł Biała",
+        "Lokalne węzły i repeatery",
+        "Lokalne węzły i repeatery przed północą",
+        "Lokalne węzły, repeatery i ustawienia 2-byte",
+        "Loty i łączność z samolotu",
+        "Raport mesh-raport i publikacja rozmów",
+        "Repeatery — lokalizacje i zgody",
+        "Testy zasięgu: pierwszy test z Gdańska-Morena",
+        "Życie codzienne, praca i kuchnia: kto jeszcze nie śpi",
+        "Rozrywka, żarty i linki: wieczorne żarty filmowe",
+        "Lokalne węzły i repeatery: nowy repeater w Rumi",
+        "Pogoda i śnieg: brak śniegu i ciepło przed Wigilią",
+        "Lokalne węzły i repeatery: repeatery w Rumi i węzeł w Norwegii",
+        "Święta i przygotowania: kuchnia i pierwsza gwiazdka",
+        "Testy zasięgu",
+        "Święta i przygotowania: życzenia"
+      ]
+    },
+    {
       "nick": "CGR_Witek🇵🇱",
       "imie": "Witek",
       "miejscowosc": {
@@ -1205,56 +1262,6 @@
         "Życie codzienne, praca i kuchnia: praca przed świętami i godziny marketów",
         "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach",
         "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia"
-      ]
-    },
-    {
-      "nick": "C2H50H",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Puck",
-        "zrodlo": "wiadomosci"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik z Pucka; companionem bezpośrednio widzi repeater na Helu.",
-      "pewnosc": "Puck z własnej deklaracji (ja z pucka).",
-      "wiadomosci": 51,
-      "pierwszy": "2026-12-14 18:35",
-      "ostatni": "2026-12-23 22:25",
-      "dni_aktywnosci": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-17",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-23"
-      ],
-      "tematy": [
-        "Lokalne węzły i repeatery: Władysławowo",
-        "Loty i łączność z samolotu: LO492 i zorza",
-        "Najaktywniejsi",
-        "Repeater na Helu",
-        "Repeater na Helu: trasa via Hel",
-        "Repeatery — lokalizacje i zgody: węzeł Biała",
-        "Lokalne węzły i repeatery",
-        "Lokalne węzły i repeatery przed północą",
-        "Lokalne węzły, repeatery i ustawienia 2-byte",
-        "Loty i łączność z samolotu",
-        "Raport mesh-raport i publikacja rozmów",
-        "Repeatery — lokalizacje i zgody",
-        "Testy zasięgu: pierwszy test z Gdańska-Morena",
-        "Życie codzienne, praca i kuchnia: kto jeszcze nie śpi",
-        "Rozrywka, żarty i linki: wieczorne żarty filmowe",
-        "Lokalne węzły i repeatery: nowy repeater w Rumi",
-        "Pogoda i śnieg: brak śniegu i ciepło przed Wigilią",
-        "Lokalne węzły i repeatery: repeatery w Rumi i węzeł w Norwegii",
-        "Święta i przygotowania: kuchnia i pierwsza gwiazdka"
       ]
     },
     {
@@ -2033,18 +2040,20 @@
       "repeatery": [],
       "opis": "Uczestnik promujący regiony MeshCore i stronę diver.net.pl; prefiks CCH w nicku wskazuje powiat chełmiński.",
       "pewnosc": "Miejscowość tylko z prefiksu CCH w nicku.",
-      "wiadomosci": 30,
+      "wiadomosci": 31,
       "pierwszy": "2026-12-12 00:56",
-      "ostatni": "2026-12-22 08:30",
+      "ostatni": "2026-12-24 00:39",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-17",
         "2026-12-18",
         "2026-12-20",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-24"
       ],
       "rozpoczete_rozmowy_dni": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-24"
       ],
       "tematy": [
         "Najaktywniejsi",
@@ -2052,7 +2061,8 @@
         "Repeatery — lokalizacje i zgody",
         "Rozrywka, żarty i linki",
         "Wycieki danych i prywatność online",
-        "Pogoda i śnieg: długa „zima nuklearna”"
+        "Pogoda i śnieg: długa „zima nuklearna”",
+        "Święta i przygotowania: życzenia"
       ]
     },
     {
@@ -3907,6 +3917,37 @@
       ]
     },
     {
+      "nick": "MR-Rze🛩",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; potwierdził odbiór 10 h w Rzeszowie i odpowiadał PL-VKNT żartobliwymi wersami piosenek.",
+      "pewnosc": "Brak pewnych danych o imieniu, miejscowości zamieszkania, pracy, hobby i urządzeniach z własnych wiadomości użytkownika.",
+      "wiadomosci": 10,
+      "pierwszy": "2026-12-14 01:29",
+      "ostatni": "2026-12-24 00:12",
+      "dni_aktywnosci": [
+        "2026-12-14",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-24"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Testy zasięgu",
+        "Rozrywka, żarty i linki",
+        "Pomoc i poradniki dla użytkowników: Jozef ze Słowacji i nauka tematu",
+        "Boty, adverty i moderacja: czy Kondziu1 to bot",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie"
+      ]
+    },
+    {
       "nick": "Luk_GD_T-Echo 🇵🇱",
       "imie": null,
       "miejscowosc": {
@@ -4020,35 +4061,6 @@
       ],
       "tematy": [
         "Sprzęt i oprogramowanie"
-      ]
-    },
-    {
-      "nick": "MR-Rze🛩",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik kanału; potwierdził odbiór 10 h w Rzeszowie i odpowiadał PL-VKNT żartobliwymi wersami piosenek.",
-      "pewnosc": "Brak pewnych danych o imieniu, miejscowości zamieszkania, pracy, hobby i urządzeniach z własnych wiadomości użytkownika.",
-      "wiadomosci": 9,
-      "pierwszy": "2026-12-14 01:29",
-      "ostatni": "2026-12-22 10:06",
-      "dni_aktywnosci": [
-        "2026-12-14",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Testy zasięgu",
-        "Rozrywka, żarty i linki",
-        "Pomoc i poradniki dla użytkowników: Jozef ze Słowacji i nauka tematu",
-        "Boty, adverty i moderacja: czy Kondziu1 to bot"
       ]
     },
     {
@@ -6149,6 +6161,30 @@
       "tematy": [
         "Święta i przygotowania: życzenia i zwalona choinka",
         "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia"
+      ]
+    },
+    {
+      "nick": "Zdrovo Ibn Yentea🐞",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": "Brak pewnych danych z własnych wiadomości; żartobliwe deklaracje o pochodzeniu i gościnnych występach z Warszawy pominięto jako niepewne.",
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-23 22:20",
+      "ostatni": "2026-12-24 00:14",
+      "dni_aktywnosci": [
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-24"
+      ],
+      "tematy": [
+        "Rozrywka, żarty i linki: znaczenie słowa zdrovo"
       ]
     }
   ]
