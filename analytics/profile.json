@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T07:00:00+01:00",
+  "generated": "2026-12-24T08:00:00+01:00",
   "range": "2026-12-12 – 2026-12-24",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 345,
+      "wiadomosci": 346,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-23 22:55",
+      "ostatni": "2026-12-24 07:02",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -36,7 +36,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -474,9 +475,9 @@
       "repeatery": [],
       "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
       "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-      "wiadomosci": 104,
+      "wiadomosci": 105,
       "pierwszy": "2026-12-12 06:12",
-      "ostatni": "2026-12-23 07:46",
+      "ostatni": "2026-12-24 07:13",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -484,7 +485,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -529,9 +531,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-      "wiadomosci": 99,
+      "wiadomosci": 101,
       "pierwszy": "2026-12-12 18:56",
-      "ostatni": "2026-12-24 06:35",
+      "ostatni": "2026-12-24 07:48",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -552,7 +554,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-24"
       ],
       "tematy": [
         "Najaktywniejsi",
@@ -586,7 +589,8 @@
         "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
         "Życie codzienne, praca i kuchnia: nocne czuwanie",
         "Lokalne węzły i repeatery: nowe RPT po świętach",
-        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro i 1B zamiast 2B"
+        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro i 1B zamiast 2B",
+        "Życie codzienne, praca i kuchnia: kawa i garaż"
       ]
     },
     {
@@ -717,9 +721,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
       "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-      "wiadomosci": 88,
+      "wiadomosci": 89,
       "pierwszy": "2026-12-13 07:30",
-      "ostatni": "2026-12-24 06:37",
+      "ostatni": "2026-12-24 07:51",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -760,7 +764,8 @@
         "Ustawienia 2-byte / ścieżki: nowy Kuba-9AD8B59A, tajny klucz i kanały testowe",
         "Boty, adverty i moderacja: obawa o bana za bota",
         "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
-        "Święta i przygotowania: przedświąteczny ruch i porządki"
+        "Święta i przygotowania: przedświąteczny ruch i porządki",
+        "Życie codzienne, praca i kuchnia: kawa i garaż"
       ]
     },
     {
@@ -1369,6 +1374,50 @@
       ]
     },
     {
+      "nick": "White_Wolf_GDN",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Gdańsk",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik z Gdańska (GDN w nicku).",
+      "pewnosc": "Miejscowość tylko z nicku.",
+      "wiadomosci": 47,
+      "pierwszy": "2026-12-12 05:12",
+      "ostatni": "2026-12-24 07:19",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-13",
+        "2026-12-21"
+      ],
+      "tematy": [
+        "Pogoda i śnieg",
+        "Łączność awaryjna i blackout",
+        "Lot do Tromsø",
+        "Testy zasięgu",
+        "Życie codzienne, praca i kuchnia",
+        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
+        "Rozrywka, żarty i linki: zdjęcie i kaszalot",
+        "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt"
+      ]
+    },
+    {
       "nick": "ArchEnemy_GDA",
       "imie": null,
       "miejscowosc": {
@@ -1459,50 +1508,6 @@
         "Pogoda i śnieg: kolorowiej zamiast szarugi",
         "Rozrywka, żarty i linki: żarty o ORMO i ZOMO",
         "Rozrywka, żarty i linki: żarty i magazyn energii",
-        "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt"
-      ]
-    },
-    {
-      "nick": "White_Wolf_GDN",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Gdańsk",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik z Gdańska (GDN w nicku).",
-      "pewnosc": "Miejscowość tylko z nicku.",
-      "wiadomosci": 44,
-      "pierwszy": "2026-12-12 05:12",
-      "ostatni": "2026-12-24 04:25",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-23",
-        "2026-12-24"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-13",
-        "2026-12-21"
-      ],
-      "tematy": [
-        "Pogoda i śnieg",
-        "Łączność awaryjna i blackout",
-        "Lot do Tromsø",
-        "Testy zasięgu",
-        "Życie codzienne, praca i kuchnia",
-        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
-        "Rozrywka, żarty i linki: zdjęcie i kaszalot",
         "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt"
       ]
     },
@@ -1828,6 +1833,48 @@
       ]
     },
     {
+      "nick": "👉Jekamon👈",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [
+        "radiosondy / balony meteorologiczne"
+      ],
+      "urzadzenia": [
+        "HackRF z programem ONAIR"
+      ],
+      "repeatery": [],
+      "opis": "Uczestnik raportujący odbiór z Łysuli i zasięg do Krosna.",
+      "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
+      "wiadomosci": 35,
+      "pierwszy": "2026-12-17 04:17",
+      "ostatni": "2026-12-24 05:36",
+      "dni_aktywnosci": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "tematy": [
+        "Testy zasięgu",
+        "Pogoda i śnieg",
+        "Propagacja i anomalie sieci",
+        "Testy zasięgu i pogoda",
+        "Testy zasięgu i sprzęt",
+        "Pogoda i śnieg: ciepły i wietrzny niedzielny poranek, mgła w GDA i u EPOK🇵🇱 oraz słońce u Jenot",
+        "Propagacja i anomalie sieci: trasy przez Liwocz i Łysulę, regiony i tryb oszczędzania energii",
+        "Rozrywka, żarty i linki: radiosondy z Popradu i Tarnowa, ONAIR i anteny"
+      ]
+    },
+    {
       "nick": "MichaelC7",
       "imie": "Michael",
       "miejscowosc": {
@@ -1882,48 +1929,6 @@
         "Anteny",
         "Lot do Tromsø",
         "Testy zasięgu"
-      ]
-    },
-    {
-      "nick": "👉Jekamon👈",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [
-        "radiosondy / balony meteorologiczne"
-      ],
-      "urzadzenia": [
-        "HackRF z programem ONAIR"
-      ],
-      "repeatery": [],
-      "opis": "Uczestnik raportujący odbiór z Łysuli i zasięg do Krosna.",
-      "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-      "wiadomosci": 35,
-      "pierwszy": "2026-12-17 04:17",
-      "ostatni": "2026-12-24 05:36",
-      "dni_aktywnosci": [
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-17",
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "tematy": [
-        "Testy zasięgu",
-        "Pogoda i śnieg",
-        "Propagacja i anomalie sieci",
-        "Testy zasięgu i pogoda",
-        "Testy zasięgu i sprzęt",
-        "Pogoda i śnieg: ciepły i wietrzny niedzielny poranek, mgła w GDA i u EPOK🇵🇱 oraz słońce u Jenot",
-        "Propagacja i anomalie sieci: trasy przez Liwocz i Łysulę, regiony i tryb oszczędzania energii",
-        "Rozrywka, żarty i linki: radiosondy z Popradu i Tarnowa, ONAIR i anteny"
       ]
     },
     {
@@ -2200,6 +2205,51 @@
       ]
     },
     {
+      "nick": "GA_RUSTI_⚓",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Gdynia",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [
+        "wędzenie wędlin"
+      ],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik z Gdyni (prefiks GA w nicku); przed świętami wędzi wędliny we własnej wędzarni.",
+      "pewnosc": "Miejscowość tylko z prefiksu GA w nicku.",
+      "wiadomosci": 27,
+      "pierwszy": "2026-12-12 22:53",
+      "ostatni": "2026-12-24 07:40",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-13",
+        "2026-12-15",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "tematy": [
+        "Pogoda i śnieg: lód i droga do pracy",
+        "Propagacja i anomalie sieci",
+        "Ustawienia 2-byte / ścieżki rano",
+        "Święta i przygotowania",
+        "Pogoda i śnieg",
+        "Święta i przygotowania: kuchnia i pierwsza gwiazdka",
+        "Święta i przygotowania: życzenia"
+      ]
+    },
+    {
       "nick": "Ravek-GKS🏍️",
       "imie": null,
       "miejscowosc": {
@@ -2280,49 +2330,6 @@
         "Testy zasięgu: echo test i osiem hopów do Sącza",
         "Testy zasięgu",
         "Regiony MeshCore: regiony na Public i kanał #polska"
-      ]
-    },
-    {
-      "nick": "GA_RUSTI_⚓",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Gdynia",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [
-        "wędzenie wędlin"
-      ],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik z Gdyni (prefiks GA w nicku); przed świętami wędzi wędliny we własnej wędzarni.",
-      "pewnosc": "Miejscowość tylko z prefiksu GA w nicku.",
-      "wiadomosci": 26,
-      "pierwszy": "2026-12-12 22:53",
-      "ostatni": "2026-12-23 22:32",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-13",
-        "2026-12-15",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "tematy": [
-        "Pogoda i śnieg: lód i droga do pracy",
-        "Propagacja i anomalie sieci",
-        "Ustawienia 2-byte / ścieżki rano",
-        "Święta i przygotowania",
-        "Pogoda i śnieg",
-        "Święta i przygotowania: kuchnia i pierwsza gwiazdka"
       ]
     },
     {
@@ -4354,6 +4361,38 @@
       ]
     },
     {
+      "nick": "PL-RZ--MORGOWA🇵🇱",
+      "imie": null,
+      "miejscowosc": "Rzeszów",
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Nadawca z Rzeszowa; pisał o śniegu w Rzeszowie i nadawał test z Rzeszowa.",
+      "pewnosc": "Miejscowość z własnych wiadomości (śnieg i test w Rzeszowie).",
+      "wiadomosci": 8,
+      "pierwszy": "2026-12-12 09:26",
+      "ostatni": "2026-12-24 03:23",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-17"
+      ],
+      "tematy": [
+        "Testy zasięgu",
+        "Testy zasięgu i sprzęt",
+        "Święta i przygotowania: życzenia i zwalona choinka"
+      ]
+    },
+    {
       "nick": "SP5UGX-Stanley handy",
       "imie": "Stanley",
       "miejscowosc": {
@@ -4538,38 +4577,6 @@
       "ostatni": "2026-12-22 20:34",
       "dni_aktywnosci": [
         "2026-12-22"
-      ]
-    },
-    {
-      "nick": "PL-RZ--MORGOWA🇵🇱",
-      "imie": null,
-      "miejscowosc": "Rzeszów",
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Nadawca z Rzeszowa; pisał o śniegu w Rzeszowie i nadawał test z Rzeszowa.",
-      "pewnosc": "Miejscowość z własnych wiadomości (śnieg i test w Rzeszowie).",
-      "wiadomosci": 8,
-      "pierwszy": "2026-12-12 09:26",
-      "ostatni": "2026-12-24 03:23",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-14",
-        "2026-12-17",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-17"
-      ],
-      "tematy": [
-        "Testy zasięgu",
-        "Testy zasięgu i sprzęt",
-        "Święta i przygotowania: życzenia i zwalona choinka"
       ]
     },
     {
@@ -5414,6 +5421,32 @@
       ]
     },
     {
+      "nick": "Jas_Malpa",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [
+        "Wio Tracker L2 Pro (Seeed Studio)"
+      ],
+      "repeatery": [],
+      "opis": "Testuje Wio Tracker L2 Pro Seeed Studio i dopiero wchodzi w temat ustawień 1B/2B; po radzie zmienił ustawienie na 2 bajty.",
+      "pewnosc": "Brak pewnych danych o imieniu i miejscowości.",
+      "wiadomosci": 5,
+      "pierwszy": "2026-12-24 00:36",
+      "ostatni": "2026-12-24 07:01",
+      "dni_aktywnosci": [
+        "2026-12-24"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-24"
+      ],
+      "tematy": [
+        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro i 1B zamiast 2B",
+        "Ustawienia 2-byte / ścieżki"
+      ]
+    },
+    {
       "nick": "Gc",
       "imie": null,
       "miejscowosc": null,
@@ -6196,30 +6229,26 @@
       ]
     },
     {
-      "nick": "Jas_Malpa",
+      "nick": "⚡Elpanczo M1⚡",
       "imie": null,
       "miejscowosc": null,
       "praca": null,
       "hobby": [],
-      "urzadzenia": [
-        "Wio Tracker L2 Pro (Seeed Studio)"
-      ],
+      "urzadzenia": [],
       "repeatery": [],
-      "opis": "Testuje Wio Tracker L2 Pro Seeed Studio i dopiero wchodzi w temat ustawień 1B/2B; po radzie zmienił ustawienie na 2 bajty.",
-      "pewnosc": "Brak pewnych danych o imieniu i miejscowości.",
+      "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": null,
       "wiadomosci": 4,
-      "pierwszy": "2026-12-24 00:36",
-      "ostatni": "2026-12-24 06:34",
+      "pierwszy": "2026-12-15 05:29",
+      "ostatni": "2026-12-24 06:59",
       "dni_aktywnosci": [
+        "2026-12-15",
+        "2026-12-21",
+        "2026-12-22",
         "2026-12-24"
       ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-24"
-      ],
-      "tematy": [
-        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro i 1B zamiast 2B",
-        "Ustawienia 2-byte / ścieżki"
-      ]
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": []
     }
   ]
 }
