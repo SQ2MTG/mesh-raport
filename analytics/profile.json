@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T18:57:00+01:00",
+  "generated": "2026-12-24T19:57:00+01:00",
   "range": "2026-12-12 – 2026-12-24",
   "profiles": [
     {
@@ -324,9 +324,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci. Ma na imię Dominik; do pracy dojeżdża małym elektrykiem na 14-calowych kołach, także w deszczu.",
       "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-      "wiadomosci": 206,
+      "wiadomosci": 207,
       "pierwszy": "2026-12-12 07:33",
-      "ostatni": "2026-12-24 18:44",
+      "ostatni": "2026-12-24 19:34",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
@@ -406,7 +406,8 @@
         "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony",
         "Sprzęt i oprogramowanie: Bluetooth po aktualizacji do v17",
         "Lokalne węzły i repeatery: własny repeater w Jaśle",
-        "Życie codzienne, praca i kuchnia: PGE i odłączenie"
+        "Życie codzienne, praca i kuchnia: PGE i odłączenie",
+        "Ustawienia 2-byte / ścieżki: wieczorne testy i przypomnienia o 2B"
       ]
     },
     {
@@ -508,9 +509,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-      "wiadomosci": 119,
+      "wiadomosci": 126,
       "pierwszy": "2026-12-12 18:56",
-      "ostatni": "2026-12-24 18:53",
+      "ostatni": "2026-12-24 19:29",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -571,7 +572,10 @@
         "Propagacja i anomalie sieci: Częstochowa i Warszawa",
         "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony",
         "Święta i przygotowania: życzenia i bombki",
-        "Rozrywka, żarty i linki: kolędy po pasterce"
+        "Rozrywka, żarty i linki: kolędy po pasterce",
+        "Rozrywka, żarty i linki: kolędy, cola i kostki lodu",
+        "Święta i przygotowania: Kevin, prezenty i pojedzone",
+        "Ustawienia 2-byte / ścieżki: wieczorne testy i przypomnienia o 2B"
       ]
     },
     {
@@ -708,9 +712,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
       "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-      "wiadomosci": 97,
+      "wiadomosci": 100,
       "pierwszy": "2026-12-13 07:30",
-      "ostatni": "2026-12-24 18:56",
+      "ostatni": "2026-12-24 19:36",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -755,7 +759,9 @@
         "Życie codzienne, praca i kuchnia: kawa i garaż",
         "Święta i przygotowania: życzenia i bombki",
         "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Rozrywka, żarty i linki: kolędy po pasterce"
+        "Rozrywka, żarty i linki: kolędy po pasterce",
+        "Rozrywka, żarty i linki: kolędy, cola i kostki lodu",
+        "Ustawienia 2-byte / ścieżki: wieczorne testy i przypomnienia o 2B"
       ]
     },
     {
@@ -1248,9 +1254,9 @@
       "repeatery": [],
       "opis": "Witek z powiatu grudziądzkiego (CGR w nicku).",
       "pewnosc": "Imię i miejscowość z nicku.",
-      "wiadomosci": 54,
+      "wiadomosci": 55,
       "pierwszy": "2026-12-12 14:25",
-      "ostatni": "2026-12-24 12:10",
+      "ostatni": "2026-12-24 19:09",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
@@ -1281,7 +1287,8 @@
         "Życie codzienne, praca i kuchnia: praca przed świętami i godziny marketów",
         "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach",
         "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
-        "Święta i przygotowania: życzenia i bombki"
+        "Święta i przygotowania: życzenia i bombki",
+        "Boty, adverty i moderacja: spam z Legnicy"
       ]
     },
     {
@@ -1593,9 +1600,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-      "wiadomosci": 46,
+      "wiadomosci": 47,
       "pierwszy": "2026-12-15 11:30",
-      "ostatni": "2026-12-24 18:41",
+      "ostatni": "2026-12-24 19:09",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -2658,9 +2665,9 @@
       "repeatery": [],
       "opis": "Nowy uczestnik kanału; wysyłał testy zasięgu i został skierowany na kanały #test i #bot.",
       "pewnosc": "Nowy na kanale według własnej wiadomości; brak danych o miejscowości.",
-      "wiadomosci": 21,
+      "wiadomosci": 22,
       "pierwszy": "2026-12-19 22:48",
-      "ostatni": "2026-12-24 11:37",
+      "ostatni": "2026-12-24 19:11",
       "dni_aktywnosci": [
         "2026-12-19",
         "2026-12-20",
@@ -2677,7 +2684,8 @@
         "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
         "Testy zasięgu: poranny test spod Gorlic",
         "Lokalne węzły i repeatery: repeatery w Rumi i węzeł w Norwegii",
-        "Sprzęt i oprogramowanie: CR 5 czy 8"
+        "Sprzęt i oprogramowanie: CR 5 czy 8",
+        "Rozrywka, żarty i linki: kolędy, cola i kostki lodu"
       ]
     },
     {
@@ -3122,9 +3130,9 @@
       "repeatery": [],
       "opis": "Mieszka na wsi i zainwestował w repeater z anteną zewnętrzną, choć ruch w sieci u niego jest niewielki; testował zasięg z Mikoszewa, meldował dojazd do Elbląga i spodziewa się większego ruchu w Ustce w sezonie letnim.",
       "pewnosc": "Mieszkanie na wsi i repeater z anteną zewnętrzną — własne deklaracje; miejscowość zamieszkania niepodana (Mikoszewo to miejsce testu, Elbląg cel dojazdu, Ustka wspomniana w kontekście sezonu).",
-      "wiadomosci": 20,
+      "wiadomosci": 22,
       "pierwszy": "2026-12-24 13:30",
-      "ostatni": "2026-12-24 15:59",
+      "ostatni": "2026-12-24 19:10",
       "dni_aktywnosci": [
         "2026-12-24"
       ],
@@ -3135,7 +3143,8 @@
         "Testy zasięgu",
         "Ustawienia 2-byte / ścieżki",
         "Pogoda i śnieg: śnieg w płynie i Elbląg",
-        "Lokalne węzły i repeatery"
+        "Lokalne węzły i repeatery",
+        "Święta i przygotowania: Kevin, prezenty i pojedzone"
       ]
     },
     {
@@ -4094,9 +4103,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; potwierdził odbiór 10 h w Rzeszowie i odpowiadał PL-VKNT żartobliwymi wersami piosenek.",
       "pewnosc": "Brak pewnych danych o imieniu, miejscowości zamieszkania, pracy, hobby i urządzeniach z własnych wiadomości użytkownika.",
-      "wiadomosci": 11,
+      "wiadomosci": 12,
       "pierwszy": "2026-12-14 01:29",
-      "ostatni": "2026-12-24 12:06",
+      "ostatni": "2026-12-24 19:29",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-18",
@@ -4112,7 +4121,8 @@
         "Rozrywka, żarty i linki",
         "Pomoc i poradniki dla użytkowników: Jozef ze Słowacji i nauka tematu",
         "Boty, adverty i moderacja: czy Kondziu1 to bot",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie"
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Święta i przygotowania: Kevin, prezenty i pojedzone"
       ]
     },
     {
@@ -5962,9 +5972,9 @@
       "repeatery": [],
       "opis": "Krzysztof; 23 grudnia potwierdzał zwaloną choinkę, 24 grudnia miał wrażenie, że nikt go nie słyszy, i życzył błogosławionej Chanuki.",
       "pewnosc": "Imię z podpisu we własnych wiadomościach; brak pewnych danych o miejscowości, pracy i hobby.",
-      "wiadomosci": 6,
+      "wiadomosci": 7,
       "pierwszy": "2026-12-23 16:15",
-      "ostatni": "2026-12-24 16:08",
+      "ostatni": "2026-12-24 19:24",
       "dni_aktywnosci": [
         "2026-12-23",
         "2026-12-24"
@@ -5974,7 +5984,8 @@
       ],
       "tematy": [
         "Testy zasięgu",
-        "Święta i przygotowania: życzenia i bombki"
+        "Święta i przygotowania: życzenia i bombki",
+        "Święta i przygotowania: Kevin, prezenty i pojedzone"
       ]
     },
     {
