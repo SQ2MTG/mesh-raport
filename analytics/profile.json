@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:57:00+01:00",
+ "generated": "2026-12-24T21:57:00+01:00",
  "range": "2026-12-12 – 2026-12-24",
  "profiles": [
   {
@@ -21,9 +21,9 @@
    ],
    "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
    "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-   "wiadomosci": 386,
+   "wiadomosci": 387,
    "pierwszy": "2026-12-12 08:24",
-   "ostatni": "2026-12-24 20:14",
+   "ostatni": "2026-12-24 21:45",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -115,7 +115,8 @@
     "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
     "Rozrywka, żarty i linki: polityka i telewizja",
     "Pogoda i śnieg: śnieg w płynie i Elbląg",
-    "Święta i przygotowania: prezenty pod choinką i wieczorne pogaduszki"
+    "Święta i przygotowania: prezenty pod choinką i wieczorne pogaduszki",
+    "Lokalne węzły i repeatery: nowi użytkownicy i strategiczne punkty na Żuławach"
    ]
   },
   {
@@ -325,9 +326,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci. Ma na imię Dominik; do pracy dojeżdża małym elektrykiem na 14-calowych kołach, także w deszczu.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 208,
+   "wiadomosci": 210,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-24 20:38",
+   "ostatni": "2026-12-24 21:19",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -511,9 +512,9 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 127,
+   "wiadomosci": 130,
    "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-24 20:42",
+   "ostatni": "2026-12-24 21:04",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -578,7 +579,8 @@
     "Rozrywka, żarty i linki: kolędy, cola i kostki lodu",
     "Święta i przygotowania: Kevin, prezenty i pojedzone",
     "Ustawienia 2-byte / ścieżki: wieczorne testy i przypomnienia o 2B",
-    "Święta i przygotowania: prezenty pod choinką i wieczorne pogaduszki"
+    "Święta i przygotowania: prezenty pod choinką i wieczorne pogaduszki",
+    "Rozrywka, żarty i linki: Sylwester, powrót do Małopolski i nocne zmiany"
    ]
   },
   {
@@ -653,9 +655,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
    "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-   "wiadomosci": 96,
+   "wiadomosci": 97,
    "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2026-12-24 15:57",
+   "ostatni": "2026-12-24 21:56",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -900,9 +902,9 @@
    ],
    "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
    "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-   "wiadomosci": 71,
+   "wiadomosci": 74,
    "pierwszy": "2026-12-12 10:45",
-   "ostatni": "2026-12-24 13:54",
+   "ostatni": "2026-12-24 21:52",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -958,7 +960,8 @@
     "Rozrywka, żarty i linki: gość z Warszawy i późny wieczór",
     "Święta i przygotowania: życzenia",
     "Święta i przygotowania: życzenia i bombki",
-    "Życie codzienne, praca i kuchnia: nocne czuwanie"
+    "Życie codzienne, praca i kuchnia: nocne czuwanie",
+    "Lokalne węzły i repeatery: nowi użytkownicy i strategiczne punkty na Żuławach"
    ]
   },
   {
@@ -1756,9 +1759,9 @@
    "repeatery": [],
    "opis": "Z Błonia (nick PL-KT-BŁONIE).",
    "pewnosc": "Jednorazowe „6h Tarnów” to zgłoszenie hopów, nie miejscowość zamieszkania.",
-   "wiadomosci": 40,
+   "wiadomosci": 42,
    "pierwszy": "2026-12-13 00:42",
-   "ostatni": "2026-12-24 20:38",
+   "ostatni": "2026-12-24 21:01",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -1803,9 +1806,9 @@
    ],
    "opis": "Uczestnik z Pszczółek z ThinkNode M1 i własnym (chwilowo zdjętym) repeaterem. Za domem ma sosnę oświetloną 200 metrami lampek, widoczną z pociągu na trasie Gdynia–Tczew; w domu trwa u niego remont.",
    "pewnosc": "Miejscowość wprost w nicku.",
-   "wiadomosci": 37,
+   "wiadomosci": 39,
    "pierwszy": "2026-12-12 20:04",
-   "ostatni": "2026-12-22 09:35",
+   "ostatni": "2026-12-24 21:56",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1814,7 +1817,8 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-24"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
@@ -1834,7 +1838,8 @@
     "Pogoda i deszcz",
     "Raport mesh-raport i święta",
     "Testy zasięgu nocne i poranne",
-    "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica"
+    "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
+    "Lokalne węzły i repeatery: nowi użytkownicy i strategiczne punkty na Żuławach"
    ]
   },
   {
@@ -2083,9 +2088,9 @@
    "repeatery": [],
    "opis": "Uczestnik z własnym odbiornikiem ADS-B i botem na kanałach #test/#bot; testuje łączność m.in. z Kosakowa.",
    "pewnosc": "Brak deklaracji miejscowości zamieszkania.",
-   "wiadomosci": 34,
+   "wiadomosci": 35,
    "pierwszy": "2026-12-12 09:51",
-   "ostatni": "2026-12-24 13:42",
+   "ostatni": "2026-12-24 21:22",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -2229,9 +2234,9 @@
    "repeatery": [],
    "opis": "Damian, znak SP8DM; wspominał, że szczęśliwie nie czeka go nocna zmiana.",
    "pewnosc": "Imię z nicku; SP8 to tylko region, miejscowość niepodana.",
-   "wiadomosci": 32,
+   "wiadomosci": 35,
    "pierwszy": "2026-12-15 06:57",
-   "ostatni": "2026-12-24 20:43",
+   "ostatni": "2026-12-24 21:05",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
@@ -2250,7 +2255,8 @@
     "Testy zasięgu",
     "Regiony MeshCore: regiony na Public i kanał #polska",
     "Życie codzienne, praca i kuchnia: koniec pracy i wolne święta",
-    "Święta i przygotowania: prezenty pod choinką i wieczorne pogaduszki"
+    "Święta i przygotowania: prezenty pod choinką i wieczorne pogaduszki",
+    "Rozrywka, żarty i linki: Sylwester, powrót do Małopolski i nocne zmiany"
    ]
   },
   {
@@ -2400,9 +2406,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdyni (prefiks GA w nicku); przed świętami wędzi wędliny we własnej wędzarni.",
    "pewnosc": "Miejscowość tylko z prefiksu GA w nicku.",
-   "wiadomosci": 30,
+   "wiadomosci": 31,
    "pierwszy": "2026-12-12 22:53",
-   "ostatni": "2026-12-24 20:38",
+   "ostatni": "2026-12-24 21:30",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -2805,9 +2811,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych z własnych wiadomości; żartobliwe deklaracje o pochodzeniu i gościnnych występach z Warszawy pominięto jako niepewne.",
-   "wiadomosci": 19,
+   "wiadomosci": 20,
    "pierwszy": "2026-12-23 22:20",
-   "ostatni": "2026-12-24 15:00",
+   "ostatni": "2026-12-24 21:44",
    "dni_aktywnosci": [
     "2026-12-23",
     "2026-12-24"
@@ -2912,9 +2918,9 @@
    "repeatery": [],
    "opis": "Nadawał z Puław, w tym z centrum miasta.",
    "pewnosc": "Powtarzalnie: „Pozdro z Puław” i „Puławy centrum”; brak wprost deklaracji zamieszkania.",
-   "wiadomosci": 18,
+   "wiadomosci": 19,
    "pierwszy": "2026-12-12 13:25",
-   "ostatni": "2026-12-23 18:54",
+   "ostatni": "2026-12-24 21:03",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -2924,11 +2930,13 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "tematy": [
     "Mapa mesh i narzędzia sieciowe",
@@ -2938,7 +2946,8 @@
     "Lot do Tromsø",
     "Propagacja i anomalie sieci",
     "Sprzęt i oprogramowanie: przenoszenie historii i kontaktów",
-    "Święta i przygotowania: przedświąteczny ruch i porządki"
+    "Święta i przygotowania: przedświąteczny ruch i porządki",
+    "Życie codzienne, praca i kuchnia: przejedzenie po wieczerzy"
    ]
   },
   {
@@ -3138,9 +3147,9 @@
    "repeatery": [],
    "opis": "Mieszka na wsi i zainwestował w repeater z anteną zewnętrzną, choć ruch w sieci u niego jest niewielki; testował zasięg z Mikoszewa, meldował dojazd do Elbląga i spodziewa się większego ruchu w Ustce w sezonie letnim.",
    "pewnosc": "Mieszkanie na wsi i repeater z anteną zewnętrzną — własne deklaracje; miejscowość zamieszkania niepodana (Mikoszewo to miejsce testu, Elbląg cel dojazdu, Ustka wspomniana w kontekście sezonu).",
-   "wiadomosci": 23,
+   "wiadomosci": 30,
    "pierwszy": "2026-12-24 13:30",
-   "ostatni": "2026-12-24 20:30",
+   "ostatni": "2026-12-24 21:50",
    "dni_aktywnosci": [
     "2026-12-24"
    ],
@@ -3153,7 +3162,8 @@
     "Pogoda i śnieg: śnieg w płynie i Elbląg",
     "Lokalne węzły i repeatery",
     "Święta i przygotowania: Kevin, prezenty i pojedzone",
-    "Święta i przygotowania: prezenty pod choinką i wieczorne pogaduszki"
+    "Święta i przygotowania: prezenty pod choinką i wieczorne pogaduszki",
+    "Życie codzienne, praca i kuchnia: przejedzenie po wieczerzy"
    ]
   },
   {
@@ -3715,9 +3725,9 @@
    "repeatery": [],
    "opis": "Użytkownik kanału Public; pisał o regionach MeshCore oraz o słyszalności Warszawy w Częstochowie przy braku lokalnej łączności.",
    "pewnosc": null,
-   "wiadomosci": 12,
+   "wiadomosci": 14,
    "pierwszy": "2026-12-23 22:35",
-   "ostatni": "2026-12-24 13:16",
+   "ostatni": "2026-12-24 21:18",
    "dni_aktywnosci": [
     "2026-12-23",
     "2026-12-24"
@@ -3728,7 +3738,8 @@
    "tematy": [
     "Propagacja i anomalie sieci: Częstochowa i Warszawa",
     "Propagacja i anomalie sieci",
-    "Święta i przygotowania: życzenia i bombki"
+    "Święta i przygotowania: życzenia i bombki",
+    "Rozrywka, żarty i linki: Sylwester, powrót do Małopolski i nocne zmiany"
    ]
   },
   {
@@ -4599,14 +4610,15 @@
    "repeatery": [],
    "opis": "MeshCorian; ma domowy companion L1, który nasłuchuje i zapisuje historię na wypadek braku zasięgu w pracy.",
    "pewnosc": "Wspomina pracę, ale nie podaje zawodu ani miejsca pracy — praca=null.",
-   "wiadomosci": 8,
+   "wiadomosci": 11,
    "pierwszy": "2026-12-15 17:41",
-   "ostatni": "2026-12-21 14:42",
+   "ostatni": "2026-12-24 21:50",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-17",
     "2026-12-19",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-24"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
@@ -4614,7 +4626,8 @@
     "Rozrywka, żarty i linki",
     "Sprzęt i oprogramowanie",
     "Zasilanie solarne i akumulatory",
-    "Ustawienia 2-byte / ścieżki: hash ścieżki i brak ksywy"
+    "Ustawienia 2-byte / ścieżki: hash ścieżki i brak ksywy",
+    "Rozrywka, żarty i linki: Sylwester, powrót do Małopolski i nocne zmiany"
    ]
   },
   {
