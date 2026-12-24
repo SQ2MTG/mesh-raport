@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T01:00:00+01:00",
+  "generated": "2026-12-24T03:00:00+01:00",
   "range": "2026-12-12 – 2026-12-24",
   "profiles": [
     {
@@ -887,9 +887,9 @@
       ],
       "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
       "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-      "wiadomosci": 63,
+      "wiadomosci": 64,
       "pierwszy": "2026-12-12 10:45",
-      "ostatni": "2026-12-23 23:53",
+      "ostatni": "2026-12-24 02:42",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -902,7 +902,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -940,7 +941,8 @@
         "Święta i przygotowania: przedświąteczny ruch i porządki",
         "Pogoda i śnieg: brak śniegu i ciepło przed Wigilią",
         "Święta i przygotowania: kuchnia i pierwsza gwiazdka",
-        "Rozrywka, żarty i linki: gość z Warszawy i późny wieczór"
+        "Rozrywka, żarty i linki: gość z Warszawy i późny wieczór",
+        "Święta i przygotowania: życzenia"
       ]
     },
     {
