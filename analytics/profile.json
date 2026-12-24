@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:00:00+01:00",
+ "generated": "2026-12-24T17:00:00+01:00",
  "range": "2026-12-12 – 2026-12-24",
  "profiles": [
   {
@@ -225,9 +225,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 223,
+   "wiadomosci": 224,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-24 15:03",
+   "ostatni": "2026-12-24 16:42",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -507,9 +507,9 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-   "wiadomosci": 115,
+   "wiadomosci": 116,
    "pierwszy": "2026-12-12 18:56",
-   "ostatni": "2026-12-24 14:14",
+   "ostatni": "2026-12-24 16:13",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -644,9 +644,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
    "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-   "wiadomosci": 95,
+   "wiadomosci": 96,
    "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2026-12-24 14:56",
+   "ostatni": "2026-12-24 15:57",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -3116,9 +3116,9 @@
    "repeatery": [],
    "opis": "Mieszka na wsi i zainwestował w repeater z anteną zewnętrzną, choć ruch w sieci u niego jest niewielki; testował zasięg z Mikoszewa, meldował dojazd do Elbląga i spodziewa się większego ruchu w Ustce w sezonie letnim.",
    "pewnosc": "Mieszkanie na wsi i repeater z anteną zewnętrzną — własne deklaracje; miejscowość zamieszkania niepodana (Mikoszewo to miejsce testu, Elbląg cel dojazdu, Ustka wspomniana w kontekście sezonu).",
-   "wiadomosci": 17,
+   "wiadomosci": 20,
    "pierwszy": "2026-12-24 13:30",
-   "ostatni": "2026-12-24 15:54",
+   "ostatni": "2026-12-24 15:59",
    "dni_aktywnosci": [
     "2026-12-24"
    ],
@@ -5887,9 +5887,9 @@
    "repeatery": [],
    "opis": "brak danych",
    "pewnosc": "Miejscowość wyłącznie wg nicku (GDA = Gdańsk); brak deklaracji w wiadomościach.",
-   "wiadomosci": 5,
+   "wiadomosci": 6,
    "pierwszy": "2026-12-12 12:09",
-   "ostatni": "2026-12-24 12:14",
+   "ostatni": "2026-12-24 16:56",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -5954,9 +5954,9 @@
    "repeatery": [],
    "opis": "Krzysztof; 23 grudnia potwierdzał zwaloną choinkę, 24 grudnia miał wrażenie, że nikt go nie słyszy, i życzył błogosławionej Chanuki.",
    "pewnosc": "Imię z podpisu we własnych wiadomościach; brak pewnych danych o miejscowości, pracy i hobby.",
-   "wiadomosci": 5,
+   "wiadomosci": 6,
    "pierwszy": "2026-12-23 16:15",
-   "ostatni": "2026-12-24 14:58",
+   "ostatni": "2026-12-24 16:08",
    "dni_aktywnosci": [
     "2026-12-23",
     "2026-12-24"
@@ -6762,6 +6762,29 @@
    "tematy": [
     "Lokalne węzły i repeatery",
     "Święta i przygotowania"
+   ]
+  },
+  {
+   "nick": "Renegat",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Użytkownik kanału; brak pewnych danych z własnych wiadomości.",
+   "pewnosc": "brak danych",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-21 23:37",
+   "ostatni": "2026-12-24 16:15",
+   "dni_aktywnosci": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-24"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Lokalne węzły i repeatery"
    ]
   }
  ]
