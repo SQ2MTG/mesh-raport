@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T00:00:00+01:00",
+  "generated": "2026-12-24T01:00:00+01:00",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -52,12 +52,16 @@
         {
           "date": "2026-12-23",
           "count": 1
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1
         }
       ],
-      "total": 74,
-      "days": 12,
+      "total": 75,
+      "days": 13,
       "first": "2026-12-12",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     {
       "name": "Lokalne węzły i repeatery",
@@ -110,12 +114,16 @@
         {
           "date": "2026-12-23",
           "count": 1
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1
         }
       ],
-      "total": 35,
-      "days": 12,
+      "total": 36,
+      "days": 13,
       "first": "2026-12-12",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     {
       "name": "Ustawienia 2-byte / ścieżki",
@@ -164,12 +172,16 @@
         {
           "date": "2026-12-23",
           "count": 1
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1
         }
       ],
-      "total": 39,
-      "days": 11,
+      "total": 40,
+      "days": 12,
       "first": "2026-12-13",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     {
       "name": "Życie codzienne, praca i kuchnia",
@@ -206,12 +218,16 @@
         {
           "date": "2026-12-23",
           "count": 4
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1
         }
       ],
-      "total": 37,
-      "days": 8,
+      "total": 38,
+      "days": 9,
       "first": "2026-12-12",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     {
       "name": "Rozrywka, żarty i linki",
@@ -260,12 +276,16 @@
         {
           "date": "2026-12-23",
           "count": 3
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1
         }
       ],
-      "total": 35,
-      "days": 11,
+      "total": 36,
+      "days": 12,
       "first": "2026-12-13",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     {
       "name": "Sprzęt i oprogramowanie",
@@ -444,12 +464,16 @@
         {
           "date": "2026-12-23",
           "count": 1
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1
         }
       ],
-      "total": 11,
-      "days": 7,
+      "total": 12,
+      "days": 8,
       "first": "2026-12-12",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     {
       "name": "Repeater na Helu",
@@ -600,12 +624,16 @@
         {
           "date": "2026-12-23",
           "count": 8
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1
         }
       ],
-      "total": 23,
-      "days": 8,
+      "total": 24,
+      "days": 9,
       "first": "2026-12-13",
-      "last": "2026-12-23"
+      "last": "2026-12-24"
     },
     {
       "name": "Regiony MeshCore",
