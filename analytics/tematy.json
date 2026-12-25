@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T23:57:00+01:00",
+ "generated": "2026-12-25 00:57 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -56,12 +56,16 @@
     {
      "date": "2026-12-24",
      "count": 1
+    },
+    {
+     "date": "2026-12-25",
+     "count": 1
     }
    ],
-   "total": 75,
-   "days": 13,
+   "total": 76,
+   "days": 14,
    "first": "2026-12-12",
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   {
    "name": "Życie codzienne, praca i kuchnia",
@@ -334,12 +338,16 @@
     {
      "date": "2026-12-24",
      "count": 3
+    },
+    {
+     "date": "2026-12-25",
+     "count": 1
     }
    ],
-   "total": 33,
-   "days": 11,
+   "total": 34,
+   "days": 12,
    "first": "2026-12-14",
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   {
    "name": "Pogoda i śnieg",
@@ -442,12 +450,16 @@
     {
      "date": "2026-12-24",
      "count": 4
+    },
+    {
+     "date": "2026-12-25",
+     "count": 1
     }
    ],
-   "total": 27,
-   "days": 9,
+   "total": 28,
+   "days": 10,
    "first": "2026-12-13",
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   {
    "name": "Raport mesh-raport i publikacja rozmów",
