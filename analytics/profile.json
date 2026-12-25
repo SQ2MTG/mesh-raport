@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T23:57:00+01:00",
- "range": "2026-12-12 – 2026-12-24",
+ "generated": "2026-12-25 00:57 Europe/Warsaw",
+ "range": "2026-12-12 – 2026-12-25",
  "profiles": [
   {
    "nick": "RED-01 SOLAR-YAGI",
@@ -853,9 +853,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
    "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 93,
+   "wiadomosci": 95,
    "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2026-12-24 23:56",
+   "ostatni": "2026-12-25 00:41",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -869,7 +869,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
@@ -905,7 +906,8 @@
     "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach",
     "Rozrywka, żarty i linki: żarty o ORMO i ZOMO",
     "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
-    "Święta i przygotowania: kolędowanie i życzenia przed północą"
+    "Święta i przygotowania: kolędowanie i życzenia przed północą",
+    "Święta i przygotowania: życzenia po północy"
    ]
   },
   {
@@ -1284,9 +1286,9 @@
    "repeatery": [],
    "opis": "Witek z powiatu grudziądzkiego (CGR w nicku).",
    "pewnosc": "Imię i miejscowość z nicku.",
-   "wiadomosci": 56,
+   "wiadomosci": 58,
    "pierwszy": "2026-12-12 14:25",
-   "ostatni": "2026-12-24 22:30",
+   "ostatni": "2026-12-25 00:34",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -1297,10 +1299,12 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-25"
    ],
    "tematy": [
     "Raport mesh-raport i publikacja rozmów",
@@ -1319,7 +1323,8 @@
     "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
     "Święta i przygotowania: życzenia i bombki",
     "Boty, adverty i moderacja: spam z Legnicy",
-    "Życie codzienne, praca i kuchnia: przejedzenie po wieczerzy"
+    "Życie codzienne, praca i kuchnia: przejedzenie po wieczerzy",
+    "Święta i przygotowania: życzenia po północy"
    ]
   },
   {
@@ -2228,16 +2233,17 @@
    "repeatery": [],
    "opis": "Uczestnik promujący regiony MeshCore i stronę diver.net.pl; prefiks CCH w nicku wskazuje powiat chełmiński.",
    "pewnosc": "Miejscowość tylko z prefiksu CCH w nicku.",
-   "wiadomosci": 33,
+   "wiadomosci": 36,
    "pierwszy": "2026-12-12 00:56",
-   "ostatni": "2026-12-24 18:52",
+   "ostatni": "2026-12-25 00:35",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-17",
     "2026-12-18",
     "2026-12-20",
     "2026-12-22",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-17",
@@ -2252,7 +2258,8 @@
     "Pogoda i śnieg: długa „zima nuklearna”",
     "Święta i przygotowania: życzenia",
     "Święta i przygotowania: życzenia i bombki",
-    "Boty, adverty i moderacja: spam z Legnicy"
+    "Boty, adverty i moderacja: spam z Legnicy",
+    "Święta i przygotowania: życzenia po północy"
    ]
   },
   {
@@ -2965,9 +2972,9 @@
    "repeatery": [],
    "opis": "Nadawał z Puław, w tym z centrum miasta.",
    "pewnosc": "Powtarzalnie: „Pozdro z Puław” i „Puławy centrum”; brak wprost deklaracji zamieszkania.",
-   "wiadomosci": 20,
+   "wiadomosci": 21,
    "pierwszy": "2026-12-12 13:25",
-   "ostatni": "2026-12-24 23:30",
+   "ostatni": "2026-12-25 00:26",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -2978,7 +2985,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13",
@@ -2994,7 +3002,8 @@
     "Propagacja i anomalie sieci",
     "Sprzęt i oprogramowanie: przenoszenie historii i kontaktów",
     "Święta i przygotowania: przedświąteczny ruch i porządki",
-    "Życie codzienne, praca i kuchnia: przejedzenie po wieczerzy"
+    "Życie codzienne, praca i kuchnia: przejedzenie po wieczerzy",
+    "Święta i przygotowania: życzenia po północy"
    ]
   },
   {
@@ -5529,18 +5538,21 @@
    "repeatery": [],
    "opis": "Wysyła zgłoszenia odbioru z liczbą hopów do innych użytkowników.",
    "pewnosc": "brak danych",
-   "wiadomosci": 6,
+   "wiadomosci": 7,
    "pierwszy": "2026-12-12 06:44",
-   "ostatni": "2026-12-23 08:08",
+   "ostatni": "2026-12-25 00:06",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
     "2026-12-19",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-25"
    ],
-   "rozpoczete_rozmowy_dni": [],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-25"
+   ],
    "tematy": [
     "Testy zasięgu: widoczność nowego użytkownika i rady 2-byte",
     "Testy zasięgu",
@@ -5940,21 +5952,24 @@
    "repeatery": [],
    "opis": "19.12.2026 pytał, czy ktoś w Gdańsku byłby chętny na łączności przez PMR.",
    "pewnosc": "Imię wg nicku; pytanie o Gdańsk nie oznacza zamieszkania tam.",
-   "wiadomosci": 5,
+   "wiadomosci": 7,
    "pierwszy": "2026-12-18 15:01",
-   "ostatni": "2026-12-24 10:37",
+   "ostatni": "2026-12-25 00:07",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "tematy": [
     "Życie codzienne, praca i kuchnia: nocne czuwanie",
-    "Święta i przygotowania: życzenia i bombki"
+    "Święta i przygotowania: życzenia i bombki",
+    "Sprzęt i oprogramowanie: wyświetlacz eInk"
    ]
   },
   {
