@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 01:57 Europe/Warsaw",
+ "generated": "2026-12-25 02:57 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -720,12 +720,16 @@
     {
      "date": "2026-12-23",
      "count": 1
+    },
+    {
+     "date": "2026-12-25",
+     "count": 1
     }
    ],
-   "total": 7,
-   "days": 7,
+   "total": 8,
+   "days": 8,
    "first": "2026-12-12",
-   "last": "2026-12-23"
+   "last": "2026-12-25"
   },
   {
    "name": "Propagacja i anomalie sieci",
