@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 02:57 Europe/Warsaw",
+ "generated": "2026-12-25 05:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-25",
  "profiles": [
   {
@@ -734,9 +734,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
    "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-   "wiadomosci": 100,
+   "wiadomosci": 101,
    "pierwszy": "2026-12-13 07:30",
-   "ostatni": "2026-12-24 19:36",
+   "ostatni": "2026-12-25 05:40",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -749,7 +749,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-16",
@@ -1007,9 +1008,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdańska (prefiks GDA), robi własne kimchi i lubi ostre jedzenie.",
    "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 70,
+   "wiadomosci": 71,
    "pierwszy": "2026-12-12 11:29",
-   "ostatni": "2026-12-24 11:36",
+   "ostatni": "2026-12-25 05:31",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1023,7 +1024,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
@@ -1246,9 +1248,9 @@
    "repeatery": [],
    "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
    "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-   "wiadomosci": 59,
+   "wiadomosci": 60,
    "pierwszy": "2026-12-12 22:40",
-   "ostatni": "2026-12-24 14:46",
+   "ostatni": "2026-12-25 05:31",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1257,7 +1259,8 @@
     "2026-12-20",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-23"
@@ -2025,9 +2028,9 @@
    "repeatery": [],
    "opis": "Uczestnik raportujący odbiór z Łysuli i zasięg do Krosna.",
    "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "wiadomosci": 35,
+   "wiadomosci": 36,
    "pierwszy": "2026-12-17 04:17",
-   "ostatni": "2026-12-24 05:36",
+   "ostatni": "2026-12-25 04:56",
    "dni_aktywnosci": [
     "2026-12-17",
     "2026-12-18",
@@ -2035,7 +2038,8 @@
     "2026-12-20",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-17",
