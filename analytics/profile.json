@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 14:00 Europe/Warsaw",
+ "generated": "2026-12-25 15:00 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-25",
  "profiles": [
   {
@@ -235,9 +235,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 243,
+   "wiadomosci": 245,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-25 13:32",
+   "ostatni": "2026-12-25 14:34",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -322,7 +322,8 @@
     "Lokalne węzły i repeatery: kierunek RPT na Wzgórzu, GAT i node w aucie",
     "Święta i przygotowania: kolędowanie i życzenia przed północą",
     "Rozrywka, żarty i linki: plan postawienia",
-    "Życie codzienne, praca i kuchnia: sałatki, zrazy i naprawa lodówki"
+    "Życie codzienne, praca i kuchnia: sałatki, zrazy i naprawa lodówki",
+    "Rozrywka, żarty i linki: Kameleon i szynszyla"
    ]
   },
   {
@@ -1357,9 +1358,9 @@
    "repeatery": [],
    "opis": "Użytkownik kanału Public; imię i miejscowość wynikają z nicku.",
    "pewnosc": "Imię i miejscowość wg nicku.",
-   "wiadomosci": 57,
+   "wiadomosci": 59,
    "pierwszy": "2026-12-20 08:54",
-   "ostatni": "2026-12-25 13:43",
+   "ostatni": "2026-12-25 14:35",
    "dni_aktywnosci": [
     "2026-12-20",
     "2026-12-21",
@@ -1387,7 +1388,8 @@
     "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
     "Testy zasięgu",
     "Rozrywka, żarty i linki: plan postawienia",
-    "Życie codzienne, praca i kuchnia: sałatki, zrazy i naprawa lodówki"
+    "Życie codzienne, praca i kuchnia: sałatki, zrazy i naprawa lodówki",
+    "Życie codzienne, praca i kuchnia: pierogi i sałatki"
    ]
   },
   {
@@ -2437,9 +2439,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych z własnych wiadomości; żartobliwe deklaracje o pochodzeniu i gościnnych występach z Warszawy pominięto jako niepewne.",
-   "wiadomosci": 31,
+   "wiadomosci": 32,
    "pierwszy": "2026-12-23 22:20",
-   "ostatni": "2026-12-25 07:01",
+   "ostatni": "2026-12-25 14:24",
    "dni_aktywnosci": [
     "2026-12-23",
     "2026-12-24",
@@ -2464,7 +2466,8 @@
     "Lokalne węzły i repeatery: pokrycie wybrzeża, limit kontaktów i antena w aucie",
     "Lokalne węzły i repeatery: kierunek RPT na Wzgórzu, GAT i node w aucie",
     "Święta i przygotowania: kolędowanie i życzenia przed północą",
-    "Pogoda i śnieg: poranne pytanie o bałwana"
+    "Pogoda i śnieg: poranne pytanie o bałwana",
+    "Życie codzienne, praca i kuchnia: pierogi i sałatki"
    ]
   },
   {
@@ -3251,9 +3254,9 @@
    "repeatery": [],
    "opis": "Damian oznaczony prefiksem GKW (Kwidzyn); pozdrawiał po nocnej zmianie w pracy.",
    "pewnosc": "Praca na nocnych zmianach wynika z wiadomości, ale zawód/miejsce pracy nie podane — praca=null.",
-   "wiadomosci": 17,
+   "wiadomosci": 19,
    "pierwszy": "2026-12-14 13:43",
-   "ostatni": "2026-12-24 13:32",
+   "ostatni": "2026-12-25 14:28",
    "dni_aktywnosci": [
     "2026-12-14",
     "2026-12-15",
@@ -3263,10 +3266,12 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-25"
    ],
    "tematy": [
     "Testy zasięgu po 13:00",
@@ -3274,7 +3279,8 @@
     "Testy zasięgu po 13",
     "Życie codzienne, praca i kuchnia: direct i powrót do domu",
     "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
-    "Święta i przygotowania: życzenia i bombki"
+    "Święta i przygotowania: życzenia i bombki",
+    "Życie codzienne, praca i kuchnia: pierogi i sałatki"
    ]
   },
   {
@@ -6290,16 +6296,19 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; 24 grudnia wysłał próbę łączności, a 25 grudnia pozdrawiał, wspominając Elbląg, i życzył szerokiej, spokojnej drogi powracającemu z Elbląga do Ustki.",
    "pewnosc": "Elbląg wspomniany w pozdrowieniu — nie uznano za deklarację zamieszkania.",
-   "wiadomosci": 5,
+   "wiadomosci": 8,
    "pierwszy": "2026-12-24 21:50",
-   "ostatni": "2026-12-25 12:13",
+   "ostatni": "2026-12-25 14:36",
    "dni_aktywnosci": [
     "2026-12-24",
     "2026-12-25"
    ],
-   "rozpoczete_rozmowy_dni": [],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-25"
+   ],
    "tematy": [
-    "Życie codzienne, praca i kuchnia: powrót z Elbląga do Ustki"
+    "Życie codzienne, praca i kuchnia: powrót z Elbląga do Ustki",
+    "Rozrywka, żarty i linki: Kameleon i szynszyla"
    ]
   },
   {
@@ -6349,6 +6358,26 @@
    "tematy": [
     "Boty, adverty i moderacja: prośba o advert"
    ]
+  },
+  {
+   "nick": "kocel💣ZP",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; 13 grudnia meldował odbiór w sześciu hopach i wspominał dojazd do pracy, a 25 grudnia pozdrowił Skarżysko.",
+   "pewnosc": "Skarżysko wspomniane w pozdrowieniu — nie uznano za deklarację zamieszkania; praca wspomniana bez zawodu i miejsca.",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-13 08:20",
+   "ostatni": "2026-12-25 14:49",
+   "dni_aktywnosci": [
+    "2026-12-13",
+    "2026-12-25"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": []
   },
   {
    "nick": "Gc",
