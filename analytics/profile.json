@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25 00:57 Europe/Warsaw",
+ "generated": "2026-12-25 01:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-25",
  "profiles": [
   {
@@ -853,9 +853,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
    "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 95,
+   "wiadomosci": 96,
    "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2026-12-25 00:41",
+   "ostatni": "2026-12-25 01:35",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -925,9 +925,9 @@
    ],
    "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
    "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-   "wiadomosci": 78,
+   "wiadomosci": 79,
    "pierwszy": "2026-12-12 10:45",
-   "ostatni": "2026-12-24 22:40",
+   "ostatni": "2026-12-25 01:40",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -941,7 +941,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
@@ -985,7 +986,8 @@
     "Święta i przygotowania: życzenia i bombki",
     "Życie codzienne, praca i kuchnia: nocne czuwanie",
     "Lokalne węzły i repeatery: nowi użytkownicy i strategiczne punkty na Żuławach",
-    "Lokalne węzły i repeatery: pokrycie wybrzeża, limit kontaktów i antena w aucie"
+    "Lokalne węzły i repeatery: pokrycie wybrzeża, limit kontaktów i antena w aucie",
+    "Święta i przygotowania: życzenia po północy"
    ]
   },
   {
@@ -4852,13 +4854,14 @@
    "repeatery": [],
    "opis": "Meldował odbiór sygnału do Zawoi (34-222), m.in. w pięciu hopach 23.12.2026; przypominał też o ustawieniu 2-byte.",
    "pewnosc": "Wzmianki o Zawoi pochodzą z jego meldunków zasięgu; nie potwierdzono zamieszkania tam.",
-   "wiadomosci": 8,
+   "wiadomosci": 9,
    "pierwszy": "2026-12-22 20:17",
-   "ostatni": "2026-12-24 15:13",
+   "ostatni": "2026-12-25 01:31",
    "dni_aktywnosci": [
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-24"
@@ -4870,7 +4873,8 @@
     "Święta i przygotowania: życzenia i bombki",
     "Pogoda i śnieg: śnieg w płynie",
     "Pogoda i śnieg: śnieg w płynie i Elbląg",
-    "Wycieki danych i prywatność online: Chat Control 2.0"
+    "Wycieki danych i prywatność online: Chat Control 2.0",
+    "Święta i przygotowania: życzenia po północy"
    ]
   },
   {
