@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 08:57 Europe/Warsaw",
+  "generated": "2026-12-26 09:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-26",
   "profiles": [
     {
@@ -351,9 +351,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci. Ma na imię Dominik; do pracy dojeżdża małym elektrykiem na 14-calowych kołach, także w deszczu. Współtworzy stronę radiomesh.pl.",
       "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-      "wiadomosci": 237,
+      "wiadomosci": 240,
       "pierwszy": "2026-12-12 07:33",
-      "ostatni": "2026-12-26 07:57",
+      "ostatni": "2026-12-26 09:46",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
@@ -459,9 +459,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-      "wiadomosci": 148,
+      "wiadomosci": 152,
       "pierwszy": "2026-12-12 18:56",
-      "ostatni": "2026-12-26 08:50",
+      "ostatni": "2026-12-26 09:38",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -696,9 +696,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
       "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-      "wiadomosci": 103,
+      "wiadomosci": 104,
       "pierwszy": "2026-12-13 07:30",
-      "ostatni": "2026-12-26 07:14",
+      "ostatni": "2026-12-26 09:26",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -1219,9 +1219,9 @@
       "repeatery": [],
       "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
       "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-      "wiadomosci": 66,
+      "wiadomosci": 68,
       "pierwszy": "2026-12-12 22:40",
-      "ostatni": "2026-12-26 07:36",
+      "ostatni": "2026-12-26 09:10",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1265,9 +1265,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-      "wiadomosci": 64,
+      "wiadomosci": 67,
       "pierwszy": "2026-12-15 11:30",
-      "ostatni": "2026-12-26 08:47",
+      "ostatni": "2026-12-26 09:52",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -1504,9 +1504,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Nowego Sącza (raport 5h Sącz).",
       "pewnosc": "Sącz z własnego raportu zasięgu.",
-      "wiadomosci": 56,
+      "wiadomosci": 57,
       "pierwszy": "2026-12-12 07:41",
-      "ostatni": "2026-12-26 02:48",
+      "ostatni": "2026-12-26 09:28",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1716,9 +1716,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
-      "wiadomosci": 49,
+      "wiadomosci": 50,
       "pierwszy": "2026-12-12 08:08",
-      "ostatni": "2026-12-24 08:40",
+      "ostatni": "2026-12-26 09:43",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1732,7 +1732,8 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-26"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
@@ -2591,6 +2592,43 @@
       ]
     },
     {
+      "nick": "zaj2",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": null,
+      "wiadomosci": 33,
+      "pierwszy": "2026-12-16 14:26",
+      "ostatni": "2026-12-26 09:55",
+      "dni_aktywnosci": [
+        "2026-12-16",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-16",
+        "2026-12-19",
+        "2026-12-25"
+      ],
+      "tematy": [
+        "Najaktywniejsi",
+        "Pomoc i poradniki dla użytkowników",
+        "Ustawienia 2-byte / ścieżki po południu",
+        "Testy zasięgu",
+        "Raport mesh-raport i publikacja rozmów: zmiana nazwy SP02WSX a profilowanie przez AI",
+        "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty",
+        "Rozrywka, żarty i linki: mem z CapCut i żartobliwe czytanie",
+        "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych"
+      ]
+    },
+    {
       "nick": "Zdrovo Ibn Yentea🐞",
       "imie": null,
       "miejscowosc": null,
@@ -2699,42 +2737,6 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25"
-      ]
-    },
-    {
-      "nick": "zaj2",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-      "pewnosc": null,
-      "wiadomosci": 28,
-      "pierwszy": "2026-12-16 14:26",
-      "ostatni": "2026-12-25 15:59",
-      "dni_aktywnosci": [
-        "2026-12-16",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-25"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-16",
-        "2026-12-19",
-        "2026-12-25"
-      ],
-      "tematy": [
-        "Najaktywniejsi",
-        "Pomoc i poradniki dla użytkowników",
-        "Ustawienia 2-byte / ścieżki po południu",
-        "Testy zasięgu",
-        "Raport mesh-raport i publikacja rozmów: zmiana nazwy SP02WSX a profilowanie przez AI",
-        "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty",
-        "Rozrywka, żarty i linki: mem z CapCut i żartobliwe czytanie",
-        "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych"
       ]
     },
     {
@@ -3391,6 +3393,43 @@
       ]
     },
     {
+      "nick": "Wilk 🐺",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [
+        "Wio Tracker L1 Pro z OLED-em"
+      ],
+      "repeatery": [],
+      "opis": "Meldował odbiór sygnału do Zawoi (34-222), m.in. w pięciu hopach 23.12.2026; przypominał też o ustawieniu 2-byte.",
+      "pewnosc": "Wzmianki o Zawoi pochodzą z jego meldunków zasięgu; nie potwierdzono zamieszkania tam.",
+      "wiadomosci": 18,
+      "pierwszy": "2026-12-22 20:17",
+      "ostatni": "2026-12-26 09:38",
+      "dni_aktywnosci": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-24"
+      ],
+      "tematy": [
+        "Święta i przygotowania: życzenia i zwalona choinka",
+        "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Święta i przygotowania: życzenia i bombki",
+        "Pogoda i śnieg: śnieg w płynie",
+        "Pogoda i śnieg: śnieg w płynie i Elbląg",
+        "Wycieki danych i prywatność online: Chat Control 2.0",
+        "Święta i przygotowania: życzenia po północy",
+        "Sprzęt i oprogramowanie: companiony, Heltec, GAT i Wio Tracker L1"
+      ]
+    },
+    {
       "nick": "PL-VKNT",
       "imie": null,
       "miejscowosc": null,
@@ -3498,42 +3537,6 @@
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
         "Rozrywka, żarty i linki"
-      ]
-    },
-    {
-      "nick": "Wilk 🐺",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [
-        "Wio Tracker L1 Pro z OLED-em"
-      ],
-      "repeatery": [],
-      "opis": "Meldował odbiór sygnału do Zawoi (34-222), m.in. w pięciu hopach 23.12.2026; przypominał też o ustawieniu 2-byte.",
-      "pewnosc": "Wzmianki o Zawoi pochodzą z jego meldunków zasięgu; nie potwierdzono zamieszkania tam.",
-      "wiadomosci": 17,
-      "pierwszy": "2026-12-22 20:17",
-      "ostatni": "2026-12-25 22:20",
-      "dni_aktywnosci": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-24"
-      ],
-      "tematy": [
-        "Święta i przygotowania: życzenia i zwalona choinka",
-        "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Święta i przygotowania: życzenia i bombki",
-        "Pogoda i śnieg: śnieg w płynie",
-        "Pogoda i śnieg: śnieg w płynie i Elbląg",
-        "Wycieki danych i prywatność online: Chat Control 2.0",
-        "Święta i przygotowania: życzenia po północy",
-        "Sprzęt i oprogramowanie: companiony, Heltec, GAT i Wio Tracker L1"
       ]
     },
     {
@@ -3688,6 +3691,36 @@
       ]
     },
     {
+      "nick": "Edzina(meshpocket)🎺",
+      "imie": null,
+      "miejscowosc": "Trójmiasto",
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Użytkownik z Trójmiasta; 21.12.2026 przebywał na wycieczce w Warszawie i testował łączność z Kaszubami.",
+      "pewnosc": "miejscowość z własnej wiadomości",
+      "wiadomosci": 15,
+      "pierwszy": "2026-12-21 15:06",
+      "ostatni": "2026-12-26 09:09",
+      "dni_aktywnosci": [
+        "2026-12-21",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-21",
+        "2026-12-24"
+      ],
+      "tematy": [
+        "Testy zasięgu",
+        "Lokalne węzły i repeatery: kierunek RPT na Wzgórzu, GAT i node w aucie",
+        "Święta i przygotowania: kolędowanie i życzenia przed północą",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie"
+      ]
+    },
+    {
       "nick": "mark",
       "imie": null,
       "miejscowosc": null,
@@ -3815,36 +3848,6 @@
         "Lokalne węzły i repeatery",
         "Testy zasięgu",
         "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory"
-      ]
-    },
-    {
-      "nick": "Edzina(meshpocket)🎺",
-      "imie": null,
-      "miejscowosc": "Trójmiasto",
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Użytkownik z Trójmiasta; 21.12.2026 przebywał na wycieczce w Warszawie i testował łączność z Kaszubami.",
-      "pewnosc": "miejscowość z własnej wiadomości",
-      "wiadomosci": 14,
-      "pierwszy": "2026-12-21 15:06",
-      "ostatni": "2026-12-26 02:13",
-      "dni_aktywnosci": [
-        "2026-12-21",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-21",
-        "2026-12-24"
-      ],
-      "tematy": [
-        "Testy zasięgu",
-        "Lokalne węzły i repeatery: kierunek RPT na Wzgórzu, GAT i node w aucie",
-        "Święta i przygotowania: kolędowanie i życzenia przed północą",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie"
       ]
     },
     {
@@ -7422,6 +7425,28 @@
       "tematy": [
         "Święta i przygotowania: poranne życzenia",
         "Sprzęt i oprogramowanie: repeater XIAO, antena QOLTEC, Gat i RAK"
+      ]
+    },
+    {
+      "nick": "AdrK_C1",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Użytkownik repeatera zawieszonego około 9 m nad gruntem; ze względu na teren ma pokrycie głównie na południe, a ruch idzie przez Potok i Hutę.",
+      "pewnosc": "Tylko dane z własnych wiadomości; miejscowość niepodana.",
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-26 08:33",
+      "ostatni": "2026-12-26 09:13",
+      "dni_aktywnosci": [
+        "2026-12-26"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Sprzęt i oprogramowanie",
+        "Lokalne węzły i repeatery"
       ]
     }
   ]
