@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 19:57 Europe/Warsaw",
+ "generated": "2026-12-26 21:00 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -63,10 +63,10 @@
     },
     {
      "date": "2026-12-26",
-     "count": 8
+     "count": 9
     }
    ],
-   "total": 84,
+   "total": 85,
    "days": 15,
    "first": "2026-12-12",
    "last": "2026-12-26"
@@ -117,10 +117,10 @@
     },
     {
      "date": "2026-12-26",
-     "count": 3
+     "count": 4
     }
    ],
-   "total": 55,
+   "total": 56,
    "days": 11,
    "first": "2026-12-12",
    "last": "2026-12-26"
@@ -749,10 +749,10 @@
     },
     {
      "date": "2026-12-26",
-     "count": 1
+     "count": 2
     }
    ],
-   "total": 9,
+   "total": 10,
    "days": 9,
    "first": "2026-12-12",
    "last": "2026-12-26"
