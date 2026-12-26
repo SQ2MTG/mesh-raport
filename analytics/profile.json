@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 02:57 Europe/Warsaw",
+  "generated": "2026-12-26 03:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-26",
   "profiles": [
     {
@@ -1283,9 +1283,9 @@
       "repeatery": [],
       "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
       "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-      "wiadomosci": 63,
+      "wiadomosci": 64,
       "pierwszy": "2026-12-12 22:40",
-      "ostatni": "2026-12-25 19:29",
+      "ostatni": "2026-12-26 03:13",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1295,7 +1295,8 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-23"
