@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25 23:56 Europe/Warsaw",
+  "generated": "2026-12-26 01:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -110,12 +110,16 @@
         {
           "date": "2026-12-25",
           "count": 7
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1
         }
       ],
-      "total": 52,
-      "days": 10,
+      "total": 53,
+      "days": 11,
       "first": "2026-12-12",
-      "last": "2026-12-25"
+      "last": "2026-12-26"
     },
     {
       "name": "Rozrywka, żarty i linki",
