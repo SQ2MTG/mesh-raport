@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 06:57 Europe/Warsaw",
+ "generated": "2026-12-26 07:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-26",
  "profiles": [
   {
@@ -350,9 +350,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci. Ma na imię Dominik; do pracy dojeżdża małym elektrykiem na 14-calowych kołach, także w deszczu. Współtworzy stronę radiomesh.pl.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 233,
+   "wiadomosci": 236,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-25 22:15",
+   "ostatni": "2026-12-26 07:56",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -366,7 +366,8 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-12",
@@ -377,7 +378,8 @@
     "2026-12-19",
     "2026-12-21",
     "2026-12-23",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "tematy": [
     "Boty, adverty i moderacja",
@@ -442,7 +444,8 @@
     "Ptaki i przyroda: ptaki przy karmniku",
     "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty i nowi użytkownicy",
     "Rozrywka, żarty i linki: rozpoznanie użytkownika testowego i Cardputer",
-    "Życie codzienne, praca i kuchnia: najedzeni i napici"
+    "Życie codzienne, praca i kuchnia: najedzeni i napici",
+    "Pogoda i śnieg: mrozy, rower do pracy i morsowanie"
    ]
   },
   {
@@ -758,9 +761,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
    "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-   "wiadomosci": 102,
+   "wiadomosci": 103,
    "pierwszy": "2026-12-13 07:30",
-   "ostatni": "2026-12-25 18:23",
+   "ostatni": "2026-12-26 07:14",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-14",
@@ -774,7 +777,8 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-16",
@@ -1283,9 +1287,9 @@
    "repeatery": [],
    "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
    "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-   "wiadomosci": 65,
+   "wiadomosci": 66,
    "pierwszy": "2026-12-12 22:40",
-   "ostatni": "2026-12-26 06:19",
+   "ostatni": "2026-12-26 07:36",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1425,9 +1429,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 57,
+   "wiadomosci": 59,
    "pierwszy": "2026-12-15 11:30",
-   "ostatni": "2026-12-25 22:08",
+   "ostatni": "2026-12-26 07:56",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
@@ -1439,7 +1443,8 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-17",
@@ -1473,7 +1478,8 @@
     "Mapa mesh i narzędzia sieciowe: strona radiomesh.pl",
     "Ptaki i przyroda: ptaki przy karmniku",
     "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty i nowi użytkownicy",
-    "Sprzęt i oprogramowanie: companiony, Heltec, GAT i Wio Tracker L1"
+    "Sprzęt i oprogramowanie: companiony, Heltec, GAT i Wio Tracker L1",
+    "Pogoda i śnieg: mrozy, rower do pracy i morsowanie"
    ]
   },
   {
@@ -2245,9 +2251,9 @@
    "repeatery": [],
    "opis": "Uczestnik raportujący odbiór z Łysuli i zasięg do Krosna.",
    "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "wiadomosci": 37,
+   "wiadomosci": 38,
    "pierwszy": "2026-12-17 04:17",
-   "ostatni": "2026-12-26 05:00",
+   "ostatni": "2026-12-26 07:55",
    "dni_aktywnosci": [
     "2026-12-17",
     "2026-12-18",
@@ -2272,7 +2278,8 @@
     "Testy zasięgu i sprzęt",
     "Pogoda i śnieg: ciepły i wietrzny niedzielny poranek, mgła w GDA i u EPOK🇵🇱 oraz słońce u Jenot",
     "Propagacja i anomalie sieci: trasy przez Liwocz i Łysulę, regiony i tryb oszczędzania energii",
-    "Rozrywka, żarty i linki: radiosondy z Popradu i Tarnowa, ONAIR i anteny"
+    "Rozrywka, żarty i linki: radiosondy z Popradu i Tarnowa, ONAIR i anteny",
+    "Pogoda i śnieg: mrozy, rower do pracy i morsowanie"
    ]
   },
   {
@@ -3599,9 +3606,9 @@
    ],
    "opis": "Deklaruje repeater, do którego doczepił powerbank; akumulator fabryczny 7000 mAh. Pracuje na nocnych dyżurach (dwa przed nim 18.12.2026).",
    "pewnosc": null,
-   "wiadomosci": 16,
+   "wiadomosci": 17,
    "pierwszy": "2026-12-12 08:28",
-   "ostatni": "2026-12-22 08:22",
+   "ostatni": "2026-12-26 07:21",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-16",
@@ -3609,7 +3616,8 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-26"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-16",
@@ -4782,16 +4790,17 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału Public; brak pewnych danych o imieniu, miejscowości, pracy i hobby z własnych wiadomości.",
    "pewnosc": null,
-   "wiadomosci": 10,
+   "wiadomosci": 11,
    "pierwszy": "2026-12-18 12:43",
-   "ostatni": "2026-12-25 20:26",
+   "ostatni": "2026-12-26 07:47",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
     "2026-12-22",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-20"
@@ -7195,13 +7204,14 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych z własnych wiadomości poza meldunkami odbioru i życzeniami świątecznymi.",
    "pewnosc": "brak danych",
-   "wiadomosci": 4,
+   "wiadomosci": 5,
    "pierwszy": "2026-12-13 11:12",
-   "ostatni": "2026-12-24 10:09",
+   "ostatni": "2026-12-26 07:42",
    "dni_aktywnosci": [
     "2026-12-13",
     "2026-12-16",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-26"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-24"
