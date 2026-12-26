@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 05:57 Europe/Warsaw",
+ "generated": "2026-12-26 06:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-26",
  "profiles": [
   {
@@ -1283,9 +1283,9 @@
    "repeatery": [],
    "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
    "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-   "wiadomosci": 64,
+   "wiadomosci": 65,
    "pierwszy": "2026-12-12 22:40",
-   "ostatni": "2026-12-26 03:13",
+   "ostatni": "2026-12-26 06:19",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1312,7 +1312,8 @@
     "Święta i przygotowania: kuchnia i pierwsza gwiazdka",
     "Rozrywka, żarty i linki: polityka i telewizja",
     "Święta i przygotowania: życzenia i bombki",
-    "Testy zasięgu"
+    "Testy zasięgu",
+    "Sprzęt i oprogramowanie: gotowy zestaw Seedstudio"
    ]
   },
   {
