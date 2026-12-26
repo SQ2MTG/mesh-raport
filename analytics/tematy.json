@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 05:57 Europe/Warsaw",
+ "generated": "2026-12-26 06:57 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -362,12 +362,16 @@
     {
      "date": "2026-12-25",
      "count": 4
+    },
+    {
+     "date": "2026-12-26",
+     "count": 1
     }
    ],
-   "total": 37,
-   "days": 12,
+   "total": 38,
+   "days": 13,
    "first": "2026-12-14",
-   "last": "2026-12-25"
+   "last": "2026-12-26"
   },
   {
    "name": "Pogoda i śnieg",
@@ -478,12 +482,16 @@
     {
      "date": "2026-12-25",
      "count": 1
+    },
+    {
+     "date": "2026-12-26",
+     "count": 1
     }
    ],
-   "total": 28,
-   "days": 10,
+   "total": 29,
+   "days": 11,
    "first": "2026-12-13",
-   "last": "2026-12-25"
+   "last": "2026-12-26"
   },
   {
    "name": "Raport mesh-raport i publikacja rozmów",
