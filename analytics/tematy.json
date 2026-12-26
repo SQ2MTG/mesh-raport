@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 08:57 Europe/Warsaw",
+  "generated": "2026-12-26 09:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -179,10 +179,10 @@
         },
         {
           "date": "2026-12-26",
-          "count": 1
+          "count": 2
         }
       ],
-      "total": 50,
+      "total": 51,
       "days": 14,
       "first": "2026-12-13",
       "last": "2026-12-26"
@@ -242,12 +242,16 @@
         {
           "date": "2026-12-25",
           "count": 1
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1
         }
       ],
-      "total": 42,
-      "days": 13,
+      "total": 43,
+      "days": 14,
       "first": "2026-12-13",
-      "last": "2026-12-25"
+      "last": "2026-12-26"
     },
     {
       "name": "Lokalne węzły i repeatery",
@@ -304,12 +308,16 @@
         {
           "date": "2026-12-24",
           "count": 6
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1
         }
       ],
-      "total": 41,
-      "days": 13,
+      "total": 42,
+      "days": 14,
       "first": "2026-12-12",
-      "last": "2026-12-24"
+      "last": "2026-12-26"
     },
     {
       "name": "Sprzęt i oprogramowanie",
@@ -365,10 +373,10 @@
         },
         {
           "date": "2026-12-26",
-          "count": 2
+          "count": 3
         }
       ],
-      "total": 39,
+      "total": 40,
       "days": 13,
       "first": "2026-12-14",
       "last": "2026-12-26"
