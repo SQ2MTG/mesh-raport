@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 09:57 Europe/Warsaw",
+  "generated": "2026-12-26 10:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -497,10 +497,10 @@
         },
         {
           "date": "2026-12-26",
-          "count": 1
+          "count": 2
         }
       ],
-      "total": 29,
+      "total": 30,
       "days": 11,
       "first": "2026-12-13",
       "last": "2026-12-26"
@@ -772,12 +772,16 @@
         {
           "date": "2026-12-17",
           "count": 3
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1
         }
       ],
-      "total": 7,
-      "days": 5,
+      "total": 8,
+      "days": 6,
       "first": "2026-12-13",
-      "last": "2026-12-17"
+      "last": "2026-12-26"
     },
     {
       "name": "Propagacja i anomalie sieci",
