@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 09:57 Europe/Warsaw",
+  "generated": "2026-12-26 10:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-26",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 405,
+      "wiadomosci": 406,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-25 22:38",
+      "ostatni": "2026-12-26 10:14",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -38,7 +38,8 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -121,7 +122,8 @@
         "Lokalne węzły i repeatery: nowy użytkownik i zasięg na wsi",
         "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF",
         "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF i companiony",
-        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory"
+        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
+        "Sprzęt i oprogramowanie: moc nadawania repeaterów"
       ]
     },
     {
@@ -625,6 +627,77 @@
       ]
     },
     {
+      "nick": "🤡CG-wir0ss",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Grudziądz",
+        "zrodlo": "nick"
+      },
+      "praca": "domofonowiec",
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
+      "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
+      "wiadomosci": 108,
+      "pierwszy": "2026-12-12 07:11",
+      "ostatni": "2026-12-26 10:21",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-13",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-22"
+      ],
+      "tematy": [
+        "Najaktywniejsi",
+        "Raport mesh-raport i publikacja rozmów",
+        "Meshtastic a MeshCore",
+        "Życie codzienne, praca i kuchnia",
+        "Boty, adverty i moderacja",
+        "Lokalne węzły i repeatery",
+        "Rozrywka, żarty i linki",
+        "Rozrywka, żarty i linki: bojowy nastrój",
+        "Rozrywka, żarty i linki: zdjęcie i kaszalot",
+        "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik",
+        "Rozrywka, żarty i linki: rola użytkownika, Betlejem i Bentley",
+        "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach",
+        "Święta i przygotowania: plany i barszcz przed Wigilią",
+        "Święta i przygotowania: przedświąteczny ruch i porządki",
+        "Boty, adverty i moderacja: spór o lokalizację GPS i przeprosiny",
+        "Święta i przygotowania: kuchnia i pierwsza gwiazdka",
+        "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
+        "Regiony MeshCore: regiony na Public i kanał #polska",
+        "Rozrywka, żarty i linki: życzenia i żart o Rumunii",
+        "Życie codzienne, praca i kuchnia: gotówka i zapasy",
+        "Życie codzienne, praca i kuchnia: gotówka, zapasy i wigilia",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Rozrywka, żarty i linki: polityka i telewizja",
+        "Testy zasięgu",
+        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony",
+        "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
+        "Lokalne węzły i repeatery: pokrycie wybrzeża, limit kontaktów i antena w aucie",
+        "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF",
+        "Sprzęt i oprogramowanie: moc nadawania repeaterów",
+        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D"
+      ]
+    },
+    {
       "nick": "PL-KGR-LIP²🚶‍♂️🛻",
       "imie": null,
       "miejscowosc": {
@@ -748,74 +821,6 @@
         "Rozrywka, żarty i linki: kolędy po pasterce",
         "Rozrywka, żarty i linki: kolędy, cola i kostki lodu",
         "Ustawienia 2-byte / ścieżki: wieczorne testy i przypomnienia o 2B"
-      ]
-    },
-    {
-      "nick": "🤡CG-wir0ss",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Grudziądz",
-        "zrodlo": "nick"
-      },
-      "praca": "domofonowiec",
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
-      "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-      "wiadomosci": 102,
-      "pierwszy": "2026-12-12 07:11",
-      "ostatni": "2026-12-25 09:33",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-13",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-22"
-      ],
-      "tematy": [
-        "Najaktywniejsi",
-        "Raport mesh-raport i publikacja rozmów",
-        "Meshtastic a MeshCore",
-        "Życie codzienne, praca i kuchnia",
-        "Boty, adverty i moderacja",
-        "Lokalne węzły i repeatery",
-        "Rozrywka, żarty i linki",
-        "Rozrywka, żarty i linki: bojowy nastrój",
-        "Rozrywka, żarty i linki: zdjęcie i kaszalot",
-        "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik",
-        "Rozrywka, żarty i linki: rola użytkownika, Betlejem i Bentley",
-        "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach",
-        "Święta i przygotowania: plany i barszcz przed Wigilią",
-        "Święta i przygotowania: przedświąteczny ruch i porządki",
-        "Boty, adverty i moderacja: spór o lokalizację GPS i przeprosiny",
-        "Święta i przygotowania: kuchnia i pierwsza gwiazdka",
-        "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
-        "Regiony MeshCore: regiony na Public i kanał #polska",
-        "Rozrywka, żarty i linki: życzenia i żart o Rumunii",
-        "Życie codzienne, praca i kuchnia: gotówka i zapasy",
-        "Życie codzienne, praca i kuchnia: gotówka, zapasy i wigilia",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Rozrywka, żarty i linki: polityka i telewizja",
-        "Testy zasięgu",
-        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony",
-        "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
-        "Lokalne węzły i repeatery: pokrycie wybrzeża, limit kontaktów i antena w aucie",
-        "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF"
       ]
     },
     {
@@ -1040,15 +1045,16 @@
       "repeatery": [],
       "opis": "Użytkownik kanału Public; imię i miejscowość wynikają z nicku.",
       "pewnosc": "Imię i miejscowość wg nicku.",
-      "wiadomosci": 77,
+      "wiadomosci": 79,
       "pierwszy": "2026-12-20 08:54",
-      "ostatni": "2026-12-25 22:01",
+      "ostatni": "2026-12-26 10:11",
       "dni_aktywnosci": [
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-20",
@@ -1072,7 +1078,8 @@
         "Rozrywka, żarty i linki: plan postawienia",
         "Życie codzienne, praca i kuchnia: sałatki, zrazy i naprawa lodówki",
         "Życie codzienne, praca i kuchnia: pierogi i sałatki",
-        "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF"
+        "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF",
+        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D"
       ]
     },
     {
@@ -1265,9 +1272,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-      "wiadomosci": 67,
+      "wiadomosci": 68,
       "pierwszy": "2026-12-15 11:30",
-      "ostatni": "2026-12-26 09:52",
+      "ostatni": "2026-12-26 09:58",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -1317,7 +1324,8 @@
         "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty i nowi użytkownicy",
         "Sprzęt i oprogramowanie: companiony, Heltec, GAT i Wio Tracker L1",
         "Pogoda i śnieg: mrozy, rower do pracy i morsowanie",
-        "Sprzęt i oprogramowanie: repeater XIAO, antena QOLTEC, Gat i RAK"
+        "Sprzęt i oprogramowanie: repeater XIAO, antena QOLTEC, Gat i RAK",
+        "Lokalne węzły i repeatery: wysokość, pokrycie na południe i nowi sąsiedzi"
       ]
     },
     {
@@ -1765,16 +1773,17 @@
       "praca": null,
       "hobby": [],
       "urzadzenia": [
-        "ThinkNode M1"
+        "ThinkNode M1",
+        "jedno ogniwo w repeaterze (ładowane ok. raz w roku)"
       ],
       "repeatery": [
         "własny repeater (Pszczółki, chwilowo zdjęty)"
       ],
       "opis": "Uczestnik z Pszczółek z ThinkNode M1 i własnym (chwilowo zdjętym) repeaterem. Za domem ma sosnę oświetloną 200 metrami lampek, widoczną z pociągu na trasie Gdynia–Tczew; w domu trwa u niego remont.",
       "pewnosc": "Miejscowość wprost w nicku.",
-      "wiadomosci": 48,
+      "wiadomosci": 50,
       "pierwszy": "2026-12-12 20:04",
-      "ostatni": "2026-12-25 11:36",
+      "ostatni": "2026-12-26 10:42",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1785,7 +1794,8 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -1808,7 +1818,8 @@
         "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
         "Lokalne węzły i repeatery: nowi użytkownicy i strategiczne punkty na Żuławach",
         "Lokalne węzły i repeatery: pokrycie wybrzeża, limit kontaktów i antena w aucie",
-        "Lokalne węzły i repeatery: kierunek RPT na Wzgórzu, GAT i node w aucie"
+        "Lokalne węzły i repeatery: kierunek RPT na Wzgórzu, GAT i node w aucie",
+        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D"
       ]
     },
     {
@@ -2023,6 +2034,48 @@
         "Pogoda i śnieg: śnieg w płynie",
         "Życie codzienne, praca i kuchnia: nocne czuwanie",
         "Pogoda i śnieg: śnieg w płynie i Elbląg"
+      ]
+    },
+    {
+      "nick": "Rigrep 🦆",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [
+        "DIY / własnoręczne konstrukcje"
+      ],
+      "urzadzenia": [],
+      "repeatery": [
+        "własny repeater"
+      ],
+      "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
+      "wiadomosci": 41,
+      "pierwszy": "2026-12-22 13:01",
+      "ostatni": "2026-12-26 10:12",
+      "dni_aktywnosci": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-25"
+      ],
+      "tematy": [
+        "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct",
+        "Prywatne wiadomości i kontakt: companion, wizytówka i kontakty",
+        "Ustawienia 2-byte / ścieżki",
+        "Testy zasięgu",
+        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony",
+        "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty i nowi użytkownicy",
+        "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych",
+        "Regiony MeshCore: Lubelszczyzna, generator regionów i repeater SOP_DW_RPT",
+        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
+        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D"
       ]
     },
     {
@@ -2382,6 +2435,45 @@
       ]
     },
     {
+      "nick": "dnb8☕️",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [
+        "companion (wersja 1.15)"
+      ],
+      "repeatery": [],
+      "opis": "Użytkownik companion w wersji 1.15; 20.12.2026 dnb8☕️ pytał o sens aktualizacji oprogramowania companion. Pytał o tani YouTube Premium bez reklam; SmartTube na telewizorze i Morphe na telefonie według niego się zacinają.",
+      "pewnosc": null,
+      "wiadomosci": 36,
+      "pierwszy": "2026-12-20 09:32",
+      "ostatni": "2026-12-26 10:39",
+      "dni_aktywnosci": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-23"
+      ],
+      "tematy": [
+        "Sprzęt i oprogramowanie",
+        "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
+        "Rozrywka, żarty i linki: World of Tanks i niedzielny wieczór",
+        "Raport mesh-raport i publikacja rozmów: dalsza krytyka archiwizacji i profilowania",
+        "Sprzęt i oprogramowanie: YouTube Premium po taniości",
+        "Rozrywka, żarty i linki: rola użytkownika, Betlejem i Bentley",
+        "Rozrywka, żarty i linki: żarty i magazyn energii",
+        "Pogoda i śnieg: brak śniegu i ciepło przed Wigilią"
+      ]
+    },
+    {
       "nick": "🏔Floodoo🚲⛰️",
       "imie": null,
       "miejscowosc": null,
@@ -2513,82 +2605,6 @@
         "Testy zasięgu między regionami",
         "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
         "Testy zasięgu"
-      ]
-    },
-    {
-      "nick": "dnb8☕️",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [
-        "companion (wersja 1.15)"
-      ],
-      "repeatery": [],
-      "opis": "Użytkownik companion w wersji 1.15; 20.12.2026 dnb8☕️ pytał o sens aktualizacji oprogramowania companion. Pytał o tani YouTube Premium bez reklam; SmartTube na telewizorze i Morphe na telefonie według niego się zacinają.",
-      "pewnosc": null,
-      "wiadomosci": 35,
-      "pierwszy": "2026-12-20 09:32",
-      "ostatni": "2026-12-25 20:23",
-      "dni_aktywnosci": [
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-25"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-23"
-      ],
-      "tematy": [
-        "Sprzęt i oprogramowanie",
-        "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
-        "Rozrywka, żarty i linki: World of Tanks i niedzielny wieczór",
-        "Raport mesh-raport i publikacja rozmów: dalsza krytyka archiwizacji i profilowania",
-        "Sprzęt i oprogramowanie: YouTube Premium po taniości",
-        "Rozrywka, żarty i linki: rola użytkownika, Betlejem i Bentley",
-        "Rozrywka, żarty i linki: żarty i magazyn energii",
-        "Pogoda i śnieg: brak śniegu i ciepło przed Wigilią"
-      ]
-    },
-    {
-      "nick": "Rigrep 🦆",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [
-        "własny repeater"
-      ],
-      "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
-      "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 34,
-      "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2026-12-25 22:38",
-      "dni_aktywnosci": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-25"
-      ],
-      "tematy": [
-        "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct",
-        "Prywatne wiadomości i kontakt: companion, wizytówka i kontakty",
-        "Ustawienia 2-byte / ścieżki",
-        "Testy zasięgu",
-        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony",
-        "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty i nowi użytkownicy",
-        "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych",
-        "Regiony MeshCore: Lubelszczyzna, generator regionów i repeater SOP_DW_RPT",
-        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory"
       ]
     },
     {
@@ -3063,6 +3079,38 @@
       ]
     },
     {
+      "nick": "Krzysiek SP2KRM",
+      "imie": "Krzysiek",
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [
+        "DIY / własnoręczne konstrukcje MeshCore",
+        "druk 3D (ramki do paneli)"
+      ],
+      "urzadzenia": [
+        "kontroler solarny Waveshare",
+        "panel słoneczny z Action",
+        "nRF52840 Pro Micro",
+        "radio Ebyte",
+        "pakiet 3,7 V ok. 10 Ah"
+      ],
+      "repeatery": [],
+      "opis": "Buduje własny repeater DIY: kontroler solarny Waveshare, panel z Action po usunięciu przetwornicy, nRF52840 Pro Micro i radio Ebyte; pakiet 3,7 V ok. 10 Ah wystarcza mu na ok. 10 dni pracy. Sam projektuje ramki 3D do paneli. Poleca też gotowy zestaw Seedstudio jako stabilny. Jeden z jego repeaterów wisi na parometrowym słupie przy ulicy.",
+      "pewnosc": "Imię z nicku; znak SP2 to tylko region.",
+      "wiadomosci": 21,
+      "pierwszy": "2026-12-18 00:33",
+      "ostatni": "2026-12-26 10:53",
+      "dni_aktywnosci": [
+        "2026-12-18",
+        "2026-12-26"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Sprzęt i oprogramowanie: gotowy zestaw Seedstudio",
+        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D"
+      ]
+    },
+    {
       "nick": "SQ2SIT-PORTABLE",
       "imie": null,
       "miejscowosc": null,
@@ -3130,6 +3178,40 @@
         "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
         "Testy zasięgu",
         "Święta i przygotowania: życzenia i bombki"
+      ]
+    },
+    {
+      "nick": "DWro",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [
+        "druk 3D (projekty ramek do paneli z Action)"
+      ],
+      "urzadzenia": [
+        "repeater na NRF z 4×18650 i panelem 5 W"
+      ],
+      "repeatery": [],
+      "opis": "brak danych",
+      "pewnosc": "brak danych",
+      "wiadomosci": 20,
+      "pierwszy": "2026-12-20 15:09",
+      "ostatni": "2026-12-26 10:29",
+      "dni_aktywnosci": [
+        "2026-12-20",
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-25"
+      ],
+      "tematy": [
+        "Boty, adverty i moderacja: prośba o advert",
+        "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF",
+        "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych",
+        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
+        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D"
       ]
     },
     {
@@ -3649,6 +3731,37 @@
       ]
     },
     {
+      "nick": "Edzina(meshpocket)🎺",
+      "imie": null,
+      "miejscowosc": "Trójmiasto",
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Użytkownik z Trójmiasta; 21.12.2026 przebywał na wycieczce w Warszawie i testował łączność z Kaszubami.",
+      "pewnosc": "miejscowość z własnej wiadomości",
+      "wiadomosci": 16,
+      "pierwszy": "2026-12-21 15:06",
+      "ostatni": "2026-12-26 10:24",
+      "dni_aktywnosci": [
+        "2026-12-21",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-21",
+        "2026-12-24"
+      ],
+      "tematy": [
+        "Testy zasięgu",
+        "Lokalne węzły i repeatery: kierunek RPT na Wzgórzu, GAT i node w aucie",
+        "Święta i przygotowania: kolędowanie i życzenia przed północą",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D"
+      ]
+    },
+    {
       "nick": "Jekamon",
       "imie": null,
       "miejscowosc": {
@@ -3688,36 +3801,6 @@
         "Testy zasięgu i sprzęt",
         "Testy zasięgu nocne i poranne",
         "Wysyłanie i ponawianie wiadomości"
-      ]
-    },
-    {
-      "nick": "Edzina(meshpocket)🎺",
-      "imie": null,
-      "miejscowosc": "Trójmiasto",
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Użytkownik z Trójmiasta; 21.12.2026 przebywał na wycieczce w Warszawie i testował łączność z Kaszubami.",
-      "pewnosc": "miejscowość z własnej wiadomości",
-      "wiadomosci": 15,
-      "pierwszy": "2026-12-21 15:06",
-      "ostatni": "2026-12-26 09:09",
-      "dni_aktywnosci": [
-        "2026-12-21",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-21",
-        "2026-12-24"
-      ],
-      "tematy": [
-        "Testy zasięgu",
-        "Lokalne węzły i repeatery: kierunek RPT na Wzgórzu, GAT i node w aucie",
-        "Święta i przygotowania: kolędowanie i życzenia przed północą",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie"
       ]
     },
     {
@@ -3977,36 +4060,6 @@
       "tematy": [
         "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
         "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony"
-      ]
-    },
-    {
-      "nick": "DWro",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [
-        "repeater na NRF z 4×18650 i panelem 5 W"
-      ],
-      "repeatery": [],
-      "opis": "brak danych",
-      "pewnosc": "brak danych",
-      "wiadomosci": 13,
-      "pierwszy": "2026-12-20 15:09",
-      "ostatni": "2026-12-25 22:21",
-      "dni_aktywnosci": [
-        "2026-12-20",
-        "2026-12-23",
-        "2026-12-25"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-25"
-      ],
-      "tematy": [
-        "Boty, adverty i moderacja: prośba o advert",
-        "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF",
-        "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych",
-        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory"
       ]
     },
     {
