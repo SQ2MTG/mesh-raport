@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25 23:56 Europe/Warsaw",
-  "range": "2026-12-12 – 2026-12-25",
+  "generated": "2026-12-26 01:57 Europe/Warsaw",
+  "range": "2026-12-12 – 2026-12-26",
   "profiles": [
     {
       "nick": "RED-01 SOLAR-YAGI",
@@ -951,9 +951,9 @@
       ],
       "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
       "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-      "wiadomosci": 81,
+      "wiadomosci": 82,
       "pierwszy": "2026-12-12 10:45",
-      "ostatni": "2026-12-25 22:17",
+      "ostatni": "2026-12-26 01:41",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -968,7 +968,8 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -976,7 +977,8 @@
         "2026-12-15",
         "2026-12-18",
         "2026-12-20",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-26"
       ],
       "tematy": [
         "Anteny",
