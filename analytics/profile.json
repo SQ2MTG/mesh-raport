@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 17:00 Europe/Warsaw",
+ "generated": "2026-12-26 17:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-26",
  "profiles": [
   {
@@ -21,9 +21,9 @@
    ],
    "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
    "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-   "wiadomosci": 420,
+   "wiadomosci": 425,
    "pierwszy": "2026-12-12 08:24",
-   "ostatni": "2026-12-26 16:23",
+   "ostatni": "2026-12-26 17:54",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -128,7 +128,8 @@
     "Życie codzienne, praca i kuchnia: święta, spacer i rower",
     "Sprzęt i oprogramowanie: firmware 1.19 na Xiao NRF",
     "Lokalne węzły i repeatery: słaby zasięg w Osowej i repeater",
-    "Święta i przygotowania: popołudniowe życzenia i przesilenie"
+    "Święta i przygotowania: popołudniowe życzenia i przesilenie",
+    "Pogoda i śnieg: wieczorna pogoda i brak śniegu"
    ]
   },
   {
@@ -244,9 +245,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 263,
+   "wiadomosci": 264,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-26 16:06",
+   "ostatni": "2026-12-26 17:55",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -339,7 +340,8 @@
     "Rozrywka, żarty i linki: kac po świętach i pingwiny",
     "Rozrywka, żarty i linki: komendy i chemia",
     "Życie codzienne, praca i kuchnia: święta, spacer i rower",
-    "Lokalne węzły i repeatery: słaby zasięg w Osowej i repeater"
+    "Lokalne węzły i repeatery: słaby zasięg w Osowej i repeater",
+    "Pogoda i śnieg: wieczorna pogoda i brak śniegu"
    ]
   },
   {
@@ -2406,6 +2408,52 @@
    ]
   },
   {
+   "nick": "Zdrovo Ibn Yentea🐞",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [
+    "node na przyssawce na bocznej szybie auta, domowa antena pętlowa"
+   ],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": "Brak pewnych danych z własnych wiadomości; żartobliwe deklaracje o pochodzeniu i gościnnych występach z Warszawy pominięto jako niepewne.",
+   "wiadomosci": 38,
+   "pierwszy": "2026-12-23 22:20",
+   "ostatni": "2026-12-26 17:55",
+   "dni_aktywnosci": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-24",
+    "2026-12-25"
+   ],
+   "tematy": [
+    "Rozrywka, żarty i linki: znaczenie słowa zdrovo",
+    "Rozrywka, żarty i linki: życzenia i żart o Rumunii",
+    "Święta i przygotowania: życzenia i bombki",
+    "Życie codzienne, praca i kuchnia: przeprosiny w Wigilię",
+    "Rozrywka, żarty i linki: spór o nienawiść i humanizm",
+    "Życie codzienne, praca i kuchnia: nocne czuwanie",
+    "Życie codzienne, praca i kuchnia: majonez do sałatki i śledzie w oleju",
+    "Rozrywka, żarty i linki: choinka z poddasza",
+    "Rozrywka, żarty i linki: choinka z poddasza i kobiety na kanale",
+    "Rozrywka, żarty i linki: polityka i telewizja",
+    "Życie codzienne, praca i kuchnia: przejedzenie po wieczerzy",
+    "Lokalne węzły i repeatery: pokrycie wybrzeża, limit kontaktów i antena w aucie",
+    "Lokalne węzły i repeatery: kierunek RPT na Wzgórzu, GAT i node w aucie",
+    "Święta i przygotowania: kolędowanie i życzenia przed północą",
+    "Pogoda i śnieg: poranne pytanie o bałwana",
+    "Życie codzienne, praca i kuchnia: pierogi i sałatki",
+    "Życie codzienne, praca i kuchnia: święta, spacer i rower",
+    "Pogoda i śnieg: wieczorna pogoda i brak śniegu"
+   ]
+  },
+  {
    "nick": "Paulina 🐝",
    "imie": "Paulina",
    "miejscowosc": null,
@@ -2448,6 +2496,45 @@
     "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF i companiony",
     "Życie codzienne, praca i kuchnia: najedzeni i napici",
     "Sprzęt i oprogramowanie: companiony, Heltec, GAT i Wio Tracker L1"
+   ]
+  },
+  {
+   "nick": "dnb8☕️",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [
+    "companion (wersja 1.15)"
+   ],
+   "repeatery": [],
+   "opis": "Użytkownik companion w wersji 1.15; 20.12.2026 dnb8☕️ pytał o sens aktualizacji oprogramowania companion. Pytał o tani YouTube Premium bez reklam; SmartTube na telewizorze i Morphe na telefonie według niego się zacinają.",
+   "pewnosc": null,
+   "wiadomosci": 37,
+   "pierwszy": "2026-12-20 09:32",
+   "ostatni": "2026-12-26 17:27",
+   "dni_aktywnosci": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-23"
+   ],
+   "tematy": [
+    "Sprzęt i oprogramowanie",
+    "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
+    "Rozrywka, żarty i linki: World of Tanks i niedzielny wieczór",
+    "Raport mesh-raport i publikacja rozmów: dalsza krytyka archiwizacji i profilowania",
+    "Sprzęt i oprogramowanie: YouTube Premium po taniości",
+    "Rozrywka, żarty i linki: rola użytkownika, Betlejem i Bentley",
+    "Rozrywka, żarty i linki: żarty i magazyn energii",
+    "Pogoda i śnieg: brak śniegu i ciepło przed Wigilią"
    ]
   },
   {
@@ -2537,45 +2624,6 @@
     "Ogrzewanie domu",
     "Święta i przygotowania: życzenia i bombki",
     "Życie codzienne, praca i kuchnia: zaproszenie na szklankę"
-   ]
-  },
-  {
-   "nick": "dnb8☕️",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [
-    "companion (wersja 1.15)"
-   ],
-   "repeatery": [],
-   "opis": "Użytkownik companion w wersji 1.15; 20.12.2026 dnb8☕️ pytał o sens aktualizacji oprogramowania companion. Pytał o tani YouTube Premium bez reklam; SmartTube na telewizorze i Morphe na telefonie według niego się zacinają.",
-   "pewnosc": null,
-   "wiadomosci": 36,
-   "pierwszy": "2026-12-20 09:32",
-   "ostatni": "2026-12-26 10:39",
-   "dni_aktywnosci": [
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-23"
-   ],
-   "tematy": [
-    "Sprzęt i oprogramowanie",
-    "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
-    "Rozrywka, żarty i linki: World of Tanks i niedzielny wieczór",
-    "Raport mesh-raport i publikacja rozmów: dalsza krytyka archiwizacji i profilowania",
-    "Sprzęt i oprogramowanie: YouTube Premium po taniości",
-    "Rozrywka, żarty i linki: rola użytkownika, Betlejem i Bentley",
-    "Rozrywka, żarty i linki: żarty i magazyn energii",
-    "Pogoda i śnieg: brak śniegu i ciepło przed Wigilią"
    ]
   },
   {
@@ -2712,51 +2760,6 @@
     "Anteny",
     "Lot do Tromsø",
     "Testy zasięgu"
-   ]
-  },
-  {
-   "nick": "Zdrovo Ibn Yentea🐞",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [
-    "node na przyssawce na bocznej szybie auta, domowa antena pętlowa"
-   ],
-   "repeatery": [],
-   "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-   "pewnosc": "Brak pewnych danych z własnych wiadomości; żartobliwe deklaracje o pochodzeniu i gościnnych występach z Warszawy pominięto jako niepewne.",
-   "wiadomosci": 33,
-   "pierwszy": "2026-12-23 22:20",
-   "ostatni": "2026-12-26 14:41",
-   "dni_aktywnosci": [
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-24",
-    "2026-12-25"
-   ],
-   "tematy": [
-    "Rozrywka, żarty i linki: znaczenie słowa zdrovo",
-    "Rozrywka, żarty i linki: życzenia i żart o Rumunii",
-    "Święta i przygotowania: życzenia i bombki",
-    "Życie codzienne, praca i kuchnia: przeprosiny w Wigilię",
-    "Rozrywka, żarty i linki: spór o nienawiść i humanizm",
-    "Życie codzienne, praca i kuchnia: nocne czuwanie",
-    "Życie codzienne, praca i kuchnia: majonez do sałatki i śledzie w oleju",
-    "Rozrywka, żarty i linki: choinka z poddasza",
-    "Rozrywka, żarty i linki: choinka z poddasza i kobiety na kanale",
-    "Rozrywka, żarty i linki: polityka i telewizja",
-    "Życie codzienne, praca i kuchnia: przejedzenie po wieczerzy",
-    "Lokalne węzły i repeatery: pokrycie wybrzeża, limit kontaktów i antena w aucie",
-    "Lokalne węzły i repeatery: kierunek RPT na Wzgórzu, GAT i node w aucie",
-    "Święta i przygotowania: kolędowanie i życzenia przed północą",
-    "Pogoda i śnieg: poranne pytanie o bałwana",
-    "Życie codzienne, praca i kuchnia: pierogi i sałatki",
-    "Życie codzienne, praca i kuchnia: święta, spacer i rower"
    ]
   },
   {
@@ -3330,6 +3333,38 @@
    ]
   },
   {
+   "nick": "KT-RC52-BŁONIE",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Błonie (k. Tarnowa)",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [
+    "companion USB pod Home Assistant"
+   ],
+   "repeatery": [],
+   "opis": "Uczestnik z Błonia koło Tarnowa; używa companiona USB podpiętego pod Home Assistant.",
+   "pewnosc": "Błonie w nicku; Tarnów w własnych powitaniach.",
+   "wiadomosci": 20,
+   "pierwszy": "2026-12-14 18:34",
+   "ostatni": "2026-12-26 17:52",
+   "dni_aktywnosci": [
+    "2026-12-14",
+    "2026-12-26"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Anteny: moc companiona",
+    "Home Assistant",
+    "Najaktywniejsi",
+    "Ustawienia 2-byte / ścieżki",
+    "Lokalne węzły i repeatery",
+    "Room servery i kanały: kanały hashtagowe #test i #bot"
+   ]
+  },
+  {
    "nick": "MK-LoRa",
    "imie": null,
    "miejscowosc": null,
@@ -3737,36 +3772,6 @@
     "Życie codzienne, praca i kuchnia: koniec pracy Jenot i poranek PL-KGR-LIP²🚶‍♂️🛻",
     "Boty, adverty i moderacja: domyślna konfiguracja, flood i spam",
     "Propagacja i anomalie sieci: wiadomości z #wroclaw"
-   ]
-  },
-  {
-   "nick": "KT-RC52-BŁONIE",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Błonie (k. Tarnowa)",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [
-    "companion USB pod Home Assistant"
-   ],
-   "repeatery": [],
-   "opis": "Uczestnik z Błonia koło Tarnowa; używa companiona USB podpiętego pod Home Assistant.",
-   "pewnosc": "Błonie w nicku; Tarnów w własnych powitaniach.",
-   "wiadomosci": 16,
-   "pierwszy": "2026-12-14 18:34",
-   "ostatni": "2026-12-14 22:26",
-   "dni_aktywnosci": [
-    "2026-12-14"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Anteny: moc companiona",
-    "Home Assistant",
-    "Najaktywniejsi",
-    "Ustawienia 2-byte / ścieżki",
-    "Lokalne węzły i repeatery"
    ]
   },
   {
