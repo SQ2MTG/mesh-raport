@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 01:57 Europe/Warsaw",
+  "generated": "2026-12-26 02:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-26",
   "profiles": [
     {
@@ -824,9 +824,9 @@
       "repeatery": [],
       "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
       "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-      "wiadomosci": 97,
+      "wiadomosci": 98,
       "pierwszy": "2026-12-12 00:55",
-      "ostatni": "2026-12-25 22:37",
+      "ostatni": "2026-12-26 02:11",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -839,7 +839,8 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13",
@@ -863,7 +864,8 @@
         "Życie codzienne, praca i kuchnia: koniec pracy i wolne święta",
         "Rozrywka, żarty i linki: choinka z poddasza i kobiety na kanale",
         "Święta i przygotowania: życzenia i bombki",
-        "Życie codzienne, praca i kuchnia: przeprosiny w Wigilię"
+        "Życie codzienne, praca i kuchnia: przeprosiny w Wigilię",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie"
       ]
     },
     {
@@ -879,9 +881,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
       "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-      "wiadomosci": 96,
+      "wiadomosci": 97,
       "pierwszy": "2026-12-12 01:47",
-      "ostatni": "2026-12-25 01:35",
+      "ostatni": "2026-12-26 02:30",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -896,11 +898,13 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-26"
       ],
       "tematy": [
         "Anteny: ATK-10 i rurki pod antenę",
@@ -933,7 +937,8 @@
         "Rozrywka, żarty i linki: żarty o ORMO i ZOMO",
         "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
         "Święta i przygotowania: kolędowanie i życzenia przed północą",
-        "Święta i przygotowania: życzenia po północy"
+        "Święta i przygotowania: życzenia po północy",
+        "Rozrywka, żarty i linki: krótkie nocne reakcje"
       ]
     },
     {
@@ -951,9 +956,9 @@
       ],
       "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
       "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-      "wiadomosci": 82,
+      "wiadomosci": 83,
       "pierwszy": "2026-12-12 10:45",
-      "ostatni": "2026-12-26 01:41",
+      "ostatni": "2026-12-26 02:20",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1482,9 +1487,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Nowego Sącza (raport 5h Sącz).",
       "pewnosc": "Sącz z własnego raportu zasięgu.",
-      "wiadomosci": 55,
+      "wiadomosci": 56,
       "pierwszy": "2026-12-12 07:41",
-      "ostatni": "2026-12-25 21:59",
+      "ostatni": "2026-12-26 02:48",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1495,11 +1500,13 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-21",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-26"
       ],
       "tematy": [
         "Mapa mesh i narzędzia sieciowe",
@@ -1519,7 +1526,8 @@
         "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty",
         "Ptaki i przyroda: ptaki przy karmniku",
         "Rozrywka, żarty i linki: rozpoznanie użytkownika testowego i Cardputer",
-        "Sprzęt i oprogramowanie: companiony, Heltec, GAT i Wio Tracker L1"
+        "Sprzęt i oprogramowanie: companiony, Heltec, GAT i Wio Tracker L1",
+        "Rozrywka, żarty i linki: krótkie nocne reakcje"
       ]
     },
     {
@@ -3928,13 +3936,14 @@
       "repeatery": [],
       "opis": "Użytkownik z Trójmiasta; 21.12.2026 przebywał na wycieczce w Warszawie i testował łączność z Kaszubami.",
       "pewnosc": "miejscowość z własnej wiadomości",
-      "wiadomosci": 13,
+      "wiadomosci": 14,
       "pierwszy": "2026-12-21 15:06",
-      "ostatni": "2026-12-25 22:05",
+      "ostatni": "2026-12-26 02:13",
       "dni_aktywnosci": [
         "2026-12-21",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-26"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-21",
@@ -3943,7 +3952,8 @@
       "tematy": [
         "Testy zasięgu",
         "Lokalne węzły i repeatery: kierunek RPT na Wzgórzu, GAT i node w aucie",
-        "Święta i przygotowania: kolędowanie i życzenia przed północą"
+        "Święta i przygotowania: kolędowanie i życzenia przed północą",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie"
       ]
     },
     {
