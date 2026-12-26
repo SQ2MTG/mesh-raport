@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26 17:00 Europe/Warsaw",
+ "generated": "2026-12-26 17:57 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -117,10 +117,10 @@
     },
     {
      "date": "2026-12-26",
-     "count": 2
+     "count": 3
     }
    ],
-   "total": 54,
+   "total": 55,
    "days": 11,
    "first": "2026-12-12",
    "last": "2026-12-26"
@@ -447,10 +447,10 @@
     },
     {
      "date": "2026-12-26",
-     "count": 2
+     "count": 3
     }
    ],
-   "total": 30,
+   "total": 31,
    "days": 15,
    "first": "2026-12-12",
    "last": "2026-12-26"
@@ -746,12 +746,16 @@
     {
      "date": "2026-12-25",
      "count": 1
+    },
+    {
+     "date": "2026-12-26",
+     "count": 1
     }
    ],
-   "total": 8,
-   "days": 8,
+   "total": 9,
+   "days": 9,
    "first": "2026-12-12",
-   "last": "2026-12-25"
+   "last": "2026-12-26"
   },
   {
    "name": "Zasilanie solarne i akumulatory",
@@ -918,12 +922,16 @@
     {
      "date": "2026-12-22",
      "count": 1
+    },
+    {
+     "date": "2026-12-26",
+     "count": 1
     }
    ],
-   "total": 4,
-   "days": 4,
+   "total": 5,
+   "days": 5,
    "first": "2026-12-13",
-   "last": "2026-12-22"
+   "last": "2026-12-26"
   },
   {
    "name": "Home Assistant",
