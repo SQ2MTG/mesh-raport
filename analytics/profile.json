@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 20:57 Europe/Warsaw",
+ "generated": "2026-12-27 21:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-27",
  "profiles": [
   {
@@ -164,9 +164,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 284,
+   "wiadomosci": 285,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-27 20:38",
+   "ostatni": "2026-12-27 21:02",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -272,7 +272,8 @@
     "Rozrywka, żarty i linki: pożegnanie i pozdrowienia z trasy",
     "Testy zasięgu: odbiór ROB SP2RZ",
     "Rozrywka, żarty i linki: żarty o jedzeniu dla wszystkich",
-    "Testy zasięgu: wieczorny test, hopy i niedziałający priv"
+    "Testy zasięgu: wieczorny test, hopy i niedziałający priv",
+    "Życie codzienne, praca i kuchnia: wolny tydzień kontra praca w poniedziałek"
    ]
   },
   {
@@ -389,9 +390,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci. Ma na imię Dominik; do pracy dojeżdża małym elektrykiem na 14-calowych kołach, także w deszczu. Współtworzy stronę radiomesh.pl.",
    "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-   "wiadomosci": 276,
+   "wiadomosci": 278,
    "pierwszy": "2026-12-12 07:33",
-   "ostatni": "2026-12-27 19:08",
+   "ostatni": "2026-12-27 21:51",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -500,7 +501,8 @@
     "Sprzęt i oprogramowanie: WebUI i zdjęcie z trasy",
     "Testy zasięgu: prośba o ponowną wysyłkę",
     "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
-    "Społeczność MeshCore: dlaczego MeshCore"
+    "Społeczność MeshCore: dlaczego MeshCore",
+    "Testy zasięgu: wieczorne jedynki"
    ]
   },
   {
@@ -1125,9 +1127,9 @@
    ],
    "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
    "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-   "wiadomosci": 98,
+   "wiadomosci": 99,
    "pierwszy": "2026-12-12 10:45",
-   "ostatni": "2026-12-27 20:37",
+   "ostatni": "2026-12-27 21:07",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1200,7 +1202,8 @@
     "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
     "Regiony MeshCore: wyłączenie #pl i odbiór Witomino",
     "Testy zasięgu: sygnał do Rzeszowa i scope",
-    "Testy zasięgu: wieczorny test, hopy i niedziałający priv"
+    "Testy zasięgu: wieczorny test, hopy i niedziałający priv",
+    "Życie codzienne, praca i kuchnia: wolny tydzień kontra praca w poniedziałek"
    ]
   },
   {
@@ -1939,9 +1942,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdyni; przed świętami wędzi wędliny we własnej wędzarni. Companionem łapie repeater na Helu na 0-hop i Hel widzi z okna, choć działki leśne nie odpowiadają mu na 0-hop.",
    "pewnosc": "Gdynia z własnej wiadomości (companion łapie repeater na Helu na 0-hop, Hel widać z okna).",
-   "wiadomosci": 58,
+   "wiadomosci": 59,
    "pierwszy": "2026-12-12 22:53",
-   "ostatni": "2026-12-27 10:48",
+   "ostatni": "2026-12-27 21:05",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1981,7 +1984,8 @@
     "Życie codzienne, praca i kuchnia: pechowy dzień i otwarta Żabka",
     "Lokalne węzły i repeatery: słaby zasięg w Osowej i repeater",
     "Święta i przygotowania: popołudniowe życzenia i przesilenie",
-    "Testy zasięgu: repeater w Sopocie"
+    "Testy zasięgu: repeater w Sopocie",
+    "Życie codzienne, praca i kuchnia: wolny tydzień kontra praca w poniedziałek"
    ]
   },
   {
@@ -3895,9 +3899,9 @@
    "repeatery": [],
    "opis": "Uczestnik związany z Redą (wg nicku).",
    "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 19,
+   "wiadomosci": 20,
    "pierwszy": "2026-12-27 03:44",
-   "ostatni": "2026-12-27 20:03",
+   "ostatni": "2026-12-27 21:20",
    "dni_aktywnosci": [
     "2026-12-27"
    ],
@@ -4224,11 +4228,12 @@
     "Łączność awaryjna i blackout: alarm w Tomaszowie Lubelskim i zdarzenie koło Mircza",
     "Łączność awaryjna i blackout: pytanie o zdarzenie z wieczora",
     "Łączność awaryjna i blackout: alarm lotniczy i syreny",
-    "Testy zasięgu: sygnał do NodeSeba i test z Tomaszowa Lubelskiego"
+    "Testy zasięgu: sygnał do NodeSeba i test z Tomaszowa Lubelskiego",
+    "Loty i łączność z samolotu: samoloty NATO przy granicy"
    ],
-   "wiadomosci": 16,
+   "wiadomosci": 17,
    "pierwszy": "2026-12-26 12:18",
-   "ostatni": "2026-12-27 16:35",
+   "ostatni": "2026-12-27 21:22",
    "dni_aktywnosci": [
     "2026-12-26",
     "2026-12-27"
@@ -7638,9 +7643,9 @@
    "repeatery": [],
    "opis": "brak danych",
    "pewnosc": null,
-   "wiadomosci": 5,
+   "wiadomosci": 6,
    "pierwszy": "2026-12-14 16:58",
-   "ostatni": "2026-12-27 20:12",
+   "ostatni": "2026-12-27 21:56",
    "dni_aktywnosci": [
     "2026-12-14",
     "2026-12-16",
@@ -7651,7 +7656,8 @@
     "2026-12-27"
    ],
    "tematy": [
-    "Życie codzienne, praca i kuchnia: pytanie o godzinę"
+    "Życie codzienne, praca i kuchnia: pytanie o godzinę",
+    "Loty i łączność z samolotu: samoloty NATO przy granicy"
    ]
   },
   {
