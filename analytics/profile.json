@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27 13:57 Europe/Warsaw",
+  "generated": "2026-12-27 14:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-27",
   "profiles": [
     {
@@ -834,9 +834,9 @@
       "repeatery": [],
       "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
       "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-      "wiadomosci": 111,
+      "wiadomosci": 113,
       "pierwszy": "2026-12-12 06:12",
-      "ostatni": "2026-12-27 10:23",
+      "ostatni": "2026-12-27 14:54",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -881,7 +881,8 @@
         "Życie codzienne, praca i kuchnia: praca, imię i dojazd w deszczu",
         "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
         "Rozrywka, żarty i linki: poranny link z widokami",
-        "Sprzęt i oprogramowanie: wykrzykniki w aplikacji po podłączeniu"
+        "Sprzęt i oprogramowanie: wykrzykniki w aplikacji po podłączeniu",
+        "Życie codzienne, praca i kuchnia: u teścia i urwany zasięg"
       ]
     },
     {
@@ -897,9 +898,9 @@
       "repeatery": [],
       "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
       "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-      "wiadomosci": 106,
+      "wiadomosci": 108,
       "pierwszy": "2026-12-12 00:55",
-      "ostatni": "2026-12-27 13:02",
+      "ostatni": "2026-12-27 14:48",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -941,7 +942,8 @@
         "Święta i przygotowania: życzenia i bombki",
         "Życie codzienne, praca i kuchnia: przeprosiny w Wigilię",
         "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Życie codzienne, praca i kuchnia: mazurskie trunki i serniczek"
+        "Życie codzienne, praca i kuchnia: mazurskie trunki i serniczek",
+        "Ustawienia 2-byte / ścieżki: test i zmiana na 2-byte"
       ]
     },
     {
@@ -2157,9 +2159,9 @@
       ],
       "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 48,
+      "wiadomosci": 52,
       "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2026-12-27 13:47",
+      "ostatni": "2026-12-27 14:48",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23",
@@ -2185,7 +2187,9 @@
         "Regiony MeshCore: Lubelszczyzna, generator regionów i repeater SOP_DW_RPT",
         "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
         "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
-        "Lokalne węzły i repeatery: moc pod 1 W, Olszynki i łączność z Krakowem"
+        "Lokalne węzły i repeatery: moc pod 1 W, Olszynki i łączność z Krakowem",
+        "Ustawienia 2-byte / ścieżki: test i zmiana na 2-byte",
+        "Lokalne węzły i repeatery: kontakt do GDYNIA Witomino RPT"
       ]
     },
     {
@@ -2340,9 +2344,9 @@
       "repeatery": [],
       "opis": "Uczestnik raportujący odbiór z Łysuli i zasięg do Krosna.",
       "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-      "wiadomosci": 43,
+      "wiadomosci": 44,
       "pierwszy": "2026-12-17 04:17",
-      "ostatni": "2026-12-27 06:18",
+      "ostatni": "2026-12-27 14:56",
       "dni_aktywnosci": [
         "2026-12-17",
         "2026-12-18",
@@ -2375,7 +2379,8 @@
         "Święta i przygotowania: popołudniowe życzenia i przesilenie",
         "Życie codzienne, praca i kuchnia: nocne czuwanie",
         "Testy zasięgu: poranne sprawdzenie słyszalności",
-        "Rozrywka, żarty i linki: poranny link i wspomnienie Dortmundu"
+        "Rozrywka, żarty i linki: poranny link i wspomnienie Dortmundu",
+        "Życie codzienne, praca i kuchnia: u teścia i urwany zasięg"
       ]
     },
     {
@@ -4501,11 +4506,12 @@
       "repeatery": [],
       "opis": "brak danych",
       "pewnosc": "brak danych",
-      "wiadomosci": 13,
+      "wiadomosci": 14,
       "pierwszy": "2026-12-24 12:50",
-      "ostatni": "2026-12-24 13:49",
+      "ostatni": "2026-12-27 14:45",
       "dni_aktywnosci": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-27"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
