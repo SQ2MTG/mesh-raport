@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 20:57 Europe/Warsaw",
+ "generated": "2026-12-27 21:57 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -67,10 +67,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 19
+     "count": 20
     }
    ],
-   "total": 105,
+   "total": 106,
    "days": 16,
    "first": "2026-12-12",
    "last": "2026-12-27"
@@ -195,10 +195,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 13
+     "count": 14
     }
    ],
-   "total": 69,
+   "total": 70,
    "days": 12,
    "first": "2026-12-12",
    "last": "2026-12-27"
@@ -1080,12 +1080,16 @@
     {
      "date": "2026-12-15",
      "count": 1
+    },
+    {
+     "date": "2026-12-27",
+     "count": 1
     }
    ],
-   "total": 2,
-   "days": 2,
+   "total": 3,
+   "days": 3,
    "first": "2026-12-12",
-   "last": "2026-12-15"
+   "last": "2026-12-27"
   },
   {
    "name": "Wysyłanie i ponawianie wiadomości",
