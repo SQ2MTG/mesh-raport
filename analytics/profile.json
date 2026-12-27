@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27 03:00 Europe/Warsaw",
+  "generated": "2026-12-27 04:00 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-27",
   "profiles": [
     {
@@ -1151,9 +1151,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-      "wiadomosci": 77,
+      "wiadomosci": 78,
       "pierwszy": "2026-12-15 11:30",
-      "ostatni": "2026-12-26 21:41",
+      "ostatni": "2026-12-27 03:39",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -1166,7 +1166,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-17",
@@ -1174,7 +1175,8 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "tematy": [
         "Życie codzienne, praca i kuchnia: poranny start pracy",
@@ -1207,7 +1209,8 @@
         "Lokalne węzły i repeatery: wysokość, pokrycie na południe i nowi sąsiedzi",
         "Łączność awaryjna i blackout: alarm w Tomaszowie Lubelskim i zdarzenie koło Mircza",
         "Regiony MeshCore: regiony na repeaterach i trudny kontakt z Lublinem",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie"
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Rozrywka, żarty i linki: nocna nuda"
       ]
     },
     {
