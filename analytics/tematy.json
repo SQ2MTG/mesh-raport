@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 18:57 Europe/Warsaw",
+ "generated": "2026-12-27 19:57 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -67,10 +67,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 16
+     "count": 17
     }
    ],
-   "total": 102,
+   "total": 103,
    "days": 16,
    "first": "2026-12-12",
    "last": "2026-12-27"
@@ -137,10 +137,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 13
+     "count": 15
     }
    ],
-   "total": 66,
+   "total": 68,
    "days": 15,
    "first": "2026-12-13",
    "last": "2026-12-27"
@@ -195,10 +195,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 11
+     "count": 12
     }
    ],
-   "total": 67,
+   "total": 68,
    "days": 12,
    "first": "2026-12-12",
    "last": "2026-12-27"
@@ -265,10 +265,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 7
+     "count": 8
     }
    ],
-   "total": 54,
+   "total": 55,
    "days": 15,
    "first": "2026-12-12",
    "last": "2026-12-27"
@@ -667,10 +667,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 3
+     "count": 4
     }
    ],
-   "total": 13,
+   "total": 14,
    "days": 10,
    "first": "2026-12-12",
    "last": "2026-12-27"
@@ -1210,6 +1210,20 @@
    "days": 1,
    "first": "2026-12-25",
    "last": "2026-12-25"
+  },
+  {
+   "name": "Społeczność MeshCore",
+   "slug": "spolecznosc-meshcore",
+   "occurrences": [
+    {
+     "date": "2026-12-27",
+     "count": 1
+    }
+   ],
+   "total": 1,
+   "days": 1,
+   "first": "2026-12-27",
+   "last": "2026-12-27"
   }
  ]
 }
