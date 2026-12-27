@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27 05:57 Europe/Warsaw",
+  "generated": "2026-12-27 06:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-27",
   "profiles": [
     {
@@ -1778,9 +1778,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Zainstalował oprogramowanie jhueberta i aktualizował firmware przez LoRa, z czego był bardzo zadowolony.",
       "pewnosc": "brak danych",
-      "wiadomosci": 56,
+      "wiadomosci": 59,
       "pierwszy": "2026-12-14 11:42",
-      "ostatni": "2026-12-26 20:46",
+      "ostatni": "2026-12-27 06:36",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
@@ -1793,7 +1793,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-14",
@@ -1801,7 +1802,8 @@
         "2026-12-16",
         "2026-12-18",
         "2026-12-22",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "tematy": [
         "Lokalne węzły i repeatery: Koskowa i Włodawa",
@@ -1826,7 +1828,9 @@
         "Święta i przygotowania: życzenia i bombki",
         "Rozrywka, żarty i linki: rozpoznanie użytkownika testowego i Cardputer",
         "Łączność awaryjna i blackout: alarm w Tomaszowie Lubelskim i zdarzenie koło Mircza",
-        "Życie codzienne, praca i kuchnia: mazurskie trunki i serniczek"
+        "Życie codzienne, praca i kuchnia: mazurskie trunki i serniczek",
+        "Rozrywka, żarty i linki: poranny link i wspomnienie Dortmundu",
+        "Życie codzienne, praca i kuchnia: bezsenność o poranku"
       ]
     },
     {
@@ -2241,9 +2245,9 @@
       "repeatery": [],
       "opis": "Uczestnik raportujący odbiór z Łysuli i zasięg do Krosna.",
       "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-      "wiadomosci": 42,
+      "wiadomosci": 43,
       "pierwszy": "2026-12-17 04:17",
-      "ostatni": "2026-12-27 05:37",
+      "ostatni": "2026-12-27 06:18",
       "dni_aktywnosci": [
         "2026-12-17",
         "2026-12-18",
@@ -2275,7 +2279,8 @@
         "Pogoda i śnieg: mrozy, rower do pracy i morsowanie",
         "Święta i przygotowania: popołudniowe życzenia i przesilenie",
         "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Testy zasięgu: poranne sprawdzenie słyszalności"
+        "Testy zasięgu: poranne sprawdzenie słyszalności",
+        "Rozrywka, żarty i linki: poranny link i wspomnienie Dortmundu"
       ]
     },
     {
