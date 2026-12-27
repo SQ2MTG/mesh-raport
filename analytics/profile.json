@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27 04:00 Europe/Warsaw",
+  "generated": "2026-12-27 05:00 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-27",
   "profiles": [
     {
@@ -1360,9 +1360,9 @@
       "repeatery": [],
       "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
       "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-      "wiadomosci": 70,
+      "wiadomosci": 72,
       "pierwszy": "2026-12-12 22:40",
-      "ostatni": "2026-12-26 13:13",
+      "ostatni": "2026-12-27 04:39",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1373,7 +1373,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-27"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-23"
@@ -1392,7 +1393,8 @@
         "Testy zasięgu",
         "Sprzęt i oprogramowanie: gotowy zestaw Seedstudio",
         "Pogoda i śnieg: słońce za chmurami i ładowanie baterii",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie"
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Testy zasięgu: testy z Poznania bez scope i daleki odbiór"
       ]
     },
     {
@@ -8070,6 +8072,30 @@
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
         "Testy zasięgu: nocne pingi z Gdańska, morza i w stronę Warszawy"
+      ]
+    },
+    {
+      "nick": "I❤️Reda...RED-01 SOLAR-YAG",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Reda",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik związany z Redą (wg nicku).",
+      "pewnosc": "Miejscowość tylko z nicku.",
+      "wiadomosci": 5,
+      "pierwszy": "2026-12-27 03:44",
+      "ostatni": "2026-12-27 04:24",
+      "dni_aktywnosci": [
+        "2026-12-27"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Testy zasięgu: testy z Poznania bez scope i daleki odbiór"
       ]
     }
   ]
