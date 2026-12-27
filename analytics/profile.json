@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27 22:58 Europe/Warsaw",
+  "generated": "2026-12-27 23:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-27",
   "profiles": [
     {
@@ -516,9 +516,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-      "wiadomosci": 182,
+      "wiadomosci": 183,
       "pierwszy": "2026-12-12 18:56",
-      "ostatni": "2026-12-27 11:57",
+      "ostatni": "2026-12-27 23:02",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1885,9 +1885,9 @@
       "repeatery": [],
       "opis": "Z Błonia (nick PL-KT-BŁONIE).",
       "pewnosc": "Jednorazowe „6h Tarnów” to zgłoszenie hopów, nie miejscowość zamieszkania.",
-      "wiadomosci": 62,
+      "wiadomosci": 63,
       "pierwszy": "2026-12-13 00:42",
-      "ostatni": "2026-12-27 22:15",
+      "ostatni": "2026-12-27 23:09",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
