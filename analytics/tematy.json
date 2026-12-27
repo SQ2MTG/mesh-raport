@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 15:57 Europe/Warsaw",
+ "generated": "2026-12-27 16:57 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -67,10 +67,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 11
+     "count": 13
     }
    ],
-   "total": 97,
+   "total": 99,
    "days": 16,
    "first": "2026-12-12",
    "last": "2026-12-27"
@@ -137,10 +137,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 11
+     "count": 12
     }
    ],
-   "total": 64,
+   "total": 65,
    "days": 15,
    "first": "2026-12-13",
    "last": "2026-12-27"
@@ -265,10 +265,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 4
+     "count": 5
     }
    ],
-   "total": 51,
+   "total": 52,
    "days": 15,
    "first": "2026-12-12",
    "last": "2026-12-27"
@@ -335,10 +335,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 4
+     "count": 5
     }
    ],
-   "total": 47,
+   "total": 48,
    "days": 15,
    "first": "2026-12-13",
    "last": "2026-12-27"
@@ -943,10 +943,10 @@
     },
     {
      "date": "2026-12-27",
-     "count": 4
+     "count": 5
     }
    ],
-   "total": 8,
+   "total": 9,
    "days": 5,
    "first": "2026-12-13",
    "last": "2026-12-27"
