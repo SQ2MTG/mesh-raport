@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 19:57 Europe/Warsaw",
+ "generated": "2026-12-27 20:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-27",
  "profiles": [
   {
@@ -21,9 +21,9 @@
    ],
    "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
    "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-   "wiadomosci": 444,
+   "wiadomosci": 446,
    "pierwszy": "2026-12-12 08:24",
-   "ostatni": "2026-12-27 19:43",
+   "ostatni": "2026-12-27 20:12",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -139,7 +139,8 @@
     "Testy zasięgu: Witomino RPT i Mewia Łacha",
     "Testy zasięgu: ujście Wisły, foki i Witomino RPT",
     "Regiony MeshCore: wyłączenie #pl i odbiór Witomino",
-    "Rozrywka, żarty i linki: żarty o jedzeniu dla wszystkich"
+    "Rozrywka, żarty i linki: żarty o jedzeniu dla wszystkich",
+    "Testy zasięgu: sygnał do Rzeszowa i scope"
    ]
   },
   {
@@ -163,9 +164,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 283,
+   "wiadomosci": 284,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-27 19:47",
+   "ostatni": "2026-12-27 20:38",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -270,7 +271,8 @@
     "Ustawienia 2-byte / ścieżki: dlaczego domyślnie 1 byte",
     "Rozrywka, żarty i linki: pożegnanie i pozdrowienia z trasy",
     "Testy zasięgu: odbiór ROB SP2RZ",
-    "Rozrywka, żarty i linki: żarty o jedzeniu dla wszystkich"
+    "Rozrywka, żarty i linki: żarty o jedzeniu dla wszystkich",
+    "Testy zasięgu: wieczorny test, hopy i niedziałający priv"
    ]
   },
   {
@@ -1123,9 +1125,9 @@
    ],
    "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
    "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-   "wiadomosci": 96,
+   "wiadomosci": 98,
    "pierwszy": "2026-12-12 10:45",
-   "ostatni": "2026-12-27 19:48",
+   "ostatni": "2026-12-27 20:37",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1196,7 +1198,9 @@
     "Rozrywka, żarty i linki: pożegnanie i pozdrowienia z trasy",
     "Lokalne węzły i repeatery: nadawanie z Jasienia i plan repeatera w Redzie",
     "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
-    "Regiony MeshCore: wyłączenie #pl i odbiór Witomino"
+    "Regiony MeshCore: wyłączenie #pl i odbiór Witomino",
+    "Testy zasięgu: sygnał do Rzeszowa i scope",
+    "Testy zasięgu: wieczorny test, hopy i niedziałający priv"
    ]
   },
   {
@@ -1294,9 +1298,9 @@
    "repeatery": [],
    "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
    "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-   "wiadomosci": 88,
+   "wiadomosci": 89,
    "pierwszy": "2026-12-12 22:40",
-   "ostatni": "2026-12-27 15:54",
+   "ostatni": "2026-12-27 20:38",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1334,7 +1338,8 @@
     "Życie codzienne, praca i kuchnia: sałatka po świętach",
     "Sprzęt i oprogramowanie: Heltec V4 i częstotliwość 868",
     "Testy zasięgu: połączenie ze wsi i hopy",
-    "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany"
+    "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany",
+    "Testy zasięgu: wieczorny test, hopy i niedziałający priv"
    ]
   },
   {
@@ -1431,9 +1436,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdańska (prefiks GDA), robi własne kimchi i lubi ostre jedzenie.",
    "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 77,
+   "wiadomosci": 78,
    "pierwszy": "2026-12-12 11:29",
-   "ostatni": "2026-12-27 16:46",
+   "ostatni": "2026-12-27 20:38",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1475,7 +1480,8 @@
     "Zasilanie solarne i akumulatory: duże baterie i ekonomia paneli",
     "Lokalne węzły i repeatery: repeater w Dylągówce i panel na górce",
     "Rozrywka, żarty i linki: pożegnanie i pozdrowienia z trasy",
-    "Lokalne węzły i repeatery: nadawanie z Jasienia i plan repeatera w Redzie"
+    "Lokalne węzły i repeatery: nadawanie z Jasienia i plan repeatera w Redzie",
+    "Testy zasięgu: wieczorny test, hopy i niedziałający priv"
    ]
   },
   {
@@ -3197,6 +3203,43 @@
    ]
   },
   {
+   "nick": "DWro",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [
+    "druk 3D (projekty ramek do paneli z Action)"
+   ],
+   "urzadzenia": [
+    "repeater na NRF z 4×18650 i panelem 5 W"
+   ],
+   "repeatery": [],
+   "opis": "brak danych",
+   "pewnosc": "brak danych",
+   "wiadomosci": 24,
+   "pierwszy": "2026-12-20 15:09",
+   "ostatni": "2026-12-27 20:41",
+   "dni_aktywnosci": [
+    "2026-12-20",
+    "2026-12-23",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-25"
+   ],
+   "tematy": [
+    "Boty, adverty i moderacja: prośba o advert",
+    "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF",
+    "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych",
+    "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
+    "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
+    "Życie codzienne, praca i kuchnia: nocne czuwanie",
+    "Testy zasięgu: wieczorny test, hopy i niedziałający priv"
+   ]
+  },
+  {
    "nick": "GKW_Damian",
    "imie": "Damian",
    "miejscowosc": {
@@ -3537,41 +3580,6 @@
    ]
   },
   {
-   "nick": "DWro",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [
-    "druk 3D (projekty ramek do paneli z Action)"
-   ],
-   "urzadzenia": [
-    "repeater na NRF z 4×18650 i panelem 5 W"
-   ],
-   "repeatery": [],
-   "opis": "brak danych",
-   "pewnosc": "brak danych",
-   "wiadomosci": 21,
-   "pierwszy": "2026-12-20 15:09",
-   "ostatni": "2026-12-26 13:55",
-   "dni_aktywnosci": [
-    "2026-12-20",
-    "2026-12-23",
-    "2026-12-25",
-    "2026-12-26"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-25"
-   ],
-   "tematy": [
-    "Boty, adverty i moderacja: prośba o advert",
-    "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF",
-    "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych",
-    "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
-    "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
-    "Życie codzienne, praca i kuchnia: nocne czuwanie"
-   ]
-  },
-  {
    "nick": "KT-RC52-BŁONIE",
    "imie": null,
    "miejscowosc": {
@@ -3875,6 +3883,34 @@
    ]
   },
   {
+   "nick": "I❤️Reda...RED-01 SOLAR-YAG",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Reda",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik związany z Redą (wg nicku).",
+   "pewnosc": "Miejscowość tylko z nicku.",
+   "wiadomosci": 19,
+   "pierwszy": "2026-12-27 03:44",
+   "ostatni": "2026-12-27 20:03",
+   "dni_aktywnosci": [
+    "2026-12-27"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-27"
+   ],
+   "tematy": [
+    "Testy zasięgu: testy z Poznania bez scope i daleki odbiór",
+    "Ustawienia 2-byte / ścieżki: spór o 1 byte",
+    "Testy zasięgu: sygnał do Rzeszowa i scope"
+   ]
+  },
+  {
    "nick": "EPOK🇵🇱",
    "imie": null,
    "miejscowosc": null,
@@ -4024,33 +4060,6 @@
     "Życie codzienne, praca i kuchnia",
     "Życie codzienne, praca i kuchnia: bazarek kupię/sprzedam",
     "Pogoda i śnieg: śnieg w płynie i Elbląg"
-   ]
-  },
-  {
-   "nick": "I❤️Reda...RED-01 SOLAR-YAG",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Reda",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik związany z Redą (wg nicku).",
-   "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 18,
-   "pierwszy": "2026-12-27 03:44",
-   "ostatni": "2026-12-27 19:39",
-   "dni_aktywnosci": [
-    "2026-12-27"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-27"
-   ],
-   "tematy": [
-    "Testy zasięgu: testy z Poznania bez scope i daleki odbiór",
-    "Ustawienia 2-byte / ścieżki: spór o 1 byte"
    ]
   },
   {
@@ -7620,6 +7629,32 @@
    ]
   },
   {
+   "nick": "Trad",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "brak danych",
+   "pewnosc": null,
+   "wiadomosci": 5,
+   "pierwszy": "2026-12-14 16:58",
+   "ostatni": "2026-12-27 20:12",
+   "dni_aktywnosci": [
+    "2026-12-14",
+    "2026-12-16",
+    "2026-12-21",
+    "2026-12-27"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-27"
+   ],
+   "tematy": [
+    "Życie codzienne, praca i kuchnia: pytanie o godzinę"
+   ]
+  },
+  {
    "nick": "Gc",
    "imie": null,
    "miejscowosc": null,
@@ -8444,28 +8479,6 @@
    "ostatni": "2026-12-26 22:05",
    "dni_aktywnosci": [
     "2026-12-26"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": []
-  },
-  {
-   "nick": "Trad",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "brak danych",
-   "pewnosc": null,
-   "wiadomosci": 4,
-   "pierwszy": "2026-12-14 16:58",
-   "ostatni": "2026-12-27 08:29",
-   "dni_aktywnosci": [
-    "2026-12-14",
-    "2026-12-16",
-    "2026-12-21",
-    "2026-12-27"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": []
