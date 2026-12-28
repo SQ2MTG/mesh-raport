@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 11:57 Europe/Warsaw",
+  "generated": "2026-12-28 12:58 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -344,12 +344,16 @@
         {
           "date": "2026-12-27",
           "count": 5
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
         }
       ],
-      "total": 48,
-      "days": 15,
+      "total": 49,
+      "days": 16,
       "first": "2026-12-13",
-      "last": "2026-12-27"
+      "last": "2026-12-28"
     },
     {
       "name": "Sprzęt i oprogramowanie",
@@ -1242,12 +1246,16 @@
         {
           "date": "2026-12-27",
           "count": 2
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
         }
       ],
-      "total": 2,
-      "days": 1,
+      "total": 3,
+      "days": 2,
       "first": "2026-12-27",
-      "last": "2026-12-27"
+      "last": "2026-12-28"
     }
   ]
 }
