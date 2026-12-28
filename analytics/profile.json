@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 06:57 Europe/Warsaw",
+  "generated": "2026-12-28 07:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-28",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 447,
+      "wiadomosci": 448,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-28 06:31",
+      "ostatni": "2026-12-28 07:23",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -141,7 +141,8 @@
         "Testy zasięgu: ujście Wisły, foki i Witomino RPT",
         "Regiony MeshCore: wyłączenie #pl i odbiór Witomino",
         "Rozrywka, żarty i linki: żarty o jedzeniu dla wszystkich",
-        "Testy zasięgu: sygnał do Rzeszowa i scope"
+        "Testy zasięgu: sygnał do Rzeszowa i scope",
+        "Życie codzienne, praca i kuchnia: poświąteczny poniedziałkowy poranek"
       ]
     },
     {
@@ -2519,9 +2520,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Sierakowic, pracuje w Gdańsku (wyjazd o 5, powrót po 18); ma drona DJI Neo 2 i testuje zasięg z okolic Sierakowic.",
       "pewnosc": "Sierakowice i praca w Gdańsku z własnych wiadomości.",
-      "wiadomosci": 41,
+      "wiadomosci": 42,
       "pierwszy": "2026-12-14 10:45",
-      "ostatni": "2026-12-26 11:20",
+      "ostatni": "2026-12-28 07:27",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
@@ -2532,7 +2533,8 @@
         "2026-12-21",
         "2026-12-23",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-14",
@@ -2790,9 +2792,9 @@
       ],
       "opis": "Michael z Mielca, używa ThinkNode M1; ma własny repeater z płytki pod zasilaczem z anteną ok. 12 cm zmierzoną pod SWR i planuje solarny repeater łączący Mielec z Sandomierzem.",
       "pewnosc": "Imię z nicku; Mielec z własnych powitań i raportów.",
-      "wiadomosci": 38,
+      "wiadomosci": 39,
       "pierwszy": "2026-12-12 09:29",
-      "ostatni": "2026-12-27 08:51",
+      "ostatni": "2026-12-28 07:12",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
@@ -2806,7 +2808,8 @@
         "2026-12-22",
         "2026-12-24",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-14",
@@ -2832,7 +2835,8 @@
         "Anteny",
         "Lot do Tromsø",
         "Testy zasięgu",
-        "Łączność awaryjna i blackout: zbieranie pomysłu w #emergency"
+        "Łączność awaryjna i blackout: zbieranie pomysłu w #emergency",
+        "Życie codzienne, praca i kuchnia: poświąteczny poniedziałkowy poranek"
       ]
     },
     {
@@ -4093,20 +4097,22 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; komentował zasięg i pogodę oraz potwierdził odbiór sygnału z Heltec V4 z anteną colinear.",
       "pewnosc": "Brak pewnych danych osobowych w wiadomościach.",
-      "wiadomosci": 17,
+      "wiadomosci": 19,
       "pierwszy": "2026-12-15 21:36",
-      "ostatni": "2026-12-22 14:58",
+      "ostatni": "2026-12-28 07:06",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-19",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-28"
       ],
       "tematy": [
         "Anteny: Heltec V4 z anteną colinear",
@@ -4116,7 +4122,8 @@
         "Pogoda i śnieg",
         "Testy zasięgu",
         "Rozrywka, żarty i linki: nocna zmiana",
-        "Rozrywka, żarty i linki: hymn o północy"
+        "Rozrywka, żarty i linki: hymn o północy",
+        "Życie codzienne, praca i kuchnia: poświąteczny poniedziałkowy poranek"
       ]
     },
     {
