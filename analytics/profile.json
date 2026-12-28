@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 05:57 Europe/Warsaw",
+  "generated": "2026-12-28 06:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-28",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 446,
+      "wiadomosci": 447,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-27 20:12",
+      "ostatni": "2026-12-28 06:31",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -40,7 +40,8 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -988,9 +989,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
       "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-      "wiadomosci": 108,
+      "wiadomosci": 109,
       "pierwszy": "2026-12-12 01:47",
-      "ostatni": "2026-12-27 18:42",
+      "ostatni": "2026-12-28 06:54",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1007,7 +1008,8 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
@@ -3641,9 +3643,9 @@
       "repeatery": [],
       "opis": "Ella; aktywna uczestniczka kanału, głównie poranne powitania.",
       "pewnosc": "Jednorazowo napisała „Rzeszów” w odpowiedzi — za mało, by uznać za miejscowość zamieszkania.",
-      "wiadomosci": 21,
+      "wiadomosci": 22,
       "pierwszy": "2026-12-12 07:53",
-      "ostatni": "2026-12-27 08:53",
+      "ostatni": "2026-12-28 06:55",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
@@ -3655,7 +3657,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-24"
@@ -7313,15 +7316,16 @@
       "repeatery": [],
       "opis": "brak danych",
       "pewnosc": "brak danych",
-      "wiadomosci": 5,
+      "wiadomosci": 6,
       "pierwszy": "2026-12-17 06:06",
-      "ostatni": "2026-12-24 15:51",
+      "ostatni": "2026-12-28 06:05",
       "dni_aktywnosci": [
         "2026-12-17",
         "2026-12-18",
         "2026-12-21",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
