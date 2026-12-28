@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27 23:57 Europe/Warsaw",
+  "generated": "2026-12-28 00:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -196,12 +196,16 @@
         {
           "date": "2026-12-27",
           "count": 15
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
         }
       ],
-      "total": 71,
-      "days": 12,
+      "total": 72,
+      "days": 13,
       "first": "2026-12-12",
-      "last": "2026-12-27"
+      "last": "2026-12-28"
     },
     {
       "name": "Lokalne węzły i repeatery",
