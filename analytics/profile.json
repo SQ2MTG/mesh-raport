@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 01:57 Europe/Warsaw",
+  "generated": "2026-12-28 05:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-28",
   "profiles": [
     {
@@ -775,9 +775,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
       "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-      "wiadomosci": 120,
+      "wiadomosci": 121,
       "pierwszy": "2026-12-13 07:30",
-      "ostatni": "2026-12-27 17:38",
+      "ostatni": "2026-12-28 05:42",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -793,7 +793,8 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-16",
@@ -1057,64 +1058,6 @@
       ]
     },
     {
-      "nick": "🐺Krzyś Tczew 🇵🇱",
-      "imie": "Krzyś",
-      "miejscowosc": "Tczew (wg nicku)",
-      "praca": null,
-      "hobby": [
-        "rower miejski przerobiony na elektryka"
-      ],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Użytkownik kanału Public; imię i miejscowość wynikają z nicku.",
-      "pewnosc": "Imię i miejscowość wg nicku.",
-      "wiadomosci": 99,
-      "pierwszy": "2026-12-20 08:54",
-      "ostatni": "2026-12-27 11:07",
-      "dni_aktywnosci": [
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "tematy": [
-        "Rozrywka, żarty i linki",
-        "Sprzęt i oprogramowanie",
-        "Rozrywka, żarty i linki: powrót Pavelczi ◼️𓃠 po siedmiu tygodniach",
-        "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
-        "Rozrywka, żarty i linki: niedziela jak poniedziałek",
-        "Pogoda i śnieg: ciemny poranek, słońce i panele",
-        "Pogoda i śnieg: słoneczny Tczew a szary Gdańsk",
-        "Ciemność zamiast słońca i pakiet e-petów",
-        "Pogoda i śnieg: kolorowiej zamiast szarugi",
-        "Rozrywka, żarty i linki: żarty o ORMO i ZOMO",
-        "Rozrywka, żarty i linki: żarty i magazyn energii",
-        "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
-        "Testy zasięgu",
-        "Rozrywka, żarty i linki: plan postawienia",
-        "Życie codzienne, praca i kuchnia: sałatki, zrazy i naprawa lodówki",
-        "Życie codzienne, praca i kuchnia: pierogi i sałatki",
-        "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF",
-        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
-        "Rozrywka, żarty i linki: kac po świętach i pingwiny",
-        "Pogoda i śnieg: słońce za chmurami i ładowanie baterii",
-        "Rozrywka, żarty i linki: komendy i chemia",
-        "Życie codzienne, praca i kuchnia: święta, spacer i rower",
-        "Sprzęt i oprogramowanie: firmware 1.19 na Xiao NRF",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Łączność awaryjna i blackout: przygotowanie na awarię internetu",
-        "Życie codzienne, praca i kuchnia: sałatka po świętach"
-      ]
-    },
-    {
       "nick": "igor-GND🐳",
       "imie": "Igor",
       "miejscowosc": {
@@ -1129,9 +1072,9 @@
       ],
       "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
       "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-      "wiadomosci": 99,
+      "wiadomosci": 100,
       "pierwszy": "2026-12-12 10:45",
-      "ostatni": "2026-12-27 21:07",
+      "ostatni": "2026-12-28 05:29",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1148,7 +1091,8 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -1206,6 +1150,64 @@
         "Testy zasięgu: sygnał do Rzeszowa i scope",
         "Testy zasięgu: wieczorny test, hopy i niedziałający priv",
         "Życie codzienne, praca i kuchnia: wolny tydzień kontra praca w poniedziałek"
+      ]
+    },
+    {
+      "nick": "🐺Krzyś Tczew 🇵🇱",
+      "imie": "Krzyś",
+      "miejscowosc": "Tczew (wg nicku)",
+      "praca": null,
+      "hobby": [
+        "rower miejski przerobiony na elektryka"
+      ],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Użytkownik kanału Public; imię i miejscowość wynikają z nicku.",
+      "pewnosc": "Imię i miejscowość wg nicku.",
+      "wiadomosci": 99,
+      "pierwszy": "2026-12-20 08:54",
+      "ostatni": "2026-12-27 11:07",
+      "dni_aktywnosci": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "tematy": [
+        "Rozrywka, żarty i linki",
+        "Sprzęt i oprogramowanie",
+        "Rozrywka, żarty i linki: powrót Pavelczi ◼️𓃠 po siedmiu tygodniach",
+        "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
+        "Rozrywka, żarty i linki: niedziela jak poniedziałek",
+        "Pogoda i śnieg: ciemny poranek, słońce i panele",
+        "Pogoda i śnieg: słoneczny Tczew a szary Gdańsk",
+        "Ciemność zamiast słońca i pakiet e-petów",
+        "Pogoda i śnieg: kolorowiej zamiast szarugi",
+        "Rozrywka, żarty i linki: żarty o ORMO i ZOMO",
+        "Rozrywka, żarty i linki: żarty i magazyn energii",
+        "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
+        "Testy zasięgu",
+        "Rozrywka, żarty i linki: plan postawienia",
+        "Życie codzienne, praca i kuchnia: sałatki, zrazy i naprawa lodówki",
+        "Życie codzienne, praca i kuchnia: pierogi i sałatki",
+        "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF",
+        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
+        "Rozrywka, żarty i linki: kac po świętach i pingwiny",
+        "Pogoda i śnieg: słońce za chmurami i ładowanie baterii",
+        "Rozrywka, żarty i linki: komendy i chemia",
+        "Życie codzienne, praca i kuchnia: święta, spacer i rower",
+        "Sprzęt i oprogramowanie: firmware 1.19 na Xiao NRF",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Łączność awaryjna i blackout: przygotowanie na awarię internetu",
+        "Życie codzienne, praca i kuchnia: sałatka po świętach"
       ]
     },
     {
@@ -1490,26 +1492,27 @@
       ]
     },
     {
-      "nick": "RumburaCk²",
-      "imie": null,
+      "nick": "CGR_Witek🇵🇱",
+      "imie": "Witek",
       "miejscowosc": {
-        "wartosc": "Nowy Sącz",
-        "zrodlo": "wiadomosci"
+        "wartosc": "Grudziądz (powiat)",
+        "zrodlo": "nick"
       },
       "praca": null,
       "hobby": [],
       "urzadzenia": [],
       "repeatery": [],
-      "opis": "Uczestnik z Nowego Sącza (raport 5h Sącz).",
-      "pewnosc": "Sącz z własnego raportu zasięgu.",
-      "wiadomosci": 70,
-      "pierwszy": "2026-12-12 07:41",
-      "ostatni": "2026-12-27 13:42",
+      "opis": "Witek z powiatu grudziądzkiego (CGR w nicku).",
+      "pewnosc": "Imię i miejscowość z nicku.",
+      "wiadomosci": 73,
+      "pierwszy": "2026-12-12 14:25",
+      "ostatni": "2026-12-28 00:19",
       "dni_aktywnosci": [
         "2026-12-12",
-        "2026-12-13",
+        "2026-12-14",
         "2026-12-15",
-        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
@@ -1517,36 +1520,37 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
-        "2026-12-21",
-        "2026-12-24",
-        "2026-12-26",
+        "2026-12-22",
+        "2026-12-25",
         "2026-12-27"
       ],
       "tematy": [
-        "Mapa mesh i narzędzia sieciowe",
-        "Testy zasięgu nocne i poranne",
-        "Propagacja i anomalie sieci",
-        "Rozrywka, żarty i linki: flagi i nocne żarty",
-        "Testy zasięgu: Gorlice, Słowacja i Świdnik",
-        "Rozrywka, żarty i linki: AI, nowy rok i świeczki",
-        "Testy zasięgu: echo test i osiem hopów do Sącza",
+        "Raport mesh-raport i publikacja rozmów",
+        "Lokalne węzły i repeatery",
+        "Repeater na Helu",
         "Testy zasięgu",
-        "Regiony MeshCore: regiony na Public i kanał #polska",
-        "Święta i przygotowania: życzenia",
+        "Ustawienia 2-byte / ścieżki",
+        "Sprzęt i oprogramowanie",
+        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
+        "Życie codzienne, praca i kuchnia: praca w poniedziałek, urlop i L4",
+        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl, Brodnica, Słowacja, Łęczna i Chełm",
+        "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik",
+        "Życie codzienne, praca i kuchnia: leasing i oczekiwanie na rejestrację auta",
+        "Życie codzienne, praca i kuchnia: praca przed świętami i godziny marketów",
+        "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach",
+        "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
         "Święta i przygotowania: życzenia i bombki",
-        "Rozrywka, żarty i linki: góry na żywo i internet",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Boty, adverty i moderacja: spam z Legnicy",
+        "Życie codzienne, praca i kuchnia: przejedzenie po wieczerzy",
         "Święta i przygotowania: życzenia po północy",
-        "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty",
-        "Ptaki i przyroda: ptaki przy karmniku",
-        "Rozrywka, żarty i linki: rozpoznanie użytkownika testowego i Cardputer",
-        "Sprzęt i oprogramowanie: companiony, Heltec, GAT i Wio Tracker L1",
-        "Rozrywka, żarty i linki: krótkie nocne reakcje",
-        "Rozrywka, żarty i linki: poranny link z widokami",
-        "Zasilanie solarne i akumulatory: zasilanie repeatera i moduły ładowania"
+        "Życie codzienne, praca i kuchnia: po świętach",
+        "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
+        "Życie codzienne, praca i kuchnia: cisza, praca i płatności online",
+        "Życie codzienne, praca i kuchnia: boja nawigacyjna znaleziona w Sopocie"
       ]
     },
     {
@@ -1622,6 +1626,66 @@
       ]
     },
     {
+      "nick": "RumburaCk²",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Nowy Sącz",
+        "zrodlo": "wiadomosci"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik z Nowego Sącza (raport 5h Sącz).",
+      "pewnosc": "Sącz z własnego raportu zasięgu.",
+      "wiadomosci": 70,
+      "pierwszy": "2026-12-12 07:41",
+      "ostatni": "2026-12-27 13:42",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-21",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "tematy": [
+        "Mapa mesh i narzędzia sieciowe",
+        "Testy zasięgu nocne i poranne",
+        "Propagacja i anomalie sieci",
+        "Rozrywka, żarty i linki: flagi i nocne żarty",
+        "Testy zasięgu: Gorlice, Słowacja i Świdnik",
+        "Rozrywka, żarty i linki: AI, nowy rok i świeczki",
+        "Testy zasięgu: echo test i osiem hopów do Sącza",
+        "Testy zasięgu",
+        "Regiony MeshCore: regiony na Public i kanał #polska",
+        "Święta i przygotowania: życzenia",
+        "Święta i przygotowania: życzenia i bombki",
+        "Rozrywka, żarty i linki: góry na żywo i internet",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Święta i przygotowania: życzenia po północy",
+        "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty",
+        "Ptaki i przyroda: ptaki przy karmniku",
+        "Rozrywka, żarty i linki: rozpoznanie użytkownika testowego i Cardputer",
+        "Sprzęt i oprogramowanie: companiony, Heltec, GAT i Wio Tracker L1",
+        "Rozrywka, żarty i linki: krótkie nocne reakcje",
+        "Rozrywka, żarty i linki: poranny link z widokami",
+        "Zasilanie solarne i akumulatory: zasilanie repeatera i moduły ładowania"
+      ]
+    },
+    {
       "nick": "OM0AJA - Jozef🏡☀️",
       "imie": "Jozef",
       "miejscowosc": {
@@ -1665,6 +1729,77 @@
         "Testy zasięgu: Gorlice, Słowacja i Świdnik",
         "Pomoc i poradniki dla użytkowników: Jozef ze Słowacji i nauka tematu",
         "Testy zasięgu: sygnał z Sanoka wieczorem"
+      ]
+    },
+    {
+      "nick": "MarWoj 💡",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [
+        "stacja pogodowa na dachu z panelem solarnym"
+      ],
+      "repeatery": [],
+      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Zainstalował oprogramowanie jhueberta i aktualizował firmware przez LoRa, z czego był bardzo zadowolony.",
+      "pewnosc": "brak danych",
+      "wiadomosci": 65,
+      "pierwszy": "2026-12-14 11:42",
+      "ostatni": "2026-12-27 22:24",
+      "dni_aktywnosci": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-22",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "tematy": [
+        "Lokalne węzły i repeatery: Koskowa i Włodawa",
+        "Najaktywniejsi",
+        "Rozrywka, żarty i linki",
+        "Testy zasięgu: Leśny Dziadek",
+        "Ustawienia 2-byte / ścieżki późnym wieczorem",
+        "Ustawienia 2-byte / ścieżki rano",
+        "Wysyłanie i ponawianie wiadomości",
+        "Wysyłanie i ponawianie wiadomości: 1B a 2B",
+        "Zasilanie solarne i akumulatory",
+        "Lokalne węzły i repeatery",
+        "Poranek i testy zasięgu",
+        "Testy zasięgu",
+        "Rozrywka, żarty i linki: link do kanału radiomesh.pl",
+        "Rozrywka, żarty i linki: najdłuższa noc przed wigilią",
+        "Sprzęt i oprogramowanie: jhuebert i firmware przez LoRa",
+        "Życie codzienne, praca i kuchnia: praca, imię i dojazd w deszczu",
+        "Święta i przygotowania: tania choinka w Krakowie",
+        "Sprzęt i oprogramowanie: analyzer MarWoja",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Święta i przygotowania: życzenia i bombki",
+        "Rozrywka, żarty i linki: rozpoznanie użytkownika testowego i Cardputer",
+        "Łączność awaryjna i blackout: alarm w Tomaszowie Lubelskim i zdarzenie koło Mircza",
+        "Życie codzienne, praca i kuchnia: mazurskie trunki i serniczek",
+        "Rozrywka, żarty i linki: poranny link i wspomnienie Dortmundu",
+        "Życie codzienne, praca i kuchnia: bezsenność o poranku",
+        "Sprzęt i oprogramowanie: WebUI i zdjęcie z trasy",
+        "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
+        "Społeczność MeshCore: dlaczego MeshCore",
+        "Rozrywka, żarty i linki: powtórzona wiadomość i Zielona Góra"
       ]
     },
     {
@@ -1740,139 +1875,6 @@
         "Święta i przygotowania: życzenia i bombki",
         "Rozrywka, żarty i linki: komendy i chemia",
         "Życie codzienne, praca i kuchnia: nocne czuwanie"
-      ]
-    },
-    {
-      "nick": "CGR_Witek🇵🇱",
-      "imie": "Witek",
-      "miejscowosc": {
-        "wartosc": "Grudziądz (powiat)",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Witek z powiatu grudziądzkiego (CGR w nicku).",
-      "pewnosc": "Imię i miejscowość z nicku.",
-      "wiadomosci": 73,
-      "pierwszy": "2026-12-12 14:25",
-      "ostatni": "2026-12-28 00:19",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-22",
-        "2026-12-25",
-        "2026-12-27"
-      ],
-      "tematy": [
-        "Raport mesh-raport i publikacja rozmów",
-        "Lokalne węzły i repeatery",
-        "Repeater na Helu",
-        "Testy zasięgu",
-        "Ustawienia 2-byte / ścieżki",
-        "Sprzęt i oprogramowanie",
-        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
-        "Życie codzienne, praca i kuchnia: praca w poniedziałek, urlop i L4",
-        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl, Brodnica, Słowacja, Łęczna i Chełm",
-        "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik",
-        "Życie codzienne, praca i kuchnia: leasing i oczekiwanie na rejestrację auta",
-        "Życie codzienne, praca i kuchnia: praca przed świętami i godziny marketów",
-        "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach",
-        "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
-        "Święta i przygotowania: życzenia i bombki",
-        "Boty, adverty i moderacja: spam z Legnicy",
-        "Życie codzienne, praca i kuchnia: przejedzenie po wieczerzy",
-        "Święta i przygotowania: życzenia po północy",
-        "Życie codzienne, praca i kuchnia: po świętach",
-        "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
-        "Życie codzienne, praca i kuchnia: cisza, praca i płatności online",
-        "Życie codzienne, praca i kuchnia: boja nawigacyjna znaleziona w Sopocie"
-      ]
-    },
-    {
-      "nick": "MarWoj 💡",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [
-        "stacja pogodowa na dachu z panelem solarnym"
-      ],
-      "repeatery": [],
-      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Zainstalował oprogramowanie jhueberta i aktualizował firmware przez LoRa, z czego był bardzo zadowolony.",
-      "pewnosc": "brak danych",
-      "wiadomosci": 65,
-      "pierwszy": "2026-12-14 11:42",
-      "ostatni": "2026-12-27 22:24",
-      "dni_aktywnosci": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-18",
-        "2026-12-22",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "tematy": [
-        "Lokalne węzły i repeatery: Koskowa i Włodawa",
-        "Najaktywniejsi",
-        "Rozrywka, żarty i linki",
-        "Testy zasięgu: Leśny Dziadek",
-        "Ustawienia 2-byte / ścieżki późnym wieczorem",
-        "Ustawienia 2-byte / ścieżki rano",
-        "Wysyłanie i ponawianie wiadomości",
-        "Wysyłanie i ponawianie wiadomości: 1B a 2B",
-        "Zasilanie solarne i akumulatory",
-        "Lokalne węzły i repeatery",
-        "Poranek i testy zasięgu",
-        "Testy zasięgu",
-        "Rozrywka, żarty i linki: link do kanału radiomesh.pl",
-        "Rozrywka, żarty i linki: najdłuższa noc przed wigilią",
-        "Sprzęt i oprogramowanie: jhuebert i firmware przez LoRa",
-        "Życie codzienne, praca i kuchnia: praca, imię i dojazd w deszczu",
-        "Święta i przygotowania: tania choinka w Krakowie",
-        "Sprzęt i oprogramowanie: analyzer MarWoja",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Święta i przygotowania: życzenia i bombki",
-        "Rozrywka, żarty i linki: rozpoznanie użytkownika testowego i Cardputer",
-        "Łączność awaryjna i blackout: alarm w Tomaszowie Lubelskim i zdarzenie koło Mircza",
-        "Życie codzienne, praca i kuchnia: mazurskie trunki i serniczek",
-        "Rozrywka, żarty i linki: poranny link i wspomnienie Dortmundu",
-        "Życie codzienne, praca i kuchnia: bezsenność o poranku",
-        "Sprzęt i oprogramowanie: WebUI i zdjęcie z trasy",
-        "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
-        "Społeczność MeshCore: dlaczego MeshCore",
-        "Rozrywka, żarty i linki: powtórzona wiadomość i Zielona Góra"
       ]
     },
     {
@@ -1996,53 +1998,6 @@
       ]
     },
     {
-      "nick": "White_Wolf_GDN",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Gdańsk",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik z Gdańska (GDN w nicku).",
-      "pewnosc": "Miejscowość tylko z nicku.",
-      "wiadomosci": 56,
-      "pierwszy": "2026-12-12 05:12",
-      "ostatni": "2026-12-27 16:16",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-27"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-13",
-        "2026-12-21"
-      ],
-      "tematy": [
-        "Pogoda i śnieg",
-        "Łączność awaryjna i blackout",
-        "Lot do Tromsø",
-        "Testy zasięgu",
-        "Życie codzienne, praca i kuchnia",
-        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
-        "Rozrywka, żarty i linki: zdjęcie i kaszalot",
-        "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany"
-      ]
-    },
-    {
       "nick": "Rigrep 🦆",
       "imie": null,
       "miejscowosc": null,
@@ -2094,6 +2049,53 @@
         "Ustawienia 2-byte / ścieżki: dlaczego domyślnie 1 byte",
         "Regiony MeshCore: brak regionów na SOP DW RPT",
         "Życie codzienne, praca i kuchnia: boja nawigacyjna znaleziona w Sopocie"
+      ]
+    },
+    {
+      "nick": "White_Wolf_GDN",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Gdańsk",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik z Gdańska (GDN w nicku).",
+      "pewnosc": "Miejscowość tylko z nicku.",
+      "wiadomosci": 56,
+      "pierwszy": "2026-12-12 05:12",
+      "ostatni": "2026-12-27 16:16",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-27"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-13",
+        "2026-12-21"
+      ],
+      "tematy": [
+        "Pogoda i śnieg",
+        "Łączność awaryjna i blackout",
+        "Lot do Tromsø",
+        "Testy zasięgu",
+        "Życie codzienne, praca i kuchnia",
+        "Testy zasięgu: Ostróda, Wrocław, okolice Gorlic, Tarnów, Jasło, Rumia, trasa S7, Puck, Przemyśl i Brodnica",
+        "Rozrywka, żarty i linki: zdjęcie i kaszalot",
+        "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany"
       ]
     },
     {
@@ -2161,9 +2163,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
-      "wiadomosci": 52,
+      "wiadomosci": 53,
       "pierwszy": "2026-12-12 08:08",
-      "ostatni": "2026-12-27 08:53",
+      "ostatni": "2026-12-28 05:26",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -2179,7 +2181,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
@@ -2553,6 +2556,51 @@
       ]
     },
     {
+      "nick": "CCH DiVeR 🏠",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Chełmno (powiat)",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik promujący regiony MeshCore i stronę diver.net.pl; prefiks CCH w nicku wskazuje powiat chełmiński.",
+      "pewnosc": "Miejscowość tylko z prefiksu CCH w nicku.",
+      "wiadomosci": 41,
+      "pierwszy": "2026-12-12 00:56",
+      "ostatni": "2026-12-27 22:45",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-27"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-17",
+        "2026-12-24"
+      ],
+      "tematy": [
+        "Najaktywniejsi",
+        "Regiony MeshCore",
+        "Repeatery — lokalizacje i zgody",
+        "Rozrywka, żarty i linki",
+        "Wycieki danych i prywatność online",
+        "Pogoda i śnieg: długa „zima nuklearna”",
+        "Święta i przygotowania: życzenia",
+        "Święta i przygotowania: życzenia i bombki",
+        "Boty, adverty i moderacja: spam z Legnicy",
+        "Święta i przygotowania: życzenia po północy",
+        "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany",
+        "Życie codzienne, praca i kuchnia: cisza, praca i płatności online"
+      ]
+    },
+    {
       "nick": "PortPrzewloka",
       "imie": null,
       "miejscowosc": null,
@@ -2680,51 +2728,6 @@
         "Życie codzienne, praca i kuchnia: pierogi i sałatki",
         "Życie codzienne, praca i kuchnia: święta, spacer i rower",
         "Pogoda i śnieg: wieczorna pogoda i brak śniegu"
-      ]
-    },
-    {
-      "nick": "CCH DiVeR 🏠",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Chełmno (powiat)",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik promujący regiony MeshCore i stronę diver.net.pl; prefiks CCH w nicku wskazuje powiat chełmiński.",
-      "pewnosc": "Miejscowość tylko z prefiksu CCH w nicku.",
-      "wiadomosci": 41,
-      "pierwszy": "2026-12-12 00:56",
-      "ostatni": "2026-12-27 22:45",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-20",
-        "2026-12-22",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-27"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-17",
-        "2026-12-24"
-      ],
-      "tematy": [
-        "Najaktywniejsi",
-        "Regiony MeshCore",
-        "Repeatery — lokalizacje i zgody",
-        "Rozrywka, żarty i linki",
-        "Wycieki danych i prywatność online",
-        "Pogoda i śnieg: długa „zima nuklearna”",
-        "Święta i przygotowania: życzenia",
-        "Święta i przygotowania: życzenia i bombki",
-        "Boty, adverty i moderacja: spam z Legnicy",
-        "Święta i przygotowania: życzenia po północy",
-        "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany",
-        "Życie codzienne, praca i kuchnia: cisza, praca i płatności online"
       ]
     },
     {
@@ -3746,6 +3749,34 @@
       ]
     },
     {
+      "nick": "I❤️Reda...RED-01 SOLAR-YAG",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Reda",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik związany z Redą (wg nicku).",
+      "pewnosc": "Miejscowość tylko z nicku.",
+      "wiadomosci": 20,
+      "pierwszy": "2026-12-27 03:44",
+      "ostatni": "2026-12-27 21:20",
+      "dni_aktywnosci": [
+        "2026-12-27"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-27"
+      ],
+      "tematy": [
+        "Testy zasięgu: testy z Poznania bez scope i daleki odbiór",
+        "Ustawienia 2-byte / ścieżki: spór o 1 byte",
+        "Testy zasięgu: sygnał do Rzeszowa i scope"
+      ]
+    },
+    {
       "nick": "MK-LoRa",
       "imie": null,
       "miejscowosc": null,
@@ -3895,34 +3926,6 @@
         "Życie codzienne, praca i kuchnia: mazurskie trunki i serniczek",
         "Testy zasięgu: nocne pingi z Gdańska, morza i w stronę Warszawy",
         "Rozrywka, żarty i linki: żarty na dobranoc"
-      ]
-    },
-    {
-      "nick": "I❤️Reda...RED-01 SOLAR-YAG",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Reda",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik związany z Redą (wg nicku).",
-      "pewnosc": "Miejscowość tylko z nicku.",
-      "wiadomosci": 20,
-      "pierwszy": "2026-12-27 03:44",
-      "ostatni": "2026-12-27 21:20",
-      "dni_aktywnosci": [
-        "2026-12-27"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-27"
-      ],
-      "tematy": [
-        "Testy zasięgu: testy z Poznania bez scope i daleki odbiór",
-        "Ustawienia 2-byte / ścieżki: spór o 1 byte",
-        "Testy zasięgu: sygnał do Rzeszowa i scope"
       ]
     },
     {
@@ -4194,6 +4197,36 @@
       ]
     },
     {
+      "nick": "Strzelec_JS_2019",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestniczy w testach zasięgu; zgłaszał odbiór sygnału w Tomaszowie i wspominał repeater, który wisiał ponad rok i padł, gdy długo był jedyny w mieście.",
+      "pewnosc": "Wzmianka o Tomaszowie dotyczy odbioru sygnału, nie potwierdza miejsca zamieszkania.",
+      "tematy": [
+        "Testy zasięgu",
+        "Łączność awaryjna i blackout: alarm w Tomaszowie Lubelskim i zdarzenie koło Mircza",
+        "Łączność awaryjna i blackout: pytanie o zdarzenie z wieczora",
+        "Łączność awaryjna i blackout: alarm lotniczy i syreny",
+        "Testy zasięgu: sygnał do NodeSeba i test z Tomaszowa Lubelskiego",
+        "Loty i łączność z samolotu: samoloty NATO przy granicy"
+      ],
+      "wiadomosci": 17,
+      "pierwszy": "2026-12-26 12:18",
+      "ostatni": "2026-12-27 21:22",
+      "dni_aktywnosci": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-26",
+        "2026-12-27"
+      ]
+    },
+    {
       "nick": "BRZrzrz⚡",
       "imie": null,
       "miejscowosc": null,
@@ -4222,36 +4255,6 @@
         "Święta i przygotowania: życzenia i bombki",
         "Rozrywka, żarty i linki: Sylwester, powrót do Małopolski i nocne zmiany",
         "Życie codzienne, praca i kuchnia: powrót do stałego QTH"
-      ]
-    },
-    {
-      "nick": "Strzelec_JS_2019",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestniczy w testach zasięgu; zgłaszał odbiór sygnału w Tomaszowie i wspominał repeater, który wisiał ponad rok i padł, gdy długo był jedyny w mieście.",
-      "pewnosc": "Wzmianka o Tomaszowie dotyczy odbioru sygnału, nie potwierdza miejsca zamieszkania.",
-      "tematy": [
-        "Testy zasięgu",
-        "Łączność awaryjna i blackout: alarm w Tomaszowie Lubelskim i zdarzenie koło Mircza",
-        "Łączność awaryjna i blackout: pytanie o zdarzenie z wieczora",
-        "Łączność awaryjna i blackout: alarm lotniczy i syreny",
-        "Testy zasięgu: sygnał do NodeSeba i test z Tomaszowa Lubelskiego",
-        "Loty i łączność z samolotu: samoloty NATO przy granicy"
-      ],
-      "wiadomosci": 17,
-      "pierwszy": "2026-12-26 12:18",
-      "ostatni": "2026-12-27 21:22",
-      "dni_aktywnosci": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-26",
-        "2026-12-27"
       ]
     },
     {
@@ -4528,6 +4531,37 @@
       "tematy": [
         "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
         "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony"
+      ]
+    },
+    {
+      "nick": "PL_RJS_Malpa🐵",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestniczy w testach zasięgu, zgłaszając odbiór w Jaśle; wspominał, że u niego w RJS jest repeater, ale bez regionów.",
+      "pewnosc": "Wzmianki o Jaśle dotyczą odbioru sygnału, nie potwierdzają miejsca zamieszkania.",
+      "tematy": [
+        "Testy zasięgu",
+        "Testy zasięgu: Jasło, Kraków, Gorlice, Dębica i Łańcut",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Testy zasięgu: nocne pingi z Gdańska, morza i w stronę Warszawy",
+        "Społeczność MeshCore: życzenia dla projektu"
+      ],
+      "wiadomosci": 14,
+      "pierwszy": "2026-12-24 23:15",
+      "ostatni": "2026-12-27 22:50",
+      "dni_aktywnosci": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-26",
+        "2026-12-27"
       ]
     },
     {
@@ -4865,37 +4899,6 @@
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
         "Sprzęt i oprogramowanie: companiony, Heltec, GAT i Wio Tracker L1"
-      ]
-    },
-    {
-      "nick": "PL_RJS_Malpa🐵",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestniczy w testach zasięgu, zgłaszając odbiór w Jaśle; wspominał, że u niego w RJS jest repeater, ale bez regionów.",
-      "pewnosc": "Wzmianki o Jaśle dotyczą odbioru sygnału, nie potwierdzają miejsca zamieszkania.",
-      "tematy": [
-        "Testy zasięgu",
-        "Testy zasięgu: Jasło, Kraków, Gorlice, Dębica i Łańcut",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Testy zasięgu: nocne pingi z Gdańska, morza i w stronę Warszawy",
-        "Społeczność MeshCore: życzenia dla projektu"
-      ],
-      "wiadomosci": 14,
-      "pierwszy": "2026-12-24 23:15",
-      "ostatni": "2026-12-27 22:50",
-      "dni_aktywnosci": [
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-26",
-        "2026-12-27"
       ]
     },
     {
@@ -5548,6 +5551,30 @@
       ]
     },
     {
+      "nick": "WebUI🌐👾MeshCorian👾",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału żartujący o WebUI i dalekim zasięgu, m.in. o repeaterze w kilowatach i księżycu.",
+      "pewnosc": "Brak pewnych danych o miejscowości, pracy, hobby i urządzeniach.",
+      "wiadomosci": 10,
+      "pierwszy": "2026-12-14 21:30",
+      "ostatni": "2026-12-27 22:23",
+      "dni_aktywnosci": [
+        "2026-12-14",
+        "2026-12-27"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Testy zasięgu: ujście Wisły, foki i Witomino RPT",
+        "Rozrywka, żarty i linki: sąsiednie galaktyki, Mars i księżyc",
+        "Rozrywka, żarty i linki: powtórzona wiadomość i Zielona Góra"
+      ]
+    },
+    {
       "nick": "Luk_GD_T-Echo 🇵🇱",
       "imie": null,
       "miejscowosc": {
@@ -6113,6 +6140,36 @@
       ]
     },
     {
+      "nick": "Popek XGU",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; brak pewnych danych z własnych wiadomości poza meldunkami odbioru i życzeniami świątecznymi.",
+      "pewnosc": "brak danych",
+      "wiadomosci": 8,
+      "pierwszy": "2026-12-13 11:12",
+      "ostatni": "2026-12-28 05:25",
+      "dni_aktywnosci": [
+        "2026-12-13",
+        "2026-12-16",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-24"
+      ],
+      "tematy": [
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Święta i przygotowania: życzenia i bombki",
+        "Rozrywka, żarty i linki: kto się bawi"
+      ]
+    },
+    {
       "nick": "SP5UGX-Stanley handy",
       "imie": "Stanley",
       "miejscowosc": {
@@ -6407,59 +6464,6 @@
         "Święta i przygotowania: życzenia i bombki",
         "Lokalne węzły i repeatery: nowe RPT po świętach",
         "Testy zasięgu"
-      ]
-    },
-    {
-      "nick": "Popek XGU",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik kanału; brak pewnych danych z własnych wiadomości poza meldunkami odbioru i życzeniami świątecznymi.",
-      "pewnosc": "brak danych",
-      "wiadomosci": 7,
-      "pierwszy": "2026-12-13 11:12",
-      "ostatni": "2026-12-27 13:06",
-      "dni_aktywnosci": [
-        "2026-12-13",
-        "2026-12-16",
-        "2026-12-24",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-24"
-      ],
-      "tematy": [
-        "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Święta i przygotowania: życzenia i bombki",
-        "Rozrywka, żarty i linki: kto się bawi"
-      ]
-    },
-    {
-      "nick": "WebUI🌐👾MeshCorian👾",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik kanału żartujący o WebUI i dalekim zasięgu, m.in. o repeaterze w kilowatach i księżycu.",
-      "pewnosc": "Brak pewnych danych o miejscowości, pracy, hobby i urządzeniach.",
-      "wiadomosci": 10,
-      "pierwszy": "2026-12-14 21:30",
-      "ostatni": "2026-12-27 22:23",
-      "dni_aktywnosci": [
-        "2026-12-14",
-        "2026-12-27"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Testy zasięgu: ujście Wisły, foki i Witomino RPT",
-        "Rozrywka, żarty i linki: sąsiednie galaktyki, Mars i księżyc",
-        "Rozrywka, żarty i linki: powtórzona wiadomość i Zielona Góra"
       ]
     },
     {
@@ -6913,6 +6917,33 @@
       ],
       "tematy": [
         "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne"
+      ]
+    },
+    {
+      "nick": "Trad",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "brak danych",
+      "pewnosc": null,
+      "wiadomosci": 6,
+      "pierwszy": "2026-12-14 16:58",
+      "ostatni": "2026-12-27 21:56",
+      "dni_aktywnosci": [
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-21",
+        "2026-12-27"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-27"
+      ],
+      "tematy": [
+        "Życie codzienne, praca i kuchnia: pytanie o godzinę",
+        "Loty i łączność z samolotu: samoloty NATO przy granicy"
       ]
     },
     {
@@ -7644,33 +7675,6 @@
       "tematy": [
         "Testy zasięgu: nocne pingi z Gdańska, morza i w stronę Warszawy",
         "Rozrywka, żarty i linki: wpis #meshmakers"
-      ]
-    },
-    {
-      "nick": "Trad",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "brak danych",
-      "pewnosc": null,
-      "wiadomosci": 6,
-      "pierwszy": "2026-12-14 16:58",
-      "ostatni": "2026-12-27 21:56",
-      "dni_aktywnosci": [
-        "2026-12-14",
-        "2026-12-16",
-        "2026-12-21",
-        "2026-12-27"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-27"
-      ],
-      "tematy": [
-        "Życie codzienne, praca i kuchnia: pytanie o godzinę",
-        "Loty i łączność z samolotu: samoloty NATO przy granicy"
       ]
     },
     {
