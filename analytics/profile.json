@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 19:57 Europe/Warsaw",
+  "generated": "2026-12-28 20:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-28",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 475,
+      "wiadomosci": 479,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-28 19:46",
+      "ostatni": "2026-12-28 20:32",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -147,7 +147,7 @@
         "Społeczność MeshCore: nieodnaleziona rzecz i popołudniowa pobudka",
         "Życie codzienne, praca i kuchnia: praca, kawa i akwarium",
         "Boty, adverty i moderacja: częstotliwość advertów repeaterów",
-        "Propagacja i anomalie sieci: podwyższona propagacja i niski szum",
+        "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel",
         "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera"
       ]
     },
@@ -404,9 +404,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Nowego Sącza, morsuje na działce w mauzerze z zimną wodą; pomaga innym w konfiguracji sieci. Ma na imię Dominik; do pracy dojeżdża małym elektrykiem na 14-calowych kołach, także w deszczu. Współtworzy stronę radiomesh.pl.",
       "pewnosc": "Nowy Sącz z własnych powitań (Sądecki poranek, Sącz Nowy, Bryjów).",
-      "wiadomosci": 279,
+      "wiadomosci": 280,
       "pierwszy": "2026-12-12 07:33",
-      "ostatni": "2026-12-28 18:40",
+      "ostatni": "2026-12-28 20:46",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
@@ -641,9 +641,9 @@
       ],
       "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
       "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-      "wiadomosci": 133,
+      "wiadomosci": 136,
       "pierwszy": "2026-12-12 09:34",
-      "ostatni": "2026-12-28 18:37",
+      "ostatni": "2026-12-28 20:35",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -714,7 +714,7 @@
         "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
         "Życie codzienne, praca i kuchnia: praca, kawa i akwarium",
         "Boty, adverty i moderacja: częstotliwość advertów repeaterów",
-        "Propagacja i anomalie sieci: podwyższona propagacja i niski szum"
+        "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel"
       ]
     },
     {
@@ -1104,9 +1104,9 @@
       ],
       "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka). Wskazywał Nigerię jako najtańszą opcję YouTube Premium.",
       "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
-      "wiadomosci": 106,
+      "wiadomosci": 110,
       "pierwszy": "2026-12-12 00:04",
-      "ostatni": "2026-12-28 18:51",
+      "ostatni": "2026-12-28 20:21",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1170,7 +1170,7 @@
         "Sprzęt i oprogramowanie: zegarek węzła i plany na dziś",
         "Życie codzienne, praca i kuchnia: nudy i nadpsuty bigos",
         "Życie codzienne, praca i kuchnia: praca, kawa i akwarium",
-        "Propagacja i anomalie sieci: podwyższona propagacja i niski szum",
+        "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel",
         "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
         "Sprzęt i oprogramowanie: Malinka, ESP32 i OpenHop"
       ]
@@ -1653,7 +1653,7 @@
         "Testy zasięgu: repeater w Sopocie",
         "Życie codzienne, praca i kuchnia: nocne czuwanie",
         "Propagacja i anomalie sieci: pytanie o podwyższoną propagację",
-        "Propagacja i anomalie sieci: podwyższona propagacja i niski szum"
+        "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel"
       ]
     },
     {
@@ -1792,9 +1792,9 @@
       ],
       "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 69,
+      "wiadomosci": 75,
       "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2026-12-28 19:49",
+      "ostatni": "2026-12-28 20:30",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23",
@@ -1911,7 +1911,7 @@
         "Rozrywka, żarty i linki: komendy i chemia",
         "Życie codzienne, praca i kuchnia: nocne czuwanie",
         "Propagacja i anomalie sieci: pytanie o podwyższoną propagację",
-        "Propagacja i anomalie sieci: podwyższona propagacja i niski szum"
+        "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel"
       ]
     },
     {
@@ -2282,9 +2282,9 @@
       ],
       "opis": "Operator repeatera HEL_RPT na Helu i Bajkowe_NW; miejscowość z prefiksu GDA w nicku.",
       "pewnosc": "Miejscowość tylko z nicku; często pisze o Pruszczu Gdańskim, gdzie ustawiał sprzęt.",
-      "wiadomosci": 52,
+      "wiadomosci": 53,
       "pierwszy": "2026-12-12 00:21",
-      "ostatni": "2026-12-27 18:37",
+      "ostatni": "2026-12-28 20:23",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -2295,7 +2295,8 @@
         "2026-12-23",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13",
@@ -2324,7 +2325,8 @@
         "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF i companiony",
         "Sprzęt i oprogramowanie: firmware 1.19 na Xiao NRF",
         "Lokalne węzły i repeatery: pytanie o właściciela RPT w Elblągu",
-        "Lokalne węzły i repeatery: pozycja na mapie i advert"
+        "Lokalne węzły i repeatery: pozycja na mapie i advert",
+        "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel"
       ]
     },
     {
@@ -5209,14 +5211,15 @@
         "Prywatne wiadomości i kontakt: Discord Mc Trójmiasto",
         "Testy zasięgu: testy z Gdańska"
       ],
-      "wiadomosci": 11,
+      "wiadomosci": 12,
       "pierwszy": "2026-12-17 22:29",
-      "ostatni": "2026-12-21 20:49",
+      "ostatni": "2026-12-28 20:28",
       "dni_aktywnosci": [
         "2026-12-17",
         "2026-12-18",
         "2026-12-20",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-18",
