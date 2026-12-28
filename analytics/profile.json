@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 08:57 Europe/Warsaw",
+  "generated": "2026-12-28 09:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-28",
   "profiles": [
     {
@@ -851,9 +851,9 @@
       "repeatery": [],
       "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
       "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-      "wiadomosci": 117,
+      "wiadomosci": 119,
       "pierwszy": "2026-12-12 06:12",
-      "ostatni": "2026-12-28 08:29",
+      "ostatni": "2026-12-28 09:28",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -901,7 +901,8 @@
         "Rozrywka, żarty i linki: poranny link z widokami",
         "Sprzęt i oprogramowanie: wykrzykniki w aplikacji po podłączeniu",
         "Życie codzienne, praca i kuchnia: u teścia i urwany zasięg",
-        "Życie codzienne, praca i kuchnia: teść i zasięgi"
+        "Życie codzienne, praca i kuchnia: teść i zasięgi",
+        "Anteny: uszczelnianie anteny i złącza N"
       ]
     },
     {
@@ -1896,9 +1897,9 @@
       "repeatery": [],
       "opis": "Z Błonia (nick PL-KT-BŁONIE).",
       "pewnosc": "Jednorazowe „6h Tarnów” to zgłoszenie hopów, nie miejscowość zamieszkania.",
-      "wiadomosci": 63,
+      "wiadomosci": 64,
       "pierwszy": "2026-12-13 00:42",
-      "ostatni": "2026-12-27 23:09",
+      "ostatni": "2026-12-28 09:26",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -1913,12 +1914,14 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "tematy": [
         "Testy zasięgu popołudniowe i wieczorne",
@@ -1936,7 +1939,8 @@
         "Testy zasięgu: puste testy, Sącz i repeater Sabaudia",
         "Lokalne węzły i repeatery: słońce i ładowanie RPT",
         "Życie codzienne, praca i kuchnia: po świętach i powrót do pracy",
-        "Rozrywka, żarty i linki: powtórzona wiadomość i Zielona Góra"
+        "Rozrywka, żarty i linki: powtórzona wiadomość i Zielona Góra",
+        "Anteny: uszczelnianie anteny i złącza N"
       ]
     },
     {
@@ -2070,9 +2074,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Gdańska (GDN w nicku).",
       "pewnosc": "Miejscowość tylko z nicku.",
-      "wiadomosci": 56,
+      "wiadomosci": 57,
       "pierwszy": "2026-12-12 05:12",
-      "ostatni": "2026-12-27 16:16",
+      "ostatni": "2026-12-28 09:37",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -2085,7 +2089,8 @@
         "2026-12-21",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13",
@@ -3196,9 +3201,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "brak danych",
-      "wiadomosci": 25,
+      "wiadomosci": 26,
       "pierwszy": "2026-12-12 12:39",
-      "ostatni": "2026-12-27 11:58",
+      "ostatni": "2026-12-28 09:41",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -3209,7 +3214,8 @@
         "2026-12-18",
         "2026-12-22",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-14",
@@ -3226,7 +3232,8 @@
         "Zasilanie solarne i akumulatory",
         "Boty, adverty i moderacja: czy Kondziu1 to bot",
         "Rozrywka, żarty i linki: jak na kanale 19 CB",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie"
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Anteny: uszczelnianie anteny i złącza N"
       ]
     },
     {
