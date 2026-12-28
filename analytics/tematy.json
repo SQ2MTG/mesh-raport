@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 16:57 Europe/Warsaw",
+  "generated": "2026-12-28 17:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -203,10 +203,10 @@
         },
         {
           "date": "2026-12-28",
-          "count": 3
+          "count": 4
         }
       ],
-      "total": 74,
+      "total": 75,
       "days": 13,
       "first": "2026-12-12",
       "last": "2026-12-28"
@@ -274,12 +274,16 @@
         {
           "date": "2026-12-27",
           "count": 8
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
         }
       ],
-      "total": 55,
-      "days": 15,
+      "total": 56,
+      "days": 16,
       "first": "2026-12-12",
-      "last": "2026-12-27"
+      "last": "2026-12-28"
     },
     {
       "name": "Ustawienia 2-byte / ścieżki",
@@ -542,12 +546,16 @@
         {
           "date": "2026-12-26",
           "count": 3
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
         }
       ],
-      "total": 31,
-      "days": 15,
+      "total": 32,
+      "days": 16,
       "first": "2026-12-12",
-      "last": "2026-12-26"
+      "last": "2026-12-28"
     },
     {
       "name": "Raport mesh-raport i publikacja rozmów",
@@ -634,12 +642,16 @@
         {
           "date": "2026-12-25",
           "count": 1
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
         }
       ],
-      "total": 14,
-      "days": 11,
+      "total": 15,
+      "days": 12,
       "first": "2026-12-13",
-      "last": "2026-12-25"
+      "last": "2026-12-28"
     },
     {
       "name": "Regiony MeshCore",
@@ -1249,10 +1261,10 @@
         },
         {
           "date": "2026-12-28",
-          "count": 3
+          "count": 4
         }
       ],
-      "total": 5,
+      "total": 6,
       "days": 2,
       "first": "2026-12-27",
       "last": "2026-12-28"
