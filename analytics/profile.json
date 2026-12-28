@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 22:57 Europe/Warsaw",
+  "generated": "2026-12-28 23:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-28",
   "profiles": [
     {
@@ -173,9 +173,9 @@
       ],
       "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
       "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-      "wiadomosci": 294,
+      "wiadomosci": 295,
       "pierwszy": "2026-12-18 16:56",
-      "ostatni": "2026-12-28 17:40",
+      "ostatni": "2026-12-28 23:44",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
@@ -287,7 +287,8 @@
         "Życie codzienne, praca i kuchnia: wolny tydzień kontra praca w poniedziałek",
         "Życie codzienne, praca i kuchnia: cisza, praca i płatności online",
         "Życie codzienne, praca i kuchnia: nudy i nadpsuty bigos",
-        "Społeczność MeshCore: skąd pisze i uszkodzony repeater"
+        "Społeczność MeshCore: skąd pisze i uszkodzony repeater",
+        "Życie codzienne, praca i kuchnia: późny powrót z pracy"
       ]
     },
     {
@@ -730,9 +731,9 @@
       "repeatery": [],
       "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
       "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-      "wiadomosci": 127,
+      "wiadomosci": 129,
       "pierwszy": "2026-12-12 00:55",
-      "ostatni": "2026-12-28 12:13",
+      "ostatni": "2026-12-28 23:54",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -782,7 +783,8 @@
         "Życie codzienne, praca i kuchnia: tydzień wolnego i Diuna",
         "Testy zasięgu: odbiór ROB SP2RZ",
         "Życie codzienne, praca i kuchnia: po świętach",
-        "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne"
+        "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
+        "Życie codzienne, praca i kuchnia: późny powrót z pracy"
       ]
     },
     {
@@ -1104,9 +1106,9 @@
       ],
       "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka). Wskazywał Nigerię jako najtańszą opcję YouTube Premium.",
       "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
-      "wiadomosci": 110,
+      "wiadomosci": 111,
       "pierwszy": "2026-12-12 00:04",
-      "ostatni": "2026-12-28 20:21",
+      "ostatni": "2026-12-28 23:42",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1172,7 +1174,8 @@
         "Życie codzienne, praca i kuchnia: praca, kawa i akwarium",
         "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel",
         "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
-        "Sprzęt i oprogramowanie: Malinka, ESP32 i OpenHop"
+        "Sprzęt i oprogramowanie: Malinka, ESP32 i OpenHop",
+        "Życie codzienne, praca i kuchnia: późny powrót z pracy"
       ]
     },
     {
@@ -2480,9 +2483,9 @@
       "repeatery": [],
       "opis": "Uczestnik promujący regiony MeshCore i stronę diver.net.pl; prefiks CCH w nicku wskazuje powiat chełmiński.",
       "pewnosc": "Miejscowość tylko z prefiksu CCH w nicku.",
-      "wiadomosci": 46,
+      "wiadomosci": 47,
       "pierwszy": "2026-12-12 00:56",
-      "ostatni": "2026-12-28 19:07",
+      "ostatni": "2026-12-28 22:58",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-17",
@@ -8829,6 +8832,30 @@
       "tematy": [
         "Testy zasięgu",
         "Boty, adverty i moderacja: częstotliwość advertów repeaterów"
+      ]
+    },
+    {
+      "nick": "Jarek LSW",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Chełm",
+        "zrodlo": "wiadomosci"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik z Chełma; łapie tam repeatery z Rejowca i rozważał z Milesem ✨ węzeł u jego brata w Okszowie.",
+      "pewnosc": "Miejscowość z własnych wiadomości (łapie w Chełmie repeatery z Rejowca).",
+      "wiadomosci": 5,
+      "pierwszy": "2026-12-28 19:21",
+      "ostatni": "2026-12-28 23:06",
+      "dni_aktywnosci": [
+        "2026-12-28"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Lokalne węzły i repeatery: możliwy węzeł u brata w Okszowie i zasięg Chełma"
       ]
     }
   ]
