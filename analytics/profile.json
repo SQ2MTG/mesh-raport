@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 15:57 Europe/Warsaw",
+  "generated": "2026-12-28 16:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-28",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 448,
+      "wiadomosci": 449,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-28 07:23",
+      "ostatni": "2026-12-28 16:56",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -57,7 +57,8 @@
         "2026-12-22",
         "2026-12-24",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "tematy": [
         "Anteny",
@@ -142,7 +143,8 @@
         "Regiony MeshCore: wyłączenie #pl i odbiór Witomino",
         "Rozrywka, żarty i linki: żarty o jedzeniu dla wszystkich",
         "Testy zasięgu: sygnał do Rzeszowa i scope",
-        "Życie codzienne, praca i kuchnia: poświąteczny poniedziałkowy poranek"
+        "Życie codzienne, praca i kuchnia: poświąteczny poniedziałkowy poranek",
+        "Społeczność MeshCore: nieodnaleziona rzecz i popołudniowa pobudka"
       ]
     },
     {
