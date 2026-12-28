@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 20:57 Europe/Warsaw",
+  "generated": "2026-12-28 22:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -80,6 +80,68 @@
       "last": "2026-12-28"
     },
     {
+      "name": "Życie codzienne, praca i kuchnia",
+      "slug": "zycie-codzienne-praca-i-kuchnia",
+      "occurrences": [
+        {
+          "date": "2026-12-12",
+          "count": 1
+        },
+        {
+          "date": "2026-12-17",
+          "count": 3
+        },
+        {
+          "date": "2026-12-18",
+          "count": 9
+        },
+        {
+          "date": "2026-12-19",
+          "count": 5
+        },
+        {
+          "date": "2026-12-20",
+          "count": 4
+        },
+        {
+          "date": "2026-12-21",
+          "count": 4
+        },
+        {
+          "date": "2026-12-22",
+          "count": 7
+        },
+        {
+          "date": "2026-12-23",
+          "count": 4
+        },
+        {
+          "date": "2026-12-24",
+          "count": 8
+        },
+        {
+          "date": "2026-12-25",
+          "count": 7
+        },
+        {
+          "date": "2026-12-26",
+          "count": 4
+        },
+        {
+          "date": "2026-12-27",
+          "count": 15
+        },
+        {
+          "date": "2026-12-28",
+          "count": 4
+        }
+      ],
+      "total": 75,
+      "days": 13,
+      "first": "2026-12-12",
+      "last": "2026-12-28"
+    },
+    {
       "name": "Rozrywka, żarty i linki",
       "slug": "rozrywka-zarty-i-linki",
       "occurrences": [
@@ -148,68 +210,6 @@
       "days": 15,
       "first": "2026-12-13",
       "last": "2026-12-27"
-    },
-    {
-      "name": "Życie codzienne, praca i kuchnia",
-      "slug": "zycie-codzienne-praca-i-kuchnia",
-      "occurrences": [
-        {
-          "date": "2026-12-12",
-          "count": 1
-        },
-        {
-          "date": "2026-12-17",
-          "count": 3
-        },
-        {
-          "date": "2026-12-18",
-          "count": 9
-        },
-        {
-          "date": "2026-12-19",
-          "count": 5
-        },
-        {
-          "date": "2026-12-20",
-          "count": 4
-        },
-        {
-          "date": "2026-12-21",
-          "count": 4
-        },
-        {
-          "date": "2026-12-22",
-          "count": 7
-        },
-        {
-          "date": "2026-12-23",
-          "count": 4
-        },
-        {
-          "date": "2026-12-24",
-          "count": 8
-        },
-        {
-          "date": "2026-12-25",
-          "count": 7
-        },
-        {
-          "date": "2026-12-26",
-          "count": 4
-        },
-        {
-          "date": "2026-12-27",
-          "count": 15
-        },
-        {
-          "date": "2026-12-28",
-          "count": 4
-        }
-      ],
-      "total": 75,
-      "days": 13,
-      "first": "2026-12-12",
-      "last": "2026-12-28"
     },
     {
       "name": "Lokalne węzły i repeatery",
@@ -826,36 +826,6 @@
       "last": "2026-12-27"
     },
     {
-      "name": "Pomoc i poradniki dla użytkowników",
-      "slug": "pomoc-i-poradniki-dla-uzytkownikow",
-      "occurrences": [
-        {
-          "date": "2026-12-14",
-          "count": 1
-        },
-        {
-          "date": "2026-12-16",
-          "count": 1
-        },
-        {
-          "date": "2026-12-17",
-          "count": 3
-        },
-        {
-          "date": "2026-12-21",
-          "count": 1
-        },
-        {
-          "date": "2026-12-22",
-          "count": 2
-        }
-      ],
-      "total": 8,
-      "days": 5,
-      "first": "2026-12-14",
-      "last": "2026-12-22"
-    },
-    {
       "name": "Propagacja i anomalie sieci",
       "slug": "propagacja-i-anomalie-sieci",
       "occurrences": [
@@ -891,6 +861,122 @@
       "total": 9,
       "days": 7,
       "first": "2026-12-13",
+      "last": "2026-12-28"
+    },
+    {
+      "name": "Łączność awaryjna i blackout",
+      "slug": "lacznosc-awaryjna-i-blackout",
+      "occurrences": [
+        {
+          "date": "2026-12-13",
+          "count": 1
+        },
+        {
+          "date": "2026-12-16",
+          "count": 1
+        },
+        {
+          "date": "2026-12-18",
+          "count": 1
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1
+        },
+        {
+          "date": "2026-12-27",
+          "count": 5
+        }
+      ],
+      "total": 9,
+      "days": 5,
+      "first": "2026-12-13",
+      "last": "2026-12-27"
+    },
+    {
+      "name": "Pomoc i poradniki dla użytkowników",
+      "slug": "pomoc-i-poradniki-dla-uzytkownikow",
+      "occurrences": [
+        {
+          "date": "2026-12-14",
+          "count": 1
+        },
+        {
+          "date": "2026-12-16",
+          "count": 1
+        },
+        {
+          "date": "2026-12-17",
+          "count": 3
+        },
+        {
+          "date": "2026-12-21",
+          "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 2
+        }
+      ],
+      "total": 8,
+      "days": 5,
+      "first": "2026-12-14",
+      "last": "2026-12-22"
+    },
+    {
+      "name": "Room servery i kanały",
+      "slug": "room-servery-i-kanaly",
+      "occurrences": [
+        {
+          "date": "2026-12-13",
+          "count": 1
+        },
+        {
+          "date": "2026-12-20",
+          "count": 1
+        },
+        {
+          "date": "2026-12-21",
+          "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 1
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1
+        },
+        {
+          "date": "2026-12-27",
+          "count": 1
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
+        }
+      ],
+      "total": 7,
+      "days": 7,
+      "first": "2026-12-13",
+      "last": "2026-12-28"
+    },
+    {
+      "name": "Społeczność MeshCore",
+      "slug": "spolecznosc-meshcore",
+      "occurrences": [
+        {
+          "date": "2026-12-27",
+          "count": 2
+        },
+        {
+          "date": "2026-12-28",
+          "count": 5
+        }
+      ],
+      "total": 7,
+      "days": 2,
+      "first": "2026-12-27",
       "last": "2026-12-28"
     },
     {
@@ -958,36 +1044,6 @@
       "last": "2026-12-25"
     },
     {
-      "name": "Łączność awaryjna i blackout",
-      "slug": "lacznosc-awaryjna-i-blackout",
-      "occurrences": [
-        {
-          "date": "2026-12-13",
-          "count": 1
-        },
-        {
-          "date": "2026-12-16",
-          "count": 1
-        },
-        {
-          "date": "2026-12-18",
-          "count": 1
-        },
-        {
-          "date": "2026-12-26",
-          "count": 1
-        },
-        {
-          "date": "2026-12-27",
-          "count": 5
-        }
-      ],
-      "total": 9,
-      "days": 5,
-      "first": "2026-12-13",
-      "last": "2026-12-27"
-    },
-    {
       "name": "Aktywność na kanale i statystyki",
       "slug": "aktywnosc-na-kanale-i-statystyki",
       "occurrences": [
@@ -1004,44 +1060,6 @@
       "days": 2,
       "first": "2026-12-18",
       "last": "2026-12-19"
-    },
-    {
-      "name": "Room servery i kanały",
-      "slug": "room-servery-i-kanaly",
-      "occurrences": [
-        {
-          "date": "2026-12-13",
-          "count": 1
-        },
-        {
-          "date": "2026-12-20",
-          "count": 1
-        },
-        {
-          "date": "2026-12-21",
-          "count": 1
-        },
-        {
-          "date": "2026-12-22",
-          "count": 1
-        },
-        {
-          "date": "2026-12-26",
-          "count": 1
-        },
-        {
-          "date": "2026-12-27",
-          "count": 1
-        },
-        {
-          "date": "2026-12-28",
-          "count": 1
-        }
-      ],
-      "total": 7,
-      "days": 7,
-      "first": "2026-12-13",
-      "last": "2026-12-28"
     },
     {
       "name": "Home Assistant",
@@ -1254,24 +1272,6 @@
       "days": 1,
       "first": "2026-12-25",
       "last": "2026-12-25"
-    },
-    {
-      "name": "Społeczność MeshCore",
-      "slug": "spolecznosc-meshcore",
-      "occurrences": [
-        {
-          "date": "2026-12-27",
-          "count": 2
-        },
-        {
-          "date": "2026-12-28",
-          "count": 4
-        }
-      ],
-      "total": 6,
-      "days": 2,
-      "first": "2026-12-27",
-      "last": "2026-12-28"
     }
   ]
 }
