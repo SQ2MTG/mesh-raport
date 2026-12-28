@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 11:57 Europe/Warsaw",
+  "generated": "2026-12-28 12:58 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-28",
   "profiles": [
     {
@@ -621,9 +621,9 @@
       "repeatery": [],
       "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
       "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-      "wiadomosci": 126,
+      "wiadomosci": 127,
       "pierwszy": "2026-12-12 00:55",
-      "ostatni": "2026-12-28 00:35",
+      "ostatni": "2026-12-28 12:13",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -993,9 +993,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
       "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-      "wiadomosci": 109,
+      "wiadomosci": 111,
       "pierwszy": "2026-12-12 01:47",
-      "ostatni": "2026-12-28 06:54",
+      "ostatni": "2026-12-28 12:41",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1060,7 +1060,8 @@
         "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany",
         "Ustawienia 2-byte / ścieżki: dlaczego domyślnie 1 byte",
         "Testy zasięgu: odbiór ROB SP2RZ",
-        "Lokalne węzły i repeatery: pozycja na mapie i advert"
+        "Lokalne węzły i repeatery: pozycja na mapie i advert",
+        "Ustawienia 2-byte / ścieżki: instrukcja dla nowego użytkownika"
       ]
     },
     {
@@ -1710,9 +1711,9 @@
       "repeatery": [],
       "opis": "Jozef ze Słowacji, pisze po słowacku i polsku; odbiera w Šarišských Michalian; znak OM0 to Słowacja.",
       "pewnosc": "Imię z nicku; Słowacja z własnych powitań.",
-      "wiadomosci": 66,
+      "wiadomosci": 68,
       "pierwszy": "2026-12-12 07:08",
-      "ostatni": "2026-12-28 08:40",
+      "ostatni": "2026-12-28 12:47",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1728,7 +1729,8 @@
         "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-28"
       ],
       "tematy": [
         "Życie codzienne, praca i kuchnia",
@@ -1741,7 +1743,8 @@
         "Sprzęt i oprogramowanie: przenoszenie historii i kontaktów",
         "Testy zasięgu: Gorlice, Słowacja i Świdnik",
         "Pomoc i poradniki dla użytkowników: Jozef ze Słowacji i nauka tematu",
-        "Testy zasięgu: sygnał z Sanoka wieczorem"
+        "Testy zasięgu: sygnał z Sanoka wieczorem",
+        "Społeczność MeshCore: pozdrowienia ze Słowacji"
       ]
     },
     {
@@ -1834,9 +1837,9 @@
       ],
       "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem. Testował antenę Fiberglass 40 w repeaterze, po której zasięg względem stockowej mocno mu spadł. Ma córkę; 18.12.2026 przerabiał dla niej garaż na dyskotekę i szukał aplikacji do obsługi lasera.",
       "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
-      "wiadomosci": 64,
+      "wiadomosci": 66,
       "pierwszy": "2026-12-12 13:23",
-      "ostatni": "2026-12-26 13:34",
+      "ostatni": "2026-12-28 12:44",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1852,7 +1855,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
@@ -1887,7 +1891,8 @@
         "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia",
         "Święta i przygotowania: życzenia i bombki",
         "Rozrywka, żarty i linki: komendy i chemia",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie"
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Propagacja i anomalie sieci: pytanie o podwyższoną propagację"
       ]
     },
     {
@@ -1903,9 +1908,9 @@
       "repeatery": [],
       "opis": "Z Błonia (nick PL-KT-BŁONIE).",
       "pewnosc": "Jednorazowe „6h Tarnów” to zgłoszenie hopów, nie miejscowość zamieszkania.",
-      "wiadomosci": 64,
+      "wiadomosci": 65,
       "pierwszy": "2026-12-13 00:42",
-      "ostatni": "2026-12-28 09:26",
+      "ostatni": "2026-12-28 12:01",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -2027,9 +2032,9 @@
       ],
       "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 58,
+      "wiadomosci": 59,
       "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2026-12-28 00:28",
+      "ostatni": "2026-12-28 12:00",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23",
@@ -2766,9 +2771,9 @@
       ],
       "opis": "Michael z Mielca, używa ThinkNode M1; ma własny repeater z płytki pod zasilaczem z anteną ok. 12 cm zmierzoną pod SWR i planuje solarny repeater łączący Mielec z Sandomierzem.",
       "pewnosc": "Imię z nicku; Mielec z własnych powitań i raportów.",
-      "wiadomosci": 39,
+      "wiadomosci": 40,
       "pierwszy": "2026-12-12 09:29",
-      "ostatni": "2026-12-28 07:12",
+      "ostatni": "2026-12-28 12:10",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
@@ -6126,19 +6131,22 @@
       "repeatery": [],
       "opis": "Uczestnik kanału, któremu po dłuższym czasie prób udało się połączyć ze swojej wsi.",
       "pewnosc": "Miejscowość nieznana; sam podał tylko, że łączy się ze wsi.",
-      "wiadomosci": 8,
+      "wiadomosci": 9,
       "pierwszy": "2026-12-27 11:26",
-      "ostatni": "2026-12-27 15:29",
+      "ostatni": "2026-12-28 12:37",
       "dni_aktywnosci": [
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "tematy": [
         "Testy zasięgu: połączenie ze wsi i hopy",
         "Ustawienia 2-byte / ścieżki: połączenie z Gdańskiem i rada 2 Byte",
-        "Testy zasięgu: atk10 na repeaterze i odbiór"
+        "Testy zasięgu: atk10 na repeaterze i odbiór",
+        "Ustawienia 2-byte / ścieżki: instrukcja dla nowego użytkownika"
       ]
     },
     {
