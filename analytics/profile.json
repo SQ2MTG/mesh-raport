@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27 23:57 Europe/Warsaw",
-  "range": "2026-12-12 – 2026-12-27",
+  "generated": "2026-12-28 00:57 Europe/Warsaw",
+  "range": "2026-12-12 – 2026-12-28",
   "profiles": [
     {
       "nick": "RED-01 SOLAR-YAGI",
@@ -618,9 +618,9 @@
       "repeatery": [],
       "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
       "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-      "wiadomosci": 125,
+      "wiadomosci": 126,
       "pierwszy": "2026-12-12 00:55",
-      "ostatni": "2026-12-27 19:51",
+      "ostatni": "2026-12-28 00:35",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -635,7 +635,8 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13",
@@ -1754,9 +1755,9 @@
       "repeatery": [],
       "opis": "Witek z powiatu grudziądzkiego (CGR w nicku).",
       "pewnosc": "Imię i miejscowość z nicku.",
-      "wiadomosci": 70,
+      "wiadomosci": 73,
       "pierwszy": "2026-12-12 14:25",
-      "ostatni": "2026-12-27 22:46",
+      "ostatni": "2026-12-28 00:19",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
@@ -1770,7 +1771,8 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-22",
@@ -1798,7 +1800,8 @@
         "Święta i przygotowania: życzenia po północy",
         "Życie codzienne, praca i kuchnia: po świętach",
         "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
-        "Życie codzienne, praca i kuchnia: cisza, praca i płatności online"
+        "Życie codzienne, praca i kuchnia: cisza, praca i płatności online",
+        "Życie codzienne, praca i kuchnia: boja nawigacyjna znaleziona w Sopocie"
       ]
     },
     {
@@ -2053,23 +2056,25 @@
       ],
       "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 55,
+      "wiadomosci": 58,
       "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2026-12-27 16:15",
+      "ostatni": "2026-12-28 00:28",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-22",
         "2026-12-23",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-28"
       ],
       "tematy": [
         "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct",
@@ -2087,7 +2092,8 @@
         "Lokalne węzły i repeatery: kontakt do GDYNIA Witomino RPT",
         "Ustawienia 2-byte / ścieżki: połączenie z Gdańskiem i rada 2 Byte",
         "Ustawienia 2-byte / ścieżki: dlaczego domyślnie 1 byte",
-        "Regiony MeshCore: brak regionów na SOP DW RPT"
+        "Regiony MeshCore: brak regionów na SOP DW RPT",
+        "Życie codzienne, praca i kuchnia: boja nawigacyjna znaleziona w Sopocie"
       ]
     },
     {
