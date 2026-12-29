@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 05:57 Europe/Warsaw",
+  "generated": "2026-12-29 06:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-29",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 480,
+      "wiadomosci": 484,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-28 21:59",
+      "ostatni": "2026-12-29 06:34",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -41,7 +41,8 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -148,7 +149,8 @@
         "Życie codzienne, praca i kuchnia: praca, kawa i akwarium",
         "Boty, adverty i moderacja: częstotliwość advertów repeaterów",
         "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel",
-        "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera"
+        "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
       ]
     },
     {
@@ -881,9 +883,9 @@
       "repeatery": [],
       "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
       "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-      "wiadomosci": 122,
+      "wiadomosci": 123,
       "pierwszy": "2026-12-12 06:12",
-      "ostatni": "2026-12-28 10:44",
+      "ostatni": "2026-12-29 06:50",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -894,7 +896,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -7464,9 +7467,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
       "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
-      "wiadomosci": 6,
+      "wiadomosci": 7,
       "pierwszy": "2026-12-15 22:45",
-      "ostatni": "2026-12-29 00:00",
+      "ostatni": "2026-12-29 06:00",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
