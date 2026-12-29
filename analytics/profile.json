@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 03:57 Europe/Warsaw",
+  "generated": "2026-12-29 04:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-29",
   "profiles": [
     {
@@ -2351,9 +2351,9 @@
       "repeatery": [],
       "opis": "Uczestnik raportujący odbiór z Łysuli i zasięg do Krosna.",
       "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-      "wiadomosci": 52,
+      "wiadomosci": 53,
       "pierwszy": "2026-12-17 04:17",
-      "ostatni": "2026-12-28 18:28",
+      "ostatni": "2026-12-29 04:40",
       "dni_aktywnosci": [
         "2026-12-17",
         "2026-12-18",
@@ -2365,7 +2365,8 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-17",
