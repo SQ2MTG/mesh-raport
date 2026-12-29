@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 20:00 Europe/Warsaw",
+  "generated": "2026-12-29 21:00 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-29",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 498,
+      "wiadomosci": 503,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-29 19:11",
+      "ostatni": "2026-12-29 20:19",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -153,7 +153,8 @@
         "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
         "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza",
         "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
-        "Lokalne węzły i repeatery: planowany repeater"
+        "Lokalne węzły i repeatery: planowany repeater",
+        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie"
       ]
     },
     {
@@ -659,9 +660,9 @@
       ],
       "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
       "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-      "wiadomosci": 138,
+      "wiadomosci": 143,
       "pierwszy": "2026-12-12 09:34",
-      "ostatni": "2026-12-29 17:39",
+      "ostatni": "2026-12-29 20:15",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -735,7 +736,8 @@
         "Boty, adverty i moderacja: częstotliwość advertów repeaterów",
         "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel",
         "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
-        "Pomoc i poradniki dla użytkowników: synchronizacja czasu"
+        "Pomoc i poradniki dla użytkowników: synchronizacja czasu",
+        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie"
       ]
     },
     {
@@ -1585,7 +1587,7 @@
       "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
       "wiadomosci": 80,
       "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2026-12-29 19:56",
+      "ostatni": "2026-12-29 19:57",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23",
@@ -8117,6 +8119,28 @@
       "tematy": [
         "Testy zasięgu",
         "Społeczność MeshCore: nieodnaleziona rzecz i popołudniowa pobudka"
+      ]
+    },
+    {
+      "nick": "tomeqXiao☪️",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Raportował słyszalność testu z okolic Chełma przy parku wodnym i podpowiadał sprawdzenie ustawień częstotliwości oraz trybu przekaźnika przy urządzeniu, z którego wiadomości nie wychodzą. Brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": "Tylko własne wiadomości z kanału; wzmianka o Chełmie nie potwierdza zamieszkania.",
+      "wiadomosci": 5,
+      "pierwszy": "2026-12-29 10:10",
+      "ostatni": "2026-12-29 20:36",
+      "dni_aktywnosci": [
+        "2026-12-29"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
+        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie"
       ]
     },
     {
