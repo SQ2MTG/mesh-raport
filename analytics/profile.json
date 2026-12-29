@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 10:57 Europe/Warsaw",
+ "generated": "2026-12-29 11:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-29",
  "profiles": [
   {
@@ -1017,6 +1017,93 @@
    ]
   },
   {
+   "nick": "CG_medzik",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Grudziądz",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
+   "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
+   "wiadomosci": 117,
+   "pierwszy": "2026-12-12 01:47",
+   "ostatni": "2026-12-29 11:34",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-15",
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-29"
+   ],
+   "tematy": [
+    "Anteny: ATK-10 i rurki pod antenę",
+    "Lokalne węzły i repeatery",
+    "Lot do Tromsø",
+    "Mapa mesh i narzędzia sieciowe",
+    "Najaktywniejsi",
+    "Pomoc i poradniki dla użytkowników",
+    "Regiony MeshCore",
+    "Repeater na Helu: noise floor i antena",
+    "Repeater na Helu: odbiór bezpośredni i airtime",
+    "Repeater na Helu: ustawienia i zakłócenia",
+    "Room servery i kanały",
+    "Rozrywka, żarty i linki",
+    "Raport mesh-raport: nowe funkcje",
+    "Sprzęt i oprogramowanie: drugi repeater na RAK4631",
+    "Święta i przygotowania",
+    "Aktywność na kanale i statystyki",
+    "Anteny",
+    "Raport mesh-raport",
+    "Raport mesh-raport i publikacja rozmów",
+    "Repeater na Helu",
+    "Sprzęt i oprogramowanie",
+    "Testy zasięgu",
+    "Testy zasięgu po 13",
+    "Ustawienia 2-byte / ścieżki wieczorem",
+    "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
+    "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik",
+    "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach",
+    "Rozrywka, żarty i linki: żarty o ORMO i ZOMO",
+    "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
+    "Święta i przygotowania: kolędowanie i życzenia przed północą",
+    "Święta i przygotowania: życzenia po północy",
+    "Rozrywka, żarty i linki: krótkie nocne reakcje",
+    "Życie codzienne, praca i kuchnia: nocna publiczność",
+    "Życie codzienne, praca i kuchnia: sałatka po świętach",
+    "Łączność awaryjna i blackout: zapchanie sieci i PMR",
+    "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany",
+    "Ustawienia 2-byte / ścieżki: dlaczego domyślnie 1 byte",
+    "Testy zasięgu: odbiór ROB SP2RZ",
+    "Lokalne węzły i repeatery: pozycja na mapie i advert",
+    "Ustawienia 2-byte / ścieżki: instrukcja dla nowego użytkownika",
+    "Ustawienia 2-byte / ścieżki: wdrożenie nowego użytkownika"
+   ]
+  },
+  {
    "nick": "🍉4R8U5_SenseCAP",
    "imie": null,
    "miejscowosc": {
@@ -1107,90 +1194,6 @@
     "Sprzęt i oprogramowanie: Malinka, ESP32 i OpenHop",
     "Życie codzienne, praca i kuchnia: późny powrót z pracy",
     "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza"
-   ]
-  },
-  {
-   "nick": "CG_medzik",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Grudziądz",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
-   "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 111,
-   "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2026-12-28 12:41",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-15",
-    "2026-12-24",
-    "2026-12-26",
-    "2026-12-27"
-   ],
-   "tematy": [
-    "Anteny: ATK-10 i rurki pod antenę",
-    "Lokalne węzły i repeatery",
-    "Lot do Tromsø",
-    "Mapa mesh i narzędzia sieciowe",
-    "Najaktywniejsi",
-    "Pomoc i poradniki dla użytkowników",
-    "Regiony MeshCore",
-    "Repeater na Helu: noise floor i antena",
-    "Repeater na Helu: odbiór bezpośredni i airtime",
-    "Repeater na Helu: ustawienia i zakłócenia",
-    "Room servery i kanały",
-    "Rozrywka, żarty i linki",
-    "Raport mesh-raport: nowe funkcje",
-    "Sprzęt i oprogramowanie: drugi repeater na RAK4631",
-    "Święta i przygotowania",
-    "Aktywność na kanale i statystyki",
-    "Anteny",
-    "Raport mesh-raport",
-    "Raport mesh-raport i publikacja rozmów",
-    "Repeater na Helu",
-    "Sprzęt i oprogramowanie",
-    "Testy zasięgu",
-    "Testy zasięgu po 13",
-    "Ustawienia 2-byte / ścieżki wieczorem",
-    "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
-    "Święta i przygotowania: bigos, barszcz, ryba po grecku i piernik",
-    "Ustawienia 2-byte / ścieżki: żarty o 1-bajtowcach",
-    "Rozrywka, żarty i linki: żarty o ORMO i ZOMO",
-    "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
-    "Święta i przygotowania: kolędowanie i życzenia przed północą",
-    "Święta i przygotowania: życzenia po północy",
-    "Rozrywka, żarty i linki: krótkie nocne reakcje",
-    "Życie codzienne, praca i kuchnia: nocna publiczność",
-    "Życie codzienne, praca i kuchnia: sałatka po świętach",
-    "Łączność awaryjna i blackout: zapchanie sieci i PMR",
-    "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany",
-    "Ustawienia 2-byte / ścieżki: dlaczego domyślnie 1 byte",
-    "Testy zasięgu: odbiór ROB SP2RZ",
-    "Lokalne węzły i repeatery: pozycja na mapie i advert",
-    "Ustawienia 2-byte / ścieżki: instrukcja dla nowego użytkownika"
    ]
   },
   {
@@ -1485,9 +1488,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 81,
+   "wiadomosci": 82,
    "pierwszy": "2026-12-15 11:30",
-   "ostatni": "2026-12-29 04:59",
+   "ostatni": "2026-12-29 11:12",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
@@ -1876,9 +1879,9 @@
    ],
    "opis": "Uczestnik z Koleczkowa z własnymi repeaterami; zimą chodzi na nartach/raczkach, ma pompę ciepła i ogrzewanie pelletem. Testował antenę Fiberglass 40 w repeaterze, po której zasięg względem stockowej mocno mu spadł. Ma córkę; 18.12.2026 przerabiał dla niej garaż na dyskotekę i szukał aplikacji do obsługi lasera.",
    "pewnosc": "Koleczkowo z pytania o region dla własnych rpt.",
-   "wiadomosci": 66,
+   "wiadomosci": 68,
    "pierwszy": "2026-12-12 13:23",
-   "ostatni": "2026-12-28 12:44",
+   "ostatni": "2026-12-29 11:41",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1895,7 +1898,8 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
@@ -1932,7 +1936,8 @@
     "Rozrywka, żarty i linki: komendy i chemia",
     "Życie codzienne, praca i kuchnia: nocne czuwanie",
     "Propagacja i anomalie sieci: pytanie o podwyższoną propagację",
-    "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel"
+    "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel",
+    "Ustawienia 2-byte / ścieżki: wdrożenie nowego użytkownika"
    ]
   },
   {
@@ -5157,6 +5162,34 @@
    ]
   },
   {
+   "nick": "Rigrep Base 🦢",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [
+    "Malinka (Raspberry Pi)",
+    "ESP32"
+   ],
+   "repeatery": [],
+   "opis": "Użytkownik kanału Public; opowiadał o Malince podłączonej do ESP32, która ma działać też jako observer, i zapraszał do prób na swoim room serverze.",
+   "pewnosc": null,
+   "wiadomosci": 12,
+   "pierwszy": "2026-12-28 18:05",
+   "ostatni": "2026-12-29 11:00",
+   "dni_aktywnosci": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
+    "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina, odbiór u RJS-KUN i pierwsza odpowiedź nowego użytkownika",
+    "Ustawienia 2-byte / ścieżki: wdrożenie nowego użytkownika"
+   ]
+  },
+  {
    "nick": "GKS-Ravek-WK-Bot🤖",
    "imie": null,
    "miejscowosc": {
@@ -5480,6 +5513,66 @@
    ]
   },
   {
+   "nick": "ROB SP2RZ",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Aktywny użytkownik kanału Public; testował łączność, zmienił ustawienie na 2-byte i pytał o ustawienie regionu oraz o brak własnego węzła na mapie mimo poprawnych ustawień.",
+   "pewnosc": "Brak pewnych danych osobowych z własnych wiadomości.",
+   "wiadomosci": 11,
+   "pierwszy": "2026-12-27 14:45",
+   "ostatni": "2026-12-29 10:57",
+   "dni_aktywnosci": [
+    "2026-12-27",
+    "2026-12-29"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-27"
+   ],
+   "tematy": [
+    "Ustawienia 2-byte / ścieżki: test i zmiana na 2-byte",
+    "Lokalne węzły i repeatery: brak węzła na mapie",
+    "Życie codzienne, praca i kuchnia: tydzień wolnego i Diuna",
+    "Testy zasięgu: odbiór ROB SP2RZ",
+    "Lokalne węzły i repeatery: pozycja na mapie i advert"
+   ]
+  },
+  {
+   "nick": "Luk_GD_T-Echo 🇵🇱",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Gdańsk",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [
+    "T-Echo"
+   ],
+   "repeatery": [],
+   "opis": "Użytkownik urządzenia T-Echo; z własnych wiadomości wynika, że ma żonę i troje małych dzieci.",
+   "pewnosc": "GD w nicku traktowane jako Gdańsk; Luk nie uznano za jednoznaczne imię.",
+   "wiadomosci": 11,
+   "pierwszy": "2026-12-12 01:22",
+   "ostatni": "2026-12-29 11:38",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2026-12-20",
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Życie codzienne, praca i kuchnia",
+    "Raport mesh-raport i publikacja rozmów",
+    "Pogoda i śnieg: mgła u Luk_GD_T-Echo 🇵🇱",
+    "Życie codzienne, praca i kuchnia: nudy i nadpsuty bigos"
+   ]
+  },
+  {
    "nick": "JaroB🇵🇱629F61A",
    "imie": null,
    "miejscowosc": null,
@@ -5684,64 +5777,6 @@
    ]
   },
   {
-   "nick": "ROB SP2RZ",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Aktywny użytkownik kanału Public; testował łączność, zmienił ustawienie na 2-byte i pytał o ustawienie regionu oraz o brak własnego węzła na mapie mimo poprawnych ustawień.",
-   "pewnosc": "Brak pewnych danych osobowych z własnych wiadomości.",
-   "wiadomosci": 10,
-   "pierwszy": "2026-12-27 14:45",
-   "ostatni": "2026-12-27 18:33",
-   "dni_aktywnosci": [
-    "2026-12-27"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-27"
-   ],
-   "tematy": [
-    "Ustawienia 2-byte / ścieżki: test i zmiana na 2-byte",
-    "Lokalne węzły i repeatery: brak węzła na mapie",
-    "Życie codzienne, praca i kuchnia: tydzień wolnego i Diuna",
-    "Testy zasięgu: odbiór ROB SP2RZ",
-    "Lokalne węzły i repeatery: pozycja na mapie i advert"
-   ]
-  },
-  {
-   "nick": "Luk_GD_T-Echo 🇵🇱",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Gdańsk",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [
-    "T-Echo"
-   ],
-   "repeatery": [],
-   "opis": "Użytkownik urządzenia T-Echo; z własnych wiadomości wynika, że ma żonę i troje małych dzieci.",
-   "pewnosc": "GD w nicku traktowane jako Gdańsk; Luk nie uznano za jednoznaczne imię.",
-   "wiadomosci": 10,
-   "pierwszy": "2026-12-12 01:22",
-   "ostatni": "2026-12-28 14:11",
-   "dni_aktywnosci": [
-    "2026-12-12",
-    "2026-12-20",
-    "2026-12-28"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Życie codzienne, praca i kuchnia",
-    "Raport mesh-raport i publikacja rozmów",
-    "Pogoda i śnieg: mgła u Luk_GD_T-Echo 🇵🇱",
-    "Życie codzienne, praca i kuchnia: nudy i nadpsuty bigos"
-   ]
-  },
-  {
    "nick": "itek_gda",
    "imie": null,
    "miejscowosc": "Gdańsk (wg nicku)",
@@ -5826,33 +5861,6 @@
     "Testy zasięgu: atk10 na repeaterze i odbiór",
     "Ustawienia 2-byte / ścieżki: instrukcja dla nowego użytkownika",
     "Testy zasięgu"
-   ]
-  },
-  {
-   "nick": "Rigrep Base 🦢",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [
-    "Malinka (Raspberry Pi)",
-    "ESP32"
-   ],
-   "repeatery": [],
-   "opis": "Użytkownik kanału Public; opowiadał o Malince podłączonej do ESP32, która ma działać też jako observer, i zapraszał do prób na swoim room serverze.",
-   "pewnosc": null,
-   "wiadomosci": 10,
-   "pierwszy": "2026-12-28 18:05",
-   "ostatni": "2026-12-29 10:56",
-   "dni_aktywnosci": [
-    "2026-12-28",
-    "2026-12-29"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
-    "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
-    "Testy zasięgu: sygnał w 11 hopach do Lublina, odbiór u RJS-KUN i pierwsza odpowiedź nowego użytkownika"
    ]
   },
   {
@@ -9008,6 +9016,32 @@
    ],
    "tematy": [
     "Lokalne węzły i repeatery: możliwy węzeł u brata w Okszowie i zasięg Chełma"
+   ]
+  },
+  {
+   "nick": "Pierwszy Test Gd Centr",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Gdańsk (centrum)",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Nowy użytkownik MeshCore z Gdańska (oznaczenie Gd Centr w nicku); 29.12.2026 pierwszy raz uruchomił MeshCore i dostał pomoc przy ustawieniu 2-byte oraz zmianie nicku.",
+   "pewnosc": "Miejscowość tylko z oznaczenia Gd Centr w nicku.",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-29 10:49",
+   "ostatni": "2026-12-29 11:33",
+   "dni_aktywnosci": [
+    "2026-12-29"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-29"
+   ],
+   "tematy": [
+    "Ustawienia 2-byte / ścieżki: wdrożenie nowego użytkownika"
    ]
   }
  ]
