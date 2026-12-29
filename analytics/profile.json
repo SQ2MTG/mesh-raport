@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 13:57 Europe/Warsaw",
+  "generated": "2026-12-29 14:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-29",
   "profiles": [
     {
@@ -176,9 +176,9 @@
       ],
       "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
       "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-      "wiadomosci": 308,
+      "wiadomosci": 309,
       "pierwszy": "2026-12-18 16:56",
-      "ostatni": "2026-12-29 12:47",
+      "ostatni": "2026-12-29 14:55",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
@@ -296,7 +296,8 @@
         "Życie codzienne, praca i kuchnia: późny powrót z pracy",
         "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
         "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza",
-        "Pogoda i śnieg: wiatr przeszkadza w pracach na dachu"
+        "Pogoda i śnieg: wiatr przeszkadza w pracach na dachu",
+        "Regiony MeshCore"
       ]
     },
     {
@@ -1365,9 +1366,9 @@
       "repeatery": [],
       "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
       "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-      "wiadomosci": 89,
+      "wiadomosci": 90,
       "pierwszy": "2026-12-12 22:40",
-      "ostatni": "2026-12-27 20:38",
+      "ostatni": "2026-12-29 14:14",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1379,7 +1380,8 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-29"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-23",
@@ -1406,7 +1408,8 @@
         "Sprzęt i oprogramowanie: Heltec V4 i częstotliwość 868",
         "Testy zasięgu: połączenie ze wsi i hopy",
         "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany",
-        "Testy zasięgu: wieczorny test, hopy i niedziałający priv"
+        "Testy zasięgu: wieczorny test, hopy i niedziałający priv",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
       ]
     },
     {
@@ -1490,9 +1493,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-      "wiadomosci": 82,
+      "wiadomosci": 83,
       "pierwszy": "2026-12-15 11:30",
-      "ostatni": "2026-12-29 11:12",
+      "ostatni": "2026-12-29 14:56",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -1552,7 +1555,8 @@
         "Życie codzienne, praca i kuchnia: nocne czuwanie",
         "Rozrywka, żarty i linki: nocna nuda",
         "Testy zasięgu: sygnał przez całą Polskę",
-        "Testy zasięgu: gdzie dolatuje sygnał"
+        "Testy zasięgu: gdzie dolatuje sygnał",
+        "Pogoda i śnieg: wiatr przeszkadza w pracach na dachu"
       ]
     },
     {
@@ -1569,9 +1573,9 @@
       ],
       "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 76,
+      "wiadomosci": 77,
       "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2026-12-28 22:18",
+      "ostatni": "2026-12-29 14:40",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23",
@@ -1579,7 +1583,8 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-22",
@@ -1610,7 +1615,8 @@
         "Społeczność MeshCore: zmieniający się adres",
         "Lokalne węzły i repeatery: nowy repeater OMNI i room server",
         "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
-        "Sprzęt i oprogramowanie: własny bin dla użytkowników mesh"
+        "Sprzęt i oprogramowanie: własny bin dla użytkowników mesh",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
       ]
     },
     {
@@ -2199,9 +2205,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
-      "wiadomosci": 54,
+      "wiadomosci": 55,
       "pierwszy": "2026-12-12 08:08",
-      "ostatni": "2026-12-29 05:35",
+      "ostatni": "2026-12-29 14:53",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -2238,7 +2244,8 @@
         "Testy zasięgu",
         "Testy zasięgu po 13",
         "Testy zasięgu poranne",
-        "Ustawienia 2-byte / ścieżki"
+        "Ustawienia 2-byte / ścieżki",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
       ]
     },
     {
@@ -5000,15 +5007,16 @@
       "repeatery": [],
       "opis": "Uczestnik kanału oznaczony prefiksem GKW (Kwidzyn).",
       "pewnosc": "brak danych",
-      "wiadomosci": 12,
+      "wiadomosci": 14,
       "pierwszy": "2026-12-12 10:52",
-      "ostatni": "2026-12-24 10:53",
+      "ostatni": "2026-12-29 14:02",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-16",
         "2026-12-20",
         "2026-12-22",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-29"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-24"
@@ -5016,7 +5024,8 @@
       "tematy": [
         "Regiony MeshCore",
         "Pomoc i poradniki dla użytkowników: nowy użytkownik z Olsztyna-Jarot nie widzi odpowiedzi",
-        "Święta i przygotowania: życzenia i bombki"
+        "Święta i przygotowania: życzenia i bombki",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
       ]
     },
     {
