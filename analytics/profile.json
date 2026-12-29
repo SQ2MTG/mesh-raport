@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28 23:57 Europe/Warsaw",
-  "range": "2026-12-12 – 2026-12-28",
+  "generated": "2026-12-29 00:57 Europe/Warsaw",
+  "range": "2026-12-12 – 2026-12-29",
   "profiles": [
     {
       "nick": "RED-01 SOLAR-YAGI",
@@ -173,9 +173,9 @@
       ],
       "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
       "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-      "wiadomosci": 295,
+      "wiadomosci": 297,
       "pierwszy": "2026-12-18 16:56",
-      "ostatni": "2026-12-28 23:44",
+      "ostatni": "2026-12-29 00:09",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
@@ -187,7 +187,8 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-18",
@@ -288,7 +289,8 @@
         "Życie codzienne, praca i kuchnia: cisza, praca i płatności online",
         "Życie codzienne, praca i kuchnia: nudy i nadpsuty bigos",
         "Społeczność MeshCore: skąd pisze i uszkodzony repeater",
-        "Życie codzienne, praca i kuchnia: późny powrót z pracy"
+        "Życie codzienne, praca i kuchnia: późny powrót z pracy",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
       ]
     },
     {
@@ -3317,16 +3319,17 @@
       "repeatery": [],
       "opis": "brak danych",
       "pewnosc": "brak danych",
-      "wiadomosci": 25,
+      "wiadomosci": 26,
       "pierwszy": "2026-12-20 15:09",
-      "ostatni": "2026-12-28 22:36",
+      "ostatni": "2026-12-29 00:31",
       "dni_aktywnosci": [
         "2026-12-20",
         "2026-12-23",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-25"
@@ -3338,7 +3341,8 @@
         "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
         "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
         "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Testy zasięgu: wieczorny test, hopy i niedziałający priv"
+        "Testy zasięgu: wieczorny test, hopy i niedziałający priv",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
       ]
     },
     {
@@ -6297,15 +6301,17 @@
       "repeatery": [],
       "opis": "Użytkownik kanału Public; opowiadał o Malince podłączonej do ESP32, która ma działać też jako observer, i zapraszał do prób na swoim room serverze.",
       "pewnosc": null,
-      "wiadomosci": 8,
+      "wiadomosci": 9,
       "pierwszy": "2026-12-28 18:05",
-      "ostatni": "2026-12-28 19:40",
+      "ostatni": "2026-12-29 00:46",
       "dni_aktywnosci": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
-        "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera"
+        "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
       ]
     },
     {
@@ -7449,19 +7455,23 @@
       "repeatery": [],
       "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
       "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
-      "wiadomosci": 5,
+      "wiadomosci": 6,
       "pierwszy": "2026-12-15 22:45",
-      "ostatni": "2026-12-23 23:13",
+      "ostatni": "2026-12-29 00:00",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
         "2026-12-18",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-29"
       ],
-      "rozpoczete_rozmowy_dni": [],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-29"
+      ],
       "tematy": [
         "Testy zasięgu",
-        "Łączność awaryjna i blackout"
+        "Łączność awaryjna i blackout",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
       ]
     },
     {
