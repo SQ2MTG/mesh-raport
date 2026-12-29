@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 15:57 Europe/Warsaw",
+ "generated": "2026-12-29 16:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-29",
  "profiles": [
   {
@@ -21,9 +21,9 @@
    ],
    "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
    "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-   "wiadomosci": 486,
+   "wiadomosci": 491,
    "pierwszy": "2026-12-12 08:24",
-   "ostatni": "2026-12-29 07:40",
+   "ostatni": "2026-12-29 16:52",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -151,7 +151,8 @@
     "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel",
     "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
     "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
-    "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza"
+    "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ]
   },
   {
@@ -297,7 +298,8 @@
     "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
     "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza",
     "Pogoda i śnieg: wiatr przeszkadza w pracach na dachu",
-    "Regiony MeshCore"
+    "Regiony MeshCore",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ]
   },
   {
@@ -530,7 +532,8 @@
     "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
     "Społeczność MeshCore: dlaczego MeshCore",
     "Testy zasięgu: wieczorne jedynki",
-    "Ustawienia 2-byte / ścieżki: wieczorne przypomnienie"
+    "Ustawienia 2-byte / ścieżki: wieczorne przypomnienie",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ]
   },
   {
@@ -655,9 +658,9 @@
    ],
    "opis": "Uczestnik z Rumi, posiada własny repeater; często raportuje zasięg i liczbę hopów.",
    "pewnosc": "Rumia wielokrotnie w własnych raportach zasięgu i w nicku (RUM).",
-   "wiadomosci": 136,
+   "wiadomosci": 137,
    "pierwszy": "2026-12-12 09:34",
-   "ostatni": "2026-12-28 20:35",
+   "ostatni": "2026-12-29 16:53",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -671,7 +674,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-14",
@@ -728,7 +732,8 @@
     "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
     "Życie codzienne, praca i kuchnia: praca, kawa i akwarium",
     "Boty, adverty i moderacja: częstotliwość advertów repeaterów",
-    "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel"
+    "Propagacja i anomalie sieci: podwyższona propagacja, niski szum i ogłuchły Hel",
+    "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
    ]
   },
   {
@@ -1493,9 +1498,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 83,
+   "wiadomosci": 85,
    "pierwszy": "2026-12-15 11:30",
-   "ostatni": "2026-12-29 14:56",
+   "ostatni": "2026-12-29 16:01",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
@@ -1556,7 +1561,8 @@
     "Rozrywka, żarty i linki: nocna nuda",
     "Testy zasięgu: sygnał przez całą Polskę",
     "Testy zasięgu: gdzie dolatuje sygnał",
-    "Pogoda i śnieg: wiatr przeszkadza w pracach na dachu"
+    "Pogoda i śnieg: wiatr przeszkadza w pracach na dachu",
+    "Loty i łączność z samolotu: pozdrowienia z powietrza nad Warszawą"
    ]
   },
   {
@@ -1667,7 +1673,8 @@
     "Pomoc i poradniki dla użytkowników: Jozef ze Słowacji i nauka tematu",
     "Testy zasięgu: sygnał z Sanoka wieczorem",
     "Społeczność MeshCore: pozdrowienia ze Słowacji",
-    "Społeczność MeshCore: pozdrowienia ze Słowacji i łączność bezpośrednia"
+    "Społeczność MeshCore: pozdrowienia ze Słowacji i łączność bezpośrednia",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ]
   },
   {
@@ -2077,7 +2084,8 @@
     "Sprzęt i oprogramowanie: WebUI i zdjęcie z trasy",
     "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
     "Społeczność MeshCore: dlaczego MeshCore",
-    "Rozrywka, żarty i linki: powtórzona wiadomość i Zielona Góra"
+    "Rozrywka, żarty i linki: powtórzona wiadomość i Zielona Góra",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ]
   },
   {
@@ -2826,7 +2834,8 @@
     "Testy zasięgu",
     "Życie codzienne, praca i kuchnia: święta, spacer i rower",
     "Pogoda i śnieg: śnieg, deszcz i wiatr",
-    "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
+    "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ]
   },
   {
@@ -3218,7 +3227,8 @@
    "rozpoczete_rozmowy_dni": [
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-29"
    ],
    "tematy": [
     "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia",
@@ -3230,16 +3240,18 @@
     "Życie codzienne, praca i kuchnia: przeprosiny w Wigilię",
     "Życie codzienne, praca i kuchnia: nocne czuwanie",
     "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
-    "Święta i przygotowania: życzenia i bombki"
+    "Święta i przygotowania: życzenia i bombki",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ],
-   "wiadomosci": 29,
+   "wiadomosci": 30,
    "pierwszy": "2026-12-22 19:57",
-   "ostatni": "2026-12-25 13:41",
+   "ostatni": "2026-12-29 16:50",
    "dni_aktywnosci": [
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-29"
    ]
   },
   {
@@ -3659,15 +3671,16 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału.",
    "pewnosc": "Brak pewnych danych osobowych w własnych wiadomościach.",
-   "wiadomosci": 21,
+   "wiadomosci": 22,
    "pierwszy": "2026-12-16 23:47",
-   "ostatni": "2026-12-23 11:32",
+   "ostatni": "2026-12-29 16:37",
    "dni_aktywnosci": [
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-29"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-18",
@@ -4350,7 +4363,8 @@
     "Raport mesh-raport i publikacja rozmów",
     "Testy zasięgu i zasady testowania",
     "Łączność awaryjna i blackout: alarm w Tomaszowie Lubelskim i zdarzenie koło Mircza",
-    "Życie codzienne, praca i kuchnia: nocne czuwanie"
+    "Życie codzienne, praca i kuchnia: nocne czuwanie",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ]
   },
   {
@@ -5888,9 +5902,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Chełma; łapie tam repeatery z Rejowca i rozważał z Milesem ✨ węzeł u jego brata w Okszowie.",
    "pewnosc": "Miejscowość z własnych wiadomości (łapie w Chełmie repeatery z Rejowca).",
-   "wiadomosci": 10,
+   "wiadomosci": 11,
    "pierwszy": "2026-12-28 19:21",
-   "ostatni": "2026-12-29 15:19",
+   "ostatni": "2026-12-29 16:03",
    "dni_aktywnosci": [
     "2026-12-28",
     "2026-12-29"
@@ -5901,7 +5915,9 @@
    "tematy": [
     "Lokalne węzły i repeatery: możliwy węzeł u brata w Okszowie i zasięg Chełma",
     "Testy zasięgu: sygnał w 11 hopach do Lublina",
-    "Testy zasięgu"
+    "Testy zasięgu",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
+    "Loty i łączność z samolotu: pozdrowienia z powietrza nad Warszawą"
    ]
   },
   {
@@ -6765,7 +6781,9 @@
     "2026-12-29"
    ],
    "rozpoczete_rozmowy_dni": [],
-   "tematy": []
+   "tematy": [
+    "Pogoda i śnieg: wiatr przeszkadza w pracach na dachu"
+   ]
   },
   {
    "nick": "ELB_TM3RTR66",
@@ -7306,9 +7324,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału Public; pytał o interwał rozgłaszania repeatera i raportował odbiór testu w sześciu hopach do Ciechanowa. Brak pewnych danych o miejscowości, pracy, hobby i urządzeniach.",
    "pewnosc": "brak danych",
-   "wiadomosci": 6,
+   "wiadomosci": 8,
    "pierwszy": "2026-12-28 17:24",
-   "ostatni": "2026-12-29 09:02",
+   "ostatni": "2026-12-29 16:38",
    "dni_aktywnosci": [
     "2026-12-28",
     "2026-12-29"
@@ -7318,7 +7336,8 @@
    ],
    "tematy": [
     "Testy zasięgu",
-    "Boty, adverty i moderacja: częstotliwość advertów repeaterów"
+    "Boty, adverty i moderacja: częstotliwość advertów repeaterów",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ]
   },
   {
@@ -7356,12 +7375,14 @@
    "praca": null,
    "hobby": [],
    "urzadzenia": [],
-   "repeatery": [],
-   "opis": "brak danych",
-   "pewnosc": "Brak pewnych danych z własnych wiadomości.",
-   "wiadomosci": 6,
+   "repeatery": [
+    "własny repeater (interwał advertów 12 h)"
+   ],
+   "opis": "Uczestnik z Warszawy, 29.12.2026 przejazdem w Trójmieście; na swoim repeaterze ma ustawiony interwał advertów 12 godzin.",
+   "pewnosc": "Warszawa i przejazd przez Trójmiasto oraz 12 h na repeaterze z własnych wiadomości z 29.12.2026.",
+   "wiadomosci": 12,
    "pierwszy": "2026-12-27 01:17",
-   "ostatni": "2026-12-29 15:51",
+   "ostatni": "2026-12-29 16:39",
    "dni_aktywnosci": [
     "2026-12-27",
     "2026-12-29"
@@ -7370,7 +7391,9 @@
     "2026-12-29"
    ],
    "tematy": [
-    "Testy zasięgu"
+    "Testy zasięgu",
+    "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ]
   },
   {
@@ -8050,7 +8073,8 @@
    "tematy": [
     "Testy zasięgu: pakiety przez Beskid Sądecki",
     "Testy zasięgu: sygnał w 11 hopach do Lublina",
-    "Testy zasięgu"
+    "Testy zasięgu",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ]
   },
   {
