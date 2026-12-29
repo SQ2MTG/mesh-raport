@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 19:00 Europe/Warsaw",
+  "generated": "2026-12-29 20:00 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-29",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 496,
+      "wiadomosci": 498,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-29 18:40",
+      "ostatni": "2026-12-29 19:11",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1432,9 +1432,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-      "wiadomosci": 86,
+      "wiadomosci": 87,
       "pierwszy": "2026-12-15 11:30",
-      "ostatni": "2026-12-29 18:38",
+      "ostatni": "2026-12-29 19:37",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -1497,7 +1497,8 @@
         "Testy zasięgu: sygnał przez całą Polskę",
         "Testy zasięgu: gdzie dolatuje sygnał",
         "Pogoda i śnieg: wiatr przeszkadza w pracach na dachu",
-        "Loty i łączność z samolotu: pozdrowienia z powietrza nad Warszawą"
+        "Loty i łączność z samolotu: pozdrowienia z powietrza nad Warszawą",
+        "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
       ]
     },
     {
@@ -1582,9 +1583,9 @@
       ],
       "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 77,
+      "wiadomosci": 80,
       "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2026-12-29 14:40",
+      "ostatni": "2026-12-29 19:56",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23",
@@ -1601,7 +1602,8 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "tematy": [
         "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct",
@@ -1625,7 +1627,8 @@
         "Lokalne węzły i repeatery: nowy repeater OMNI i room server",
         "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
         "Sprzęt i oprogramowanie: własny bin dla użytkowników mesh",
-        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
+        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie"
       ]
     },
     {
@@ -2669,6 +2672,60 @@
       ]
     },
     {
+      "nick": "⚓koszmar-ny",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [
+        "odbiór ADS-B / lotnictwo"
+      ],
+      "urzadzenia": [
+        "odbiornik ADS-B"
+      ],
+      "repeatery": [],
+      "opis": "Uczestnik z własnym odbiornikiem ADS-B i botem na kanałach #test/#bot; testuje łączność m.in. z Kosakowa.",
+      "pewnosc": "Brak deklaracji miejscowości zamieszkania.",
+      "wiadomosci": 43,
+      "pierwszy": "2026-12-12 09:51",
+      "ostatni": "2026-12-29 19:32",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-24",
+        "2026-12-26",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-16",
+        "2026-12-28"
+      ],
+      "tematy": [
+        "Boty, adverty i moderacja: bot testowy",
+        "Home Assistant",
+        "Lokalne węzły i repeatery",
+        "Lot do Tromsø",
+        "Najaktywniejsi",
+        "Raport mesh-raport i publikacja rozmów",
+        "Repeater na Helu",
+        "Repeatery — lokalizacje i zgody",
+        "Testy zasięgu nocne i poranne",
+        "Boty, adverty i moderacja",
+        "Testy zasięgu między regionami",
+        "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
+        "Testy zasięgu",
+        "Życie codzienne, praca i kuchnia: święta, spacer i rower",
+        "Pogoda i śnieg: śnieg, deszcz i wiatr",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
+        "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
+        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie"
+      ]
+    },
+    {
       "nick": "Bleade",
       "imie": null,
       "miejscowosc": {
@@ -2724,59 +2781,6 @@
         "Lokalne węzły i repeatery",
         "Pogoda i śnieg",
         "Testy zasięgu po 13"
-      ]
-    },
-    {
-      "nick": "⚓koszmar-ny",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [
-        "odbiór ADS-B / lotnictwo"
-      ],
-      "urzadzenia": [
-        "odbiornik ADS-B"
-      ],
-      "repeatery": [],
-      "opis": "Uczestnik z własnym odbiornikiem ADS-B i botem na kanałach #test/#bot; testuje łączność m.in. z Kosakowa.",
-      "pewnosc": "Brak deklaracji miejscowości zamieszkania.",
-      "wiadomosci": 42,
-      "pierwszy": "2026-12-12 09:51",
-      "ostatni": "2026-12-29 18:15",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-16",
-        "2026-12-24",
-        "2026-12-26",
-        "2026-12-28",
-        "2026-12-29"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-16",
-        "2026-12-28"
-      ],
-      "tematy": [
-        "Boty, adverty i moderacja: bot testowy",
-        "Home Assistant",
-        "Lokalne węzły i repeatery",
-        "Lot do Tromsø",
-        "Najaktywniejsi",
-        "Raport mesh-raport i publikacja rozmów",
-        "Repeater na Helu",
-        "Repeatery — lokalizacje i zgody",
-        "Testy zasięgu nocne i poranne",
-        "Boty, adverty i moderacja",
-        "Testy zasięgu między regionami",
-        "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
-        "Testy zasięgu",
-        "Życie codzienne, praca i kuchnia: święta, spacer i rower",
-        "Pogoda i śnieg: śnieg, deszcz i wiatr",
-        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
-        "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
       ]
     },
     {
@@ -9194,6 +9198,29 @@
       ],
       "tematy": [
         "Lokalne węzły i repeatery: planowany repeater"
+      ]
+    },
+    {
+      "nick": "PL-mob🏃‍♂️",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Komentował pracę repeatera w Rykach i pomagał przy problemach z wychodzeniem wiadomości.",
+      "pewnosc": "Brak pewnych danych z własnych wiadomości; Lublin i Ryki wspomniane w kontekście odbioru/repeatera, nie jako miejscowość zamieszkania.",
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-13 16:03",
+      "ostatni": "2026-12-29 19:43",
+      "dni_aktywnosci": [
+        "2026-12-13",
+        "2026-12-29"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
+        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie"
       ]
     }
   ]
