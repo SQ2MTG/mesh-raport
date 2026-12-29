@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 11:57 Europe/Warsaw",
+ "generated": "2026-12-29 12:58 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-29",
  "profiles": [
   {
@@ -176,9 +176,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 305,
+   "wiadomosci": 308,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-29 09:08",
+   "ostatni": "2026-12-29 12:47",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -203,7 +203,8 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "tematy": [
     "Lokalne węzły i repeatery",
@@ -294,7 +295,8 @@
     "Społeczność MeshCore: skąd pisze i uszkodzony repeater",
     "Życie codzienne, praca i kuchnia: późny powrót z pracy",
     "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
-    "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza"
+    "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza",
+    "Pogoda i śnieg: wiatr przeszkadza w pracach na dachu"
    ]
   },
   {
@@ -6432,6 +6434,38 @@
    ]
   },
   {
+   "nick": "Koszmar-ny-GWE",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Wejherowo",
+    "zrodlo": "wg nicku"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
+   "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
+   "wiadomosci": 8,
+   "pierwszy": "2026-12-15 22:45",
+   "ostatni": "2026-12-29 12:00",
+   "dni_aktywnosci": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-18",
+    "2026-12-23",
+    "2026-12-29"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-29"
+   ],
+   "tematy": [
+    "Testy zasięgu",
+    "Łączność awaryjna i blackout",
+    "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
+   ]
+  },
+  {
    "nick": "SP5UGX-Stanley handy",
    "imie": "Stanley",
    "miejscowosc": {
@@ -6699,38 +6733,6 @@
     "Święta i przygotowania: życzenia i bombki",
     "Lokalne węzły i repeatery: nowe RPT po świętach",
     "Testy zasięgu"
-   ]
-  },
-  {
-   "nick": "Koszmar-ny-GWE",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Wejherowo",
-    "zrodlo": "wg nicku"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
-   "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
-   "wiadomosci": 7,
-   "pierwszy": "2026-12-15 22:45",
-   "ostatni": "2026-12-29 06:00",
-   "dni_aktywnosci": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-18",
-    "2026-12-23",
-    "2026-12-29"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-29"
-   ],
-   "tematy": [
-    "Testy zasięgu",
-    "Łączność awaryjna i blackout",
-    "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
    ]
   },
   {
@@ -7288,6 +7290,34 @@
    ]
   },
   {
+   "nick": "Hyperion 🇵🇱",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": "Brak pewnych danych z własnych wiadomości.",
+   "wiadomosci": 6,
+   "pierwszy": "2026-12-13 07:26",
+   "ostatni": "2026-12-29 12:36",
+   "dni_aktywnosci": [
+    "2026-12-13",
+    "2026-12-16",
+    "2026-12-25",
+    "2026-12-29"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-25",
+    "2026-12-29"
+   ],
+   "tematy": [
+    "Rozrywka, żarty i linki: plan postawienia",
+    "Room servery i kanały: kanał #bydgoszcz bez odpowiedzi"
+   ]
+  },
+  {
    "nick": "SQ8LUC Mobil",
    "imie": null,
    "miejscowosc": null,
@@ -7688,31 +7718,6 @@
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
     "Testy zasięgu"
-   ]
-  },
-  {
-   "nick": "Hyperion 🇵🇱",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-   "pewnosc": "Brak pewnych danych z własnych wiadomości.",
-   "wiadomosci": 5,
-   "pierwszy": "2026-12-13 07:26",
-   "ostatni": "2026-12-25 12:43",
-   "dni_aktywnosci": [
-    "2026-12-13",
-    "2026-12-16",
-    "2026-12-25"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-25"
-   ],
-   "tematy": [
-    "Rozrywka, żarty i linki: plan postawienia"
    ]
   },
   {
@@ -9042,6 +9047,30 @@
    ],
    "tematy": [
     "Ustawienia 2-byte / ścieżki: wdrożenie nowego użytkownika"
+   ]
+  },
+  {
+   "nick": "Zwi",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "brak danych",
+   "pewnosc": "brak danych",
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-28 11:55",
+   "ostatni": "2026-12-29 12:21",
+   "dni_aktywnosci": [
+    "2026-12-28",
+    "2026-12-29"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-29"
+   ],
+   "tematy": [
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
    ]
   }
  ]
