@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 00:57 Europe/Warsaw",
+  "generated": "2026-12-29 03:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-29",
   "profiles": [
     {
@@ -535,9 +535,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-      "wiadomosci": 183,
+      "wiadomosci": 184,
       "pierwszy": "2026-12-12 18:56",
-      "ostatni": "2026-12-27 23:02",
+      "ostatni": "2026-12-29 03:02",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -554,7 +554,8 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-29"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
@@ -564,7 +565,8 @@
         "2026-12-21",
         "2026-12-24",
         "2026-12-26",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-29"
       ],
       "tematy": [
         "Najaktywniejsi",
@@ -621,7 +623,8 @@
         "Łączność awaryjna i blackout: alarm w Tomaszowie Lubelskim i zdarzenie koło Mircza",
         "Regiony MeshCore: regiony na repeaterach i trudny kontakt z Lublinem",
         "Święta i przygotowania",
-        "Życie codzienne, praca i kuchnia: nocny spokój"
+        "Życie codzienne, praca i kuchnia: nocny spokój",
+        "Aktywność na kanale i statystyki: nocna cisza"
       ]
     },
     {
@@ -8866,6 +8869,33 @@
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
         "Lokalne węzły i repeatery: możliwy węzeł u brata w Okszowie i zasięg Chełma"
+      ]
+    },
+    {
+      "nick": "PL-RZ-Misz",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Rzeszów",
+        "zrodlo": "wg nicku"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; we własnych wiadomościach wspominał Rzeszów i łączność w jego stronę.",
+      "pewnosc": "Miejscowość wg nicku (RZ = Rzeszów); Rzeszów także z własnych wiadomości, bez deklaracji zamieszkania.",
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-19 00:36",
+      "ostatni": "2026-12-29 03:10",
+      "dni_aktywnosci": [
+        "2026-12-19",
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Aktywność na kanale i statystyki: nocna cisza"
       ]
     }
   ]
