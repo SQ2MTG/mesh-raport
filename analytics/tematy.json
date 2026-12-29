@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 11:57 Europe/Warsaw",
+ "generated": "2026-12-29 12:58 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -558,12 +558,16 @@
     {
      "date": "2026-12-28",
      "count": 1
+    },
+    {
+     "date": "2026-12-29",
+     "count": 1
     }
    ],
-   "total": 32,
-   "days": 16,
+   "total": 33,
+   "days": 17,
    "first": "2026-12-12",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   {
    "name": "Raport mesh-raport i publikacja rozmów",
@@ -754,12 +758,16 @@
     {
      "date": "2026-12-28",
      "count": 1
+    },
+    {
+     "date": "2026-12-29",
+     "count": 1
     }
    ],
-   "total": 13,
-   "days": 9,
+   "total": 14,
+   "days": 10,
    "first": "2026-12-12",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   {
    "name": "Repeater na Helu",
@@ -974,12 +982,16 @@
     {
      "date": "2026-12-28",
      "count": 1
+    },
+    {
+     "date": "2026-12-29",
+     "count": 1
     }
    ],
-   "total": 7,
-   "days": 7,
+   "total": 8,
+   "days": 8,
    "first": "2026-12-13",
-   "last": "2026-12-28"
+   "last": "2026-12-29"
   },
   {
    "name": "Społeczność MeshCore",
