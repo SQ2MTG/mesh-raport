@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 23:00 Europe/Warsaw",
+ "generated": "2026-12-30 00:00 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-29",
  "profiles": [
   {
@@ -179,9 +179,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 313,
+   "wiadomosci": 318,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-29 22:56",
+   "ostatni": "2026-12-29 23:44",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -753,9 +753,9 @@
    "repeatery": [],
    "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
    "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-   "wiadomosci": 129,
+   "wiadomosci": 130,
    "pierwszy": "2026-12-12 00:55",
-   "ostatni": "2026-12-28 23:54",
+   "ostatni": "2026-12-29 23:43",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -771,7 +771,8 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13",
@@ -1041,9 +1042,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
    "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 118,
+   "wiadomosci": 124,
    "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2026-12-29 22:55",
+   "ostatni": "2026-12-29 23:40",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1223,9 +1224,9 @@
    ],
    "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
    "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-   "wiadomosci": 103,
+   "wiadomosci": 106,
    "pierwszy": "2026-12-12 10:45",
-   "ostatni": "2026-12-29 22:22",
+   "ostatni": "2026-12-29 23:33",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1435,9 +1436,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 89,
+   "wiadomosci": 91,
    "pierwszy": "2026-12-15 11:30",
-   "ostatni": "2026-12-29 22:39",
+   "ostatni": "2026-12-29 23:17",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
@@ -1776,9 +1777,9 @@
    "repeatery": [],
    "opis": "Witek z powiatu grudziądzkiego (CGR w nicku).",
    "pewnosc": "Imię i miejscowość z nicku.",
-   "wiadomosci": 76,
+   "wiadomosci": 77,
    "pierwszy": "2026-12-12 14:25",
-   "ostatni": "2026-12-29 22:23",
+   "ostatni": "2026-12-29 22:57",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -5304,9 +5305,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Chełma; łapie tam repeatery z Rejowca i rozważał z Milesem ✨ węzeł u jego brata w Okszowie.",
    "pewnosc": "Miejscowość z własnych wiadomości (łapie w Chełmie repeatery z Rejowca).",
-   "wiadomosci": 12,
+   "wiadomosci": 13,
    "pierwszy": "2026-12-28 19:21",
-   "ostatni": "2026-12-29 18:39",
+   "ostatni": "2026-12-29 23:24",
    "dni_aktywnosci": [
     "2026-12-28",
     "2026-12-29"
