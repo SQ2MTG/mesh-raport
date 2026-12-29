@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 06:57 Europe/Warsaw",
+  "generated": "2026-12-29 07:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -72,12 +72,16 @@
         {
           "date": "2026-12-28",
           "count": 1
+        },
+        {
+          "date": "2026-12-29",
+          "count": 1
         }
       ],
-      "total": 107,
-      "days": 17,
+      "total": 108,
+      "days": 18,
       "first": "2026-12-12",
-      "last": "2026-12-28"
+      "last": "2026-12-29"
     },
     {
       "name": "Życie codzienne, praca i kuchnia",
@@ -830,6 +834,40 @@
       "last": "2026-12-27"
     },
     {
+      "name": "Łączność awaryjna i blackout",
+      "slug": "lacznosc-awaryjna-i-blackout",
+      "occurrences": [
+        {
+          "date": "2026-12-13",
+          "count": 1
+        },
+        {
+          "date": "2026-12-16",
+          "count": 1
+        },
+        {
+          "date": "2026-12-18",
+          "count": 1
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1
+        },
+        {
+          "date": "2026-12-27",
+          "count": 5
+        },
+        {
+          "date": "2026-12-29",
+          "count": 1
+        }
+      ],
+      "total": 10,
+      "days": 6,
+      "first": "2026-12-13",
+      "last": "2026-12-29"
+    },
+    {
       "name": "Propagacja i anomalie sieci",
       "slug": "propagacja-i-anomalie-sieci",
       "occurrences": [
@@ -866,36 +904,6 @@
       "days": 7,
       "first": "2026-12-13",
       "last": "2026-12-28"
-    },
-    {
-      "name": "Łączność awaryjna i blackout",
-      "slug": "lacznosc-awaryjna-i-blackout",
-      "occurrences": [
-        {
-          "date": "2026-12-13",
-          "count": 1
-        },
-        {
-          "date": "2026-12-16",
-          "count": 1
-        },
-        {
-          "date": "2026-12-18",
-          "count": 1
-        },
-        {
-          "date": "2026-12-26",
-          "count": 1
-        },
-        {
-          "date": "2026-12-27",
-          "count": 5
-        }
-      ],
-      "total": 9,
-      "days": 5,
-      "first": "2026-12-13",
-      "last": "2026-12-27"
     },
     {
       "name": "Pomoc i poradniki dla użytkowników",
