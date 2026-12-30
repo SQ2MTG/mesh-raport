@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 02:00 Europe/Warsaw",
+  "generated": "2026-12-30 04:00 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-30",
   "profiles": [
     {
@@ -179,9 +179,9 @@
       ],
       "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
       "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-      "wiadomosci": 318,
+      "wiadomosci": 319,
       "pierwszy": "2026-12-18 16:56",
-      "ostatni": "2026-12-29 23:44",
+      "ostatni": "2026-12-30 03:37",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
@@ -194,7 +194,8 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-18",
@@ -301,7 +302,8 @@
         "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza",
         "Pogoda i śnieg: wiatr przeszkadza w pracach na dachu",
         "Regiony MeshCore",
-        "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
+        "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
+        "Życie codzienne, praca i kuchnia: życzenia powodzenia przed nocnym wyjazdem"
       ]
     },
     {
