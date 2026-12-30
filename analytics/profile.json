@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 13:57 Europe/Warsaw",
+  "generated": "2026-12-30 14:58 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-30",
   "profiles": [
     {
@@ -763,9 +763,9 @@
       "repeatery": [],
       "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
       "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-      "wiadomosci": 131,
+      "wiadomosci": 132,
       "pierwszy": "2026-12-12 00:55",
-      "ostatni": "2026-12-30 11:03",
+      "ostatni": "2026-12-30 14:40",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -818,7 +818,8 @@
         "Testy zasięgu: odbiór ROB SP2RZ",
         "Życie codzienne, praca i kuchnia: po świętach",
         "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
-        "Życie codzienne, praca i kuchnia: późny powrót z pracy"
+        "Życie codzienne, praca i kuchnia: późny powrót z pracy",
+        "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru"
       ]
     },
     {
@@ -1466,7 +1467,8 @@
         "Loty i łączność z samolotu: pozdrowienia z powietrza nad Warszawą",
         "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
         "Aktywność na kanale i statystyki: nocna i wieczorna cisza",
-        "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego"
+        "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego",
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
       ]
     },
     {
@@ -1526,6 +1528,74 @@
         "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany",
         "Testy zasięgu: wieczorny test, hopy i niedziałający priv",
         "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
+      ]
+    },
+    {
+      "nick": "Rigrep 🦆",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [
+        "DIY / własnoręczne konstrukcje"
+      ],
+      "urzadzenia": [],
+      "repeatery": [
+        "własny repeater"
+      ],
+      "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
+      "wiadomosci": 90,
+      "pierwszy": "2026-12-22 13:01",
+      "ostatni": "2026-12-30 14:46",
+      "dni_aktywnosci": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "tematy": [
+        "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct",
+        "Prywatne wiadomości i kontakt: companion, wizytówka i kontakty",
+        "Ustawienia 2-byte / ścieżki",
+        "Testy zasięgu",
+        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony",
+        "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty i nowi użytkownicy",
+        "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych",
+        "Regiony MeshCore: Lubelszczyzna, generator regionów i repeater SOP_DW_RPT",
+        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
+        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
+        "Lokalne węzły i repeatery: moc pod 1 W, Olszynki i łączność z Krakowem",
+        "Ustawienia 2-byte / ścieżki: test i zmiana na 2-byte",
+        "Lokalne węzły i repeatery: kontakt do GDYNIA Witomino RPT",
+        "Ustawienia 2-byte / ścieżki: połączenie z Gdańskiem i rada 2 Byte",
+        "Ustawienia 2-byte / ścieżki: dlaczego domyślnie 1 byte",
+        "Regiony MeshCore: brak regionów na SOP DW RPT",
+        "Życie codzienne, praca i kuchnia: boja nawigacyjna znaleziona w Sopocie",
+        "Społeczność MeshCore: zmieniający się adres",
+        "Lokalne węzły i repeatery: nowy repeater OMNI i room server",
+        "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
+        "Sprzęt i oprogramowanie: własny bin dla użytkowników mesh",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
+        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie",
+        "Room servery i kanały: zaproszenie do RG SOPOT",
+        "Ustawienia 2-byte / ścieżki: podejrzenie pętli i zalecenie zmiany na 2 byte",
+        "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru",
+        "Sprzęt i oprogramowanie: propozycja otwartego standardu czatu MeshCore"
       ]
     },
     {
@@ -1595,72 +1665,6 @@
         "Lokalne węzły i repeatery: nadawanie z Jasienia i plan repeatera w Redzie",
         "Testy zasięgu: wieczorny test, hopy i niedziałający priv",
         "Boty, adverty i moderacja: częstotliwość advertów repeaterów"
-      ]
-    },
-    {
-      "nick": "Rigrep 🦆",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [
-        "DIY / własnoręczne konstrukcje"
-      ],
-      "urzadzenia": [],
-      "repeatery": [
-        "własny repeater"
-      ],
-      "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
-      "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 84,
-      "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2026-12-30 11:36",
-      "dni_aktywnosci": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "tematy": [
-        "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct",
-        "Prywatne wiadomości i kontakt: companion, wizytówka i kontakty",
-        "Ustawienia 2-byte / ścieżki",
-        "Testy zasięgu",
-        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony",
-        "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty i nowi użytkownicy",
-        "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych",
-        "Regiony MeshCore: Lubelszczyzna, generator regionów i repeater SOP_DW_RPT",
-        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
-        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
-        "Lokalne węzły i repeatery: moc pod 1 W, Olszynki i łączność z Krakowem",
-        "Ustawienia 2-byte / ścieżki: test i zmiana na 2-byte",
-        "Lokalne węzły i repeatery: kontakt do GDYNIA Witomino RPT",
-        "Ustawienia 2-byte / ścieżki: połączenie z Gdańskiem i rada 2 Byte",
-        "Ustawienia 2-byte / ścieżki: dlaczego domyślnie 1 byte",
-        "Regiony MeshCore: brak regionów na SOP DW RPT",
-        "Życie codzienne, praca i kuchnia: boja nawigacyjna znaleziona w Sopocie",
-        "Społeczność MeshCore: zmieniający się adres",
-        "Lokalne węzły i repeatery: nowy repeater OMNI i room server",
-        "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
-        "Sprzęt i oprogramowanie: własny bin dla użytkowników mesh",
-        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
-        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie",
-        "Room servery i kanały: zaproszenie do RG SOPOT",
-        "Ustawienia 2-byte / ścieżki: podejrzenie pętli i zalecenie zmiany na 2 byte"
       ]
     },
     {
@@ -2256,9 +2260,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
-      "wiadomosci": 57,
+      "wiadomosci": 58,
       "pierwszy": "2026-12-12 08:08",
-      "ostatni": "2026-12-30 06:32",
+      "ostatni": "2026-12-30 14:46",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -2299,7 +2303,8 @@
         "Ustawienia 2-byte / ścieżki",
         "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
         "Życie codzienne, praca i kuchnia: poranne pytanie o posiłek",
-        "Życie codzienne, praca i kuchnia: poranny posiłek, suchy chleb dla konia i środa"
+        "Życie codzienne, praca i kuchnia: poranny posiłek, suchy chleb dla konia i środa",
+        "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru"
       ]
     },
     {
@@ -2725,9 +2730,9 @@
       "repeatery": [],
       "opis": "Uczestnik z własnym odbiornikiem ADS-B i botem na kanałach #test/#bot; testuje łączność m.in. z Kosakowa.",
       "pewnosc": "Brak deklaracji miejscowości zamieszkania.",
-      "wiadomosci": 43,
+      "wiadomosci": 44,
       "pierwszy": "2026-12-12 09:51",
-      "ostatni": "2026-12-29 19:32",
+      "ostatni": "2026-12-30 14:36",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -2736,7 +2741,8 @@
         "2026-12-24",
         "2026-12-26",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -2762,7 +2768,8 @@
         "Pogoda i śnieg: śnieg, deszcz i wiatr",
         "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
         "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
-        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie"
+        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie",
+        "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru"
       ]
     },
     {
@@ -2968,6 +2975,56 @@
       ]
     },
     {
+      "nick": "Ravek-GKS🏍️",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Kartuzy (powiat)",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [
+        "motocykl"
+      ],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik z powiatu kartuskiego (GKS w nicku), jeździ motocyklem.",
+      "pewnosc": "Miejscowość tylko z nicku; motocykl z emoji w nicku i własnych wiadomości.",
+      "wiadomosci": 40,
+      "pierwszy": "2026-12-12 08:09",
+      "ostatni": "2026-12-30 13:30",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-27",
+        "2026-12-30"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-15",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-25"
+      ],
+      "tematy": [
+        "Lokalne węzły i repeatery: Sierakowice bez zasięgu",
+        "Najaktywniejsi",
+        "Ogrzewanie domu: pellet a pompa ciepła",
+        "Święta i przygotowania",
+        "Lokalne węzły i repeatery",
+        "Ogrzewanie domu",
+        "Święta i przygotowania: życzenia i bombki",
+        "Życie codzienne, praca i kuchnia: zaproszenie na szklankę",
+        "Loty i łączność z samolotu: lot na wysokości 33 tysięcy stóp do Alicante"
+      ]
+    },
+    {
       "nick": "GPU_Daris 🇵🇱",
       "imie": null,
       "miejscowosc": {
@@ -3057,56 +3114,6 @@
         "Życie codzienne, praca i kuchnia: pierogi i sałatki",
         "Życie codzienne, praca i kuchnia: święta, spacer i rower",
         "Pogoda i śnieg: wieczorna pogoda i brak śniegu"
-      ]
-    },
-    {
-      "nick": "Ravek-GKS🏍️",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Kartuzy (powiat)",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [
-        "motocykl"
-      ],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik z powiatu kartuskiego (GKS w nicku), jeździ motocyklem.",
-      "pewnosc": "Miejscowość tylko z nicku; motocykl z emoji w nicku i własnych wiadomości.",
-      "wiadomosci": 40,
-      "pierwszy": "2026-12-12 08:09",
-      "ostatni": "2026-12-30 13:30",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-15",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-21",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-27",
-        "2026-12-30"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-15",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-25"
-      ],
-      "tematy": [
-        "Lokalne węzły i repeatery: Sierakowice bez zasięgu",
-        "Najaktywniejsi",
-        "Ogrzewanie domu: pellet a pompa ciepła",
-        "Święta i przygotowania",
-        "Lokalne węzły i repeatery",
-        "Ogrzewanie domu",
-        "Święta i przygotowania: życzenia i bombki",
-        "Życie codzienne, praca i kuchnia: zaproszenie na szklankę",
-        "Loty i łączność z samolotu: lot na wysokości 33 tysięcy stóp do Alicante"
       ]
     },
     {
@@ -3232,7 +3239,8 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "tematy": [
         "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia",
@@ -3245,17 +3253,19 @@
         "Życie codzienne, praca i kuchnia: nocne czuwanie",
         "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
         "Święta i przygotowania: życzenia i bombki",
-        "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
+        "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
       ],
-      "wiadomosci": 31,
+      "wiadomosci": 32,
       "pierwszy": "2026-12-22 19:57",
-      "ostatni": "2026-12-29 17:10",
+      "ostatni": "2026-12-30 14:02",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ]
     },
     {
@@ -3275,9 +3285,9 @@
       ],
       "opis": "Wystawił testowy repeater we Władysławowie, a 17 grudnia 2026 przeniósł go do wyższej lokalizacji i pytał o jego widoczność oraz ustawienie filtra NF przy dookólnej antenie 8 dBi.",
       "pewnosc": "Lokalizacja repeatera nie oznacza zamieszkania we Władysławowie.",
-      "wiadomosci": 30,
+      "wiadomosci": 31,
       "pierwszy": "2026-12-15 07:48",
-      "ostatni": "2026-12-27 12:46",
+      "ostatni": "2026-12-30 14:34",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-17",
@@ -3285,12 +3295,14 @@
         "2026-12-20",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-30"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
         "2026-12-18",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-30"
       ],
       "tematy": [
         "Lokalne węzły i repeatery: Władysławowo",
@@ -3302,7 +3314,8 @@
         "Lokalne węzły i repeatery: czyj repeater w Rumi",
         "Testy zasięgu: test SQ2SIT",
         "Testy zasięgu: atk10 na repeaterze i odbiór",
-        "Testy zasięgu: połączenie ze wsi i hopy"
+        "Testy zasięgu: połączenie ze wsi i hopy",
+        "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru"
       ]
     },
     {
@@ -4273,7 +4286,8 @@
         "Łączność awaryjna i blackout: alarm lotniczy i syreny",
         "Testy zasięgu: sygnał do NodeSeba i test z Tomaszowa Lubelskiego",
         "Loty i łączność z samolotu: samoloty NATO przy granicy",
-        "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego"
+        "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego",
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
       ],
       "wiadomosci": 19,
       "pierwszy": "2026-12-26 12:18",
@@ -4492,6 +4506,56 @@
       ]
     },
     {
+      "nick": "ML348 Kulion",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Kościerzyna",
+        "zrodlo": "wiadomosci"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [
+        "zabezpieczenie ładowania na BQ25185 z termistorem"
+      ],
+      "repeatery": [],
+      "opis": "Wielokrotnie raportował Kościerzynę jako swoją lokalizację odbioru (6 hopów).",
+      "pewnosc": "Powtarzalne zgłoszenia Kościerzyny 14–16.12; brak wprost „mieszkam”.",
+      "wiadomosci": 17,
+      "pierwszy": "2026-12-14 16:43",
+      "ostatni": "2026-12-30 14:35",
+      "dni_aktywnosci": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-19",
+        "2026-12-21",
+        "2026-12-25",
+        "2026-12-30"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-19"
+      ],
+      "tematy": [
+        "Anteny: ATK-10 i rurki pod antenę",
+        "Home Assistant: test integracji czatu",
+        "Lokalne węzły i repeatery: Sierakowice bez zasięgu",
+        "Testy zasięgu popołudniowe i wieczorne",
+        "Testy zasięgu: Budka_GPU",
+        "Testy zasięgu: raporty z Rumi",
+        "Ustawienia 2-byte / ścieżki",
+        "Życie codzienne, praca i kuchnia",
+        "Anteny",
+        "Home Assistant",
+        "Lokalne węzły i repeatery",
+        "Testy zasięgu",
+        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
+        "Loty i łączność z samolotu: lot na wysokości 33 tysięcy stóp do Alicante",
+        "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru"
+      ]
+    },
+    {
       "nick": "BRZrzrz⚡",
       "imie": null,
       "miejscowosc": null,
@@ -4588,56 +4652,8 @@
         "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
         "Loty i łączność z samolotu: pozdrowienia z powietrza nad Warszawą",
         "Testy zasięgu: test i raport czterech hopów z Łaszczowa",
-        "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego"
-      ]
-    },
-    {
-      "nick": "ML348 Kulion",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Kościerzyna",
-        "zrodlo": "wiadomosci"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [
-        "zabezpieczenie ładowania na BQ25185 z termistorem"
-      ],
-      "repeatery": [],
-      "opis": "Wielokrotnie raportował Kościerzynę jako swoją lokalizację odbioru (6 hopów).",
-      "pewnosc": "Powtarzalne zgłoszenia Kościerzyny 14–16.12; brak wprost „mieszkam”.",
-      "wiadomosci": 16,
-      "pierwszy": "2026-12-14 16:43",
-      "ostatni": "2026-12-30 12:46",
-      "dni_aktywnosci": [
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-19",
-        "2026-12-21",
-        "2026-12-25",
-        "2026-12-30"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-19"
-      ],
-      "tematy": [
-        "Anteny: ATK-10 i rurki pod antenę",
-        "Home Assistant: test integracji czatu",
-        "Lokalne węzły i repeatery: Sierakowice bez zasięgu",
-        "Testy zasięgu popołudniowe i wieczorne",
-        "Testy zasięgu: Budka_GPU",
-        "Testy zasięgu: raporty z Rumi",
-        "Ustawienia 2-byte / ścieżki",
-        "Życie codzienne, praca i kuchnia",
-        "Anteny",
-        "Home Assistant",
-        "Lokalne węzły i repeatery",
-        "Testy zasięgu",
-        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
-        "Loty i łączność z samolotu: lot na wysokości 33 tysięcy stóp do Alicante"
+        "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego",
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
       ]
     },
     {
@@ -9374,7 +9390,8 @@
         "2026-12-30"
       ],
       "tematy": [
-        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego i test przed dziesiątą"
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego i test przed dziesiątą",
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
       ]
     },
     {
@@ -9399,7 +9416,8 @@
         "2026-12-28"
       ],
       "tematy": [
-        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego i test przed dziesiątą"
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego i test przed dziesiątą",
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
       ]
     },
     {
@@ -9447,6 +9465,28 @@
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
         "Testy zasięgu"
+      ]
+    },
+    {
+      "nick": "Jackp_mob",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; 30.12.2026 raportował odbiór w Rumi i podawał parametry potwierdzenia. Brak pewnych danych o miejscowości zamieszkania, pracy i hobby.",
+      "pewnosc": "Raport odbioru z Rumi nie oznacza zamieszkania w Rumi.",
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-30 13:38",
+      "ostatni": "2026-12-30 14:04",
+      "dni_aktywnosci": [
+        "2026-12-30"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Lokalne węzły i repeatery: pytanie o repeatery w Lisewie i plan podniesienia repeatera w Rumi",
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
       ]
     }
   ]
