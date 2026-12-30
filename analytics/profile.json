@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 04:00 Europe/Warsaw",
+  "generated": "2026-12-30 06:00 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-30",
   "profiles": [
     {
@@ -1227,9 +1227,9 @@
       ],
       "opis": "Igor z Jantara, posiada własny repeater z anteną ATK 10 skierowaną w stronę Pszczółek. 18.12.2026 zapowiedział zakup dwóch choinek u lokalnego ogrodnika.",
       "pewnosc": "Imię z nicku; Jantar z własnych wiadomości o repeaterze i plaży.",
-      "wiadomosci": 106,
+      "wiadomosci": 107,
       "pierwszy": "2026-12-12 10:45",
-      "ostatni": "2026-12-29 23:33",
+      "ostatni": "2026-12-30 05:27",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1248,7 +1248,8 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -2233,9 +2234,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
-      "wiadomosci": 55,
+      "wiadomosci": 56,
       "pierwszy": "2026-12-12 08:08",
-      "ostatni": "2026-12-29 14:53",
+      "ostatni": "2026-12-30 05:25",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -2253,7 +2254,8 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
