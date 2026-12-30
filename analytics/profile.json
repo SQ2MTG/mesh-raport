@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 09:00 Europe/Warsaw",
+  "generated": "2026-12-30 09:56 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-30",
   "profiles": [
     {
@@ -1607,9 +1607,9 @@
       ],
       "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 81,
+      "wiadomosci": 83,
       "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2026-12-30 00:31",
+      "ostatni": "2026-12-30 09:48",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23",
@@ -1655,7 +1655,8 @@
         "Sprzęt i oprogramowanie: własny bin dla użytkowników mesh",
         "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
         "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie",
-        "Room servery i kanały: zaproszenie do RG SOPOT"
+        "Room servery i kanały: zaproszenie do RG SOPOT",
+        "Ustawienia 2-byte / ścieżki: podejrzenie pętli i zalecenie zmiany na 2 byte"
       ]
     },
     {
@@ -9256,11 +9257,12 @@
       ],
       "opis": "Uczestnik kanału; 29.12.2026 zapowiedział, że docelowo będzie repeater. Prefiks GWE w nicku wskazuje powiat wejherowski.",
       "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo); plan repeatera z własnej wiadomości.",
-      "wiadomosci": 4,
+      "wiadomosci": 5,
       "pierwszy": "2026-12-29 18:14",
-      "ostatni": "2026-12-29 18:29",
+      "ostatni": "2026-12-30 09:51",
       "dni_aktywnosci": [
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-29"
@@ -9313,6 +9315,57 @@
       ],
       "tematy": [
         "Lokalne węzły i repeatery: zdjęty repeater i łączność direct z sąsiadem"
+      ]
+    },
+    {
+      "nick": "MSC_CAL🎄",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Pytał, czy ktoś jest w okolicy, i nadawał testy zasięgu.",
+      "pewnosc": "Brak pewnych danych z własnych wiadomości.",
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-22 08:11",
+      "ostatni": "2026-12-30 09:23",
+      "dni_aktywnosci": [
+        "2026-12-22",
+        "2026-12-28",
+        "2026-12-30"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-22",
+        "2026-12-30"
+      ],
+      "tematy": [
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego i test przed dziesiątą"
+      ]
+    },
+    {
+      "nick": "H_FUSE",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Potwierdza odbiór testów zasięgu.",
+      "pewnosc": "Brak pewnych danych z własnych wiadomości.",
+      "wiadomosci": 4,
+      "pierwszy": "2026-12-28 13:32",
+      "ostatni": "2026-12-30 09:22",
+      "dni_aktywnosci": [
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-28"
+      ],
+      "tematy": [
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego i test przed dziesiątą"
       ]
     }
   ]
