@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 19:58 Europe/Warsaw",
+ "generated": "2026-12-30 20:58 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-30",
  "profiles": [
   {
@@ -160,7 +160,9 @@
     "Życie codzienne, praca i kuchnia: poranne pytanie o posiłek",
     "Lokalne węzły i repeatery: zdjęty repeater i łączność direct z sąsiadem",
     "Życie codzienne, praca i kuchnia: poranny posiłek, suchy chleb dla konia i środa",
-    "Życie codzienne, praca i kuchnia: cztery dni weekendu, żart o wieczorze i schabowe na sylwestra"
+    "Życie codzienne, praca i kuchnia: cztery dni weekendu, żart o wieczorze i schabowe na sylwestra",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra"
    ]
   },
   {
@@ -185,9 +187,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 324,
+   "wiadomosci": 331,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-30 19:11",
+   "ostatni": "2026-12-30 20:48",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -311,7 +313,10 @@
     "Regiony MeshCore",
     "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
     "Życie codzienne, praca i kuchnia: życzenia powodzenia przed nocnym wyjazdem",
-    "Regiony MeshCore: powrót ze Szczecina, 1b i brak regionów"
+    "Regiony MeshCore: powrót ze Szczecina, 1b i brak regionów",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra",
+    "Sprzęt i oprogramowanie: poluzowane złącze IPX i UPS z lodówką"
    ]
   },
   {
@@ -751,7 +756,8 @@
     "Pomoc i poradniki dla użytkowników: synchronizacja czasu",
     "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie",
     "Lokalne węzły i repeatery: pytanie o repeatery w Lisewie i plan podniesienia repeatera w Rumi",
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
    ]
   },
   {
@@ -767,9 +773,9 @@
    "repeatery": [],
    "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
    "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-   "wiadomosci": 132,
+   "wiadomosci": 134,
    "pierwszy": "2026-12-12 00:55",
-   "ostatni": "2026-12-30 14:40",
+   "ostatni": "2026-12-30 20:47",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -823,7 +829,8 @@
     "Życie codzienne, praca i kuchnia: po świętach",
     "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
     "Życie codzienne, praca i kuchnia: późny powrót z pracy",
-    "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru"
+    "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru",
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra"
    ]
   },
   {
@@ -1155,9 +1162,9 @@
    ],
    "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka). Wskazywał Nigerię jako najtańszą opcję YouTube Premium.",
    "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
-   "wiadomosci": 117,
+   "wiadomosci": 118,
    "pierwszy": "2026-12-12 00:04",
-   "ostatni": "2026-12-30 19:39",
+   "ostatni": "2026-12-30 20:04",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1229,7 +1236,8 @@
     "Sprzęt i oprogramowanie: Malinka, ESP32 i OpenHop",
     "Życie codzienne, praca i kuchnia: późny powrót z pracy",
     "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza",
-    "Życie codzienne, praca i kuchnia: poranny posiłek, suchy chleb dla konia i środa"
+    "Życie codzienne, praca i kuchnia: poranny posiłek, suchy chleb dla konia i środa",
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra"
    ]
   },
   {
@@ -1401,9 +1409,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 97,
+   "wiadomosci": 99,
    "pierwszy": "2026-12-15 11:30",
-   "ostatni": "2026-12-30 19:30",
+   "ostatni": "2026-12-30 20:37",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
@@ -1472,7 +1480,9 @@
     "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
     "Aktywność na kanale i statystyki: nocna i wieczorna cisza",
     "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego",
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
+    "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony i mapa repeaterów"
    ]
   },
   {
@@ -1488,9 +1498,9 @@
    "repeatery": [],
    "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
    "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-   "wiadomosci": 92,
+   "wiadomosci": 93,
    "pierwszy": "2026-12-12 22:40",
-   "ostatni": "2026-12-30 19:04",
+   "ostatni": "2026-12-30 20:53",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1549,9 +1559,9 @@
    ],
    "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby. Ma Observera na JoMesh (30.12.2026).",
    "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-   "wiadomosci": 91,
+   "wiadomosci": 93,
    "pierwszy": "2026-12-22 13:01",
-   "ostatni": "2026-12-30 15:35",
+   "ostatni": "2026-12-30 20:39",
    "dni_aktywnosci": [
     "2026-12-22",
     "2026-12-23",
@@ -1601,7 +1611,8 @@
     "Ustawienia 2-byte / ścieżki: podejrzenie pętli i zalecenie zmiany na 2 byte",
     "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru",
     "Sprzęt i oprogramowanie: propozycja otwartego standardu czatu MeshCore",
-    "Sprzęt i oprogramowanie: Observer do JoMesh i token do brokera MQTT"
+    "Sprzęt i oprogramowanie: Observer do JoMesh i token do brokera MQTT",
+    "Sprzęt i oprogramowanie: poluzowane złącze IPX i UPS z lodówką"
    ]
   },
   {
@@ -1686,9 +1697,9 @@
    "repeatery": [],
    "opis": "Witek z powiatu grudziądzkiego (CGR w nicku).",
    "pewnosc": "Imię i miejscowość z nicku.",
-   "wiadomosci": 78,
+   "wiadomosci": 81,
    "pierwszy": "2026-12-12 14:25",
-   "ostatni": "2026-12-30 00:00",
+   "ostatni": "2026-12-30 20:54",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -1735,7 +1746,8 @@
     "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
     "Życie codzienne, praca i kuchnia: cisza, praca i płatności online",
     "Życie codzienne, praca i kuchnia: boja nawigacyjna znaleziona w Sopocie",
-    "Życie codzienne, praca i kuchnia"
+    "Życie codzienne, praca i kuchnia",
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra"
    ]
   },
   {
@@ -2188,7 +2200,9 @@
     "Rozrywka, żarty i linki: zdjęcie i kaszalot",
     "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
     "Życie codzienne, praca i kuchnia: nocne czuwanie",
-    "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany"
+    "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra"
    ]
   },
   {
@@ -2371,7 +2385,8 @@
     "Święta i przygotowania: życzenia i bombki",
     "Życie codzienne, praca i kuchnia: nocne czuwanie",
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy i test z Widlina",
-    "Życie codzienne, praca i kuchnia: cztery dni weekendu i żart o wieczorze"
+    "Życie codzienne, praca i kuchnia: cztery dni weekendu i żart o wieczorze",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
    ]
   },
   {
@@ -3222,7 +3237,8 @@
     "Testy zasięgu: połączenie ze wsi i hopy",
     "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru",
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy i test z Widlina",
-    "Lokalne węzły i repeatery: cisza w odbiorze mimo Helu i Połchowa w zasięgu"
+    "Lokalne węzły i repeatery: cisza w odbiorze mimo Helu i Połchowa w zasięgu",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
    ]
   },
   {
@@ -3318,7 +3334,8 @@
     "Życie codzienne, praca i kuchnia: gotówka, zapasy, wigilia i spór o wojnę",
     "Święta i przygotowania: życzenia i bombki",
     "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
    ],
    "wiadomosci": 32,
    "pierwszy": "2026-12-22 19:57",
@@ -3945,7 +3962,8 @@
     "Loty i łączność z samolotu: samoloty NATO przy granicy",
     "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego",
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
-    "Wysyłanie i ponawianie wiadomości: podejrzana wiadomość spoza kanału"
+    "Wysyłanie i ponawianie wiadomości: podejrzana wiadomość spoza kanału",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
    ],
    "wiadomosci": 21,
    "pierwszy": "2026-12-26 12:18",
@@ -4607,7 +4625,9 @@
     "Loty i łączność z samolotu: pozdrowienia z powietrza nad Warszawą",
     "Testy zasięgu: test i raport czterech hopów z Łaszczowa",
     "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego",
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
+    "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony i mapa repeaterów"
    ]
   },
   {
@@ -4817,7 +4837,38 @@
    "tematy": [
     "Testy zasięgu",
     "Święta i przygotowania: życzenia i bombki",
-    "Święta i przygotowania: Kevin, prezenty i pojedzone"
+    "Święta i przygotowania: Kevin, prezenty i pojedzone",
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra"
+   ]
+  },
+  {
+   "nick": "SP5KPL",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału Public; pytał o interwał rozgłaszania repeatera i raportował odbiór testu w sześciu hopach do Ciechanowa. Brak pewnych danych o miejscowości, pracy, hobby i urządzeniach.",
+   "pewnosc": "brak danych",
+   "wiadomosci": 15,
+   "pierwszy": "2026-12-28 17:24",
+   "ostatni": "2026-12-30 20:53",
+   "dni_aktywnosci": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-28",
+    "2026-12-30"
+   ],
+   "tematy": [
+    "Testy zasięgu",
+    "Boty, adverty i moderacja: częstotliwość advertów repeaterów",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
+    "Życie codzienne, praca i kuchnia: życzenia powodzenia przed nocnym wyjazdem",
+    "Lokalne węzły i repeatery: pytanie o uruchomiony repeater"
    ]
   },
   {
@@ -4916,36 +4967,6 @@
     "Zasilanie solarne i akumulatory",
     "Mapa mesh i narzędzia sieciowe",
     "Życie codzienne, praca i kuchnia"
-   ]
-  },
-  {
-   "nick": "SP5KPL",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik kanału Public; pytał o interwał rozgłaszania repeatera i raportował odbiór testu w sześciu hopach do Ciechanowa. Brak pewnych danych o miejscowości, pracy, hobby i urządzeniach.",
-   "pewnosc": "brak danych",
-   "wiadomosci": 14,
-   "pierwszy": "2026-12-28 17:24",
-   "ostatni": "2026-12-30 16:01",
-   "dni_aktywnosci": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-28",
-    "2026-12-30"
-   ],
-   "tematy": [
-    "Testy zasięgu",
-    "Boty, adverty i moderacja: częstotliwość advertów repeaterów",
-    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
-    "Życie codzienne, praca i kuchnia: życzenia powodzenia przed nocnym wyjazdem",
-    "Lokalne węzły i repeatery: pytanie o uruchomiony repeater"
    ]
   },
   {
@@ -5261,6 +5282,37 @@
     "Testy zasięgu",
     "Łączność awaryjna i blackout",
     "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
+   ]
+  },
+  {
+   "nick": "Luk",
+   "imie": null,
+   "miejscowosc": {
+    "wartosc": "Sanok",
+    "zrodlo": "wiadomosci"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Testował zasięg z Sanoka; sygnał potwierdzano m.in. pod Gorlicami i w Przemyślu.",
+   "pewnosc": "brak danych",
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-22"
+   ],
+   "tematy": [
+    "Testy zasięgu",
+    "Testy zasięgu: pierwszy test z Gdańska-Morena",
+    "Testy zasięgu: sygnał z Sanoka wieczorem",
+    "Pomoc i poradniki dla użytkowników: pierwszy raz w MeshCore z Zielonek",
+    "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony i mapa repeaterów"
+   ],
+   "wiadomosci": 13,
+   "pierwszy": "2026-12-22 16:02",
+   "ostatni": "2026-12-30 20:23",
+   "dni_aktywnosci": [
+    "2026-12-22",
+    "2026-12-30"
    ]
   },
   {
@@ -5642,35 +5694,6 @@
     "Lokalne węzły i repeatery oraz raport mesh-raport",
     "Testy zasięgu i ocena mesh",
     "Ustawienia 2-byte / ścieżki: DM między stacjami nie dociera"
-   ]
-  },
-  {
-   "nick": "Luk",
-   "imie": null,
-   "miejscowosc": {
-    "wartosc": "Sanok",
-    "zrodlo": "wiadomosci"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Testował zasięg z Sanoka; sygnał potwierdzano m.in. pod Gorlicami i w Przemyślu.",
-   "pewnosc": "brak danych",
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-22"
-   ],
-   "tematy": [
-    "Testy zasięgu",
-    "Testy zasięgu: pierwszy test z Gdańska-Morena",
-    "Testy zasięgu: sygnał z Sanoka wieczorem",
-    "Pomoc i poradniki dla użytkowników: pierwszy raz w MeshCore z Zielonek"
-   ],
-   "wiadomosci": 11,
-   "pierwszy": "2026-12-22 16:02",
-   "ostatni": "2026-12-22 21:16",
-   "dni_aktywnosci": [
-    "2026-12-22"
    ]
   },
   {
@@ -6950,6 +6973,29 @@
     "Święta i przygotowania: życzenia i bombki",
     "Lokalne węzły i repeatery: nowe RPT po świętach",
     "Testy zasięgu"
+   ]
+  },
+  {
+   "nick": "Wys2 Stac",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Raportował odbiór w Zamościu w dwóch hopach i dyskutował o zasięgu kanału między Lublinem, Zamościem i Krakowem oraz o mapie repeaterów z południowo-wschodniej Polski; brak pewnych danych o miejscowości, pracy i hobby.",
+   "pewnosc": "Brak pewnych danych w własnych wiadomościach; raporty odbioru nie są deklaracją zamieszkania.",
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony i mapa repeaterów"
+   ],
+   "wiadomosci": 7,
+   "pierwszy": "2026-12-23 14:33",
+   "ostatni": "2026-12-30 20:29",
+   "dni_aktywnosci": [
+    "2026-12-23",
+    "2026-12-29",
+    "2026-12-30"
    ]
   },
   {
@@ -8313,7 +8359,8 @@
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy i test z Widlina"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy i test z Widlina",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
    ]
   },
   {
@@ -9439,7 +9486,8 @@
    ],
    "tematy": [
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego i test przed dziesiątą",
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
    ]
   },
   {
@@ -9465,7 +9513,8 @@
    ],
    "tematy": [
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego i test przed dziesiątą",
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
    ]
   },
   {
@@ -9534,7 +9583,8 @@
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
     "Lokalne węzły i repeatery: pytanie o repeatery w Lisewie i plan podniesienia repeatera w Rumi",
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
    ]
   }
  ]
