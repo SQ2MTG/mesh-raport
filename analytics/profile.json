@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 06:00 Europe/Warsaw",
+  "generated": "2026-12-30 07:00 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-30",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 503,
+      "wiadomosci": 505,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-29 20:19",
+      "ostatni": "2026-12-30 06:23",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -42,7 +42,8 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -59,7 +60,8 @@
         "2026-12-24",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-30"
       ],
       "tematy": [
         "Anteny",
@@ -154,7 +156,8 @@
         "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza",
         "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
         "Lokalne węzły i repeatery: planowany repeater",
-        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie"
+        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie",
+        "Życie codzienne, praca i kuchnia: poranne pytanie o posiłek"
       ]
     },
     {
@@ -2234,9 +2237,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
-      "wiadomosci": 56,
+      "wiadomosci": 57,
       "pierwszy": "2026-12-12 08:08",
-      "ostatni": "2026-12-30 05:25",
+      "ostatni": "2026-12-30 06:32",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -2275,7 +2278,8 @@
         "Testy zasięgu po 13",
         "Testy zasięgu poranne",
         "Ustawienia 2-byte / ścieżki",
-        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
+        "Życie codzienne, praca i kuchnia: poranne pytanie o posiłek"
       ]
     },
     {
@@ -6262,9 +6266,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
       "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
-      "wiadomosci": 10,
+      "wiadomosci": 11,
       "pierwszy": "2026-12-15 22:45",
-      "ostatni": "2026-12-30 00:00",
+      "ostatni": "2026-12-30 06:01",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
