@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 22:59 Europe/Warsaw",
+ "generated": "2026-12-30 23:59 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-30",
  "profiles": [
   {
@@ -188,9 +188,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 338,
+   "wiadomosci": 340,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2026-12-30 22:52",
+   "ostatni": "2026-12-30 23:25",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -320,7 +320,8 @@
     "Sprzęt i oprogramowanie: poluzowane złącze IPX i UPS z lodówką",
     "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
     "Pogoda i śnieg: gościnnie w Gdańsku w poszukiwaniu śniegu",
-    "Społeczność MeshCore: klimat IRC sprzed 26 lat i brak kanałów tematycznych"
+    "Społeczność MeshCore: klimat IRC sprzed 26 lat i brak kanałów tematycznych",
+    "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów, kanał #test i pytanie o Trójmiasto"
    ]
   },
   {
@@ -779,9 +780,9 @@
    "repeatery": [],
    "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
    "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-   "wiadomosci": 146,
+   "wiadomosci": 148,
    "pierwszy": "2026-12-12 00:55",
-   "ostatni": "2026-12-30 21:28",
+   "ostatni": "2026-12-30 23:11",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -839,7 +840,8 @@
     "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra",
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i testy po dwudziestej pierwszej",
     "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
-    "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test"
+    "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test",
+    "Społeczność MeshCore: klimat IRC sprzed 26 lat, kanały tematyczne i #survival"
    ]
   },
   {
@@ -1173,9 +1175,9 @@
    ],
    "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka). Wskazywał Nigerię jako najtańszą opcję YouTube Premium.",
    "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
-   "wiadomosci": 119,
+   "wiadomosci": 122,
    "pierwszy": "2026-12-12 00:04",
-   "ostatni": "2026-12-30 22:51",
+   "ostatni": "2026-12-30 23:13",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1250,7 +1252,8 @@
     "Życie codzienne, praca i kuchnia: poranny posiłek, suchy chleb dla konia i środa",
     "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra",
     "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
-    "Społeczność MeshCore: klimat IRC sprzed 26 lat i brak kanałów tematycznych"
+    "Społeczność MeshCore: klimat IRC sprzed 26 lat i brak kanałów tematycznych",
+    "Społeczność MeshCore: klimat IRC sprzed 26 lat, kanały tematyczne i #survival"
    ]
   },
   {
@@ -1512,9 +1515,9 @@
    "repeatery": [],
    "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
    "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-   "wiadomosci": 97,
+   "wiadomosci": 99,
    "pierwszy": "2026-12-12 22:40",
-   "ostatni": "2026-12-30 21:07",
+   "ostatni": "2026-12-30 23:43",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1557,7 +1560,8 @@
     "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany",
     "Testy zasięgu: wieczorny test, hopy i niedziałający priv",
     "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
-    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21"
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
+    "Życie codzienne, praca i kuchnia: cztery godziny do Chełma i zmiana kierunków"
    ]
   },
   {
@@ -3569,9 +3573,9 @@
    "repeatery": [],
    "opis": "Damian oznaczony prefiksem GKW (Kwidzyn); pozdrawiał po nocnej zmianie w pracy.",
    "pewnosc": "Praca na nocnych zmianach wynika z wiadomości, ale zawód/miejsce pracy nie podane — praca=null.",
-   "wiadomosci": 23,
+   "wiadomosci": 24,
    "pierwszy": "2026-12-14 13:43",
-   "ostatni": "2026-12-27 11:17",
+   "ostatni": "2026-12-30 23:13",
    "dni_aktywnosci": [
     "2026-12-14",
     "2026-12-15",
@@ -3584,7 +3588,8 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-23",
@@ -3599,7 +3604,8 @@
     "Święta i przygotowania: życzenia i bombki",
     "Życie codzienne, praca i kuchnia: pierogi i sałatki",
     "Testy zasięgu",
-    "Testy zasięgu: atk10 na repeaterze i odbiór"
+    "Testy zasięgu: atk10 na repeaterze i odbiór",
+    "Społeczność MeshCore: klimat IRC sprzed 26 lat, kanały tematyczne i #survival"
    ]
   },
   {
@@ -9735,14 +9741,15 @@
    "opis": "Uczestnik kanału; 30.12.2026 porównał klimat kanału do IRC sprzed 26 lat i zauważył brak kanałów tematycznych. Brak pewnych danych o miejscowości, pracy i urządzeniach.",
    "pewnosc": "Brak pewnych danych z własnych wiadomości.",
    "tematy": [
-    "Społeczność MeshCore: klimat IRC sprzed 26 lat i brak kanałów tematycznych"
+    "Społeczność MeshCore: klimat IRC sprzed 26 lat i brak kanałów tematycznych",
+    "Społeczność MeshCore: klimat IRC sprzed 26 lat, kanały tematyczne i #survival"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-30"
    ],
-   "wiadomosci": 5,
+   "wiadomosci": 6,
    "pierwszy": "2026-12-29 20:10",
-   "ostatni": "2026-12-30 22:55",
+   "ostatni": "2026-12-30 23:31",
    "dni_aktywnosci": [
     "2026-12-29",
     "2026-12-30"
