@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 06:57 Europe/Warsaw",
+ "generated": "2026-12-31 07:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-31",
  "profiles": [
   {
@@ -21,9 +21,9 @@
    ],
    "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
    "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-   "wiadomosci": 517,
+   "wiadomosci": 518,
    "pierwszy": "2026-12-12 08:24",
-   "ostatni": "2026-12-31 06:42",
+   "ostatni": "2026-12-31 07:43",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -164,7 +164,8 @@
     "Życie codzienne, praca i kuchnia: cztery dni weekendu, żart o wieczorze i schabowe na sylwestra",
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
     "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra",
-    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21"
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
+    "Święta i przygotowania: ostatni dzień roku i śnieg w płynie"
    ]
   },
   {
@@ -1199,9 +1200,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
    "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-   "wiadomosci": 119,
+   "wiadomosci": 121,
    "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2026-12-30 07:26",
+   "ostatni": "2026-12-31 07:35",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1217,7 +1218,8 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13",
@@ -2208,9 +2210,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdańska (GDN w nicku).",
    "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 66,
+   "wiadomosci": 68,
    "pierwszy": "2026-12-12 05:12",
-   "ostatni": "2026-12-30 19:56",
+   "ostatni": "2026-12-31 07:42",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -2226,7 +2228,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13",
@@ -2245,7 +2248,8 @@
     "Ustawienia 2-byte / ścieżki: początki Rob2 i instrukcja zmiany",
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
     "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra",
-    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21"
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
+    "Święta i przygotowania: ostatni dzień roku i śnieg w płynie"
    ]
   },
   {
@@ -2325,9 +2329,9 @@
    "repeatery": [],
    "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
-   "wiadomosci": 58,
+   "wiadomosci": 60,
    "pierwszy": "2026-12-12 08:08",
-   "ostatni": "2026-12-30 14:46",
+   "ostatni": "2026-12-31 07:40",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -2346,7 +2350,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
@@ -2369,7 +2374,8 @@
     "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
     "Życie codzienne, praca i kuchnia: poranne pytanie o posiłek",
     "Życie codzienne, praca i kuchnia: poranny posiłek, suchy chleb dla konia i środa",
-    "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru"
+    "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru",
+    "Święta i przygotowania: ostatni dzień roku i śnieg w płynie"
    ]
   },
   {
@@ -3859,9 +3865,9 @@
    "repeatery": [],
    "opis": "Rafał, aktywny uczestnik kanału.",
    "pewnosc": "Imię z nicku.",
-   "wiadomosci": 22,
+   "wiadomosci": 24,
    "pierwszy": "2026-12-12 21:05",
-   "ostatni": "2026-12-30 15:23",
+   "ostatni": "2026-12-31 07:22",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -3875,7 +3881,8 @@
     "2026-12-25",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
