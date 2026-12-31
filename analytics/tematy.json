@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 06:57 Europe/Warsaw",
+ "generated": "2026-12-31 07:57 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -532,12 +532,16 @@
     {
      "date": "2026-12-26",
      "count": 6
+    },
+    {
+     "date": "2026-12-31",
+     "count": 1
     }
    ],
-   "total": 34,
-   "days": 11,
+   "total": 35,
+   "days": 12,
    "first": "2026-12-13",
-   "last": "2026-12-26"
+   "last": "2026-12-31"
   },
   {
    "name": "Pogoda i śnieg",
