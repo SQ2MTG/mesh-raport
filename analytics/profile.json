@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30 23:59 Europe/Warsaw",
- "range": "2026-12-12 – 2026-12-30",
+ "generated": "2026-12-31 00:59 Europe/Warsaw",
+ "range": "2026-12-12 – 2026-12-31",
  "profiles": [
   {
    "nick": "RED-01 SOLAR-YAGI",
@@ -780,9 +780,9 @@
    "repeatery": [],
    "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
    "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-   "wiadomosci": 148,
+   "wiadomosci": 153,
    "pierwszy": "2026-12-12 00:55",
-   "ostatni": "2026-12-30 23:11",
+   "ostatni": "2026-12-31 00:52",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -800,12 +800,14 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-13",
     "2026-12-20",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-31"
    ],
    "tematy": [
     "Lot do Tromsø",
@@ -841,7 +843,8 @@
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i testy po dwudziestej pierwszej",
     "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
     "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test",
-    "Społeczność MeshCore: klimat IRC sprzed 26 lat, kanały tematyczne i #survival"
+    "Społeczność MeshCore: klimat IRC sprzed 26 lat, kanały tematyczne i #survival",
+    "Życie codzienne, praca i kuchnia: powrót z pracy, herbata i survival"
    ]
   },
   {
@@ -1996,9 +1999,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Nowego Sącza (raport 5h Sącz).",
    "pewnosc": "Sącz z własnego raportu zasięgu.",
-   "wiadomosci": 71,
+   "wiadomosci": 72,
    "pierwszy": "2026-12-12 07:41",
-   "ostatni": "2026-12-30 21:38",
+   "ostatni": "2026-12-31 00:01",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -2012,7 +2015,8 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-21",
@@ -2586,9 +2590,9 @@
    "repeatery": [],
    "opis": "Uczestnik promujący regiony MeshCore i stronę diver.net.pl; prefiks CCH w nicku wskazuje powiat chełmiński.",
    "pewnosc": "Miejscowość tylko z prefiksu CCH w nicku.",
-   "wiadomosci": 49,
+   "wiadomosci": 52,
    "pierwszy": "2026-12-12 00:56",
-   "ostatni": "2026-12-30 21:51",
+   "ostatni": "2026-12-31 00:44",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-17",
@@ -2600,7 +2604,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-17",
@@ -2622,7 +2627,8 @@
     "Życie codzienne, praca i kuchnia: cisza, praca i płatności online",
     "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
     "Pomoc i poradniki dla użytkowników: synchronizacja czasu",
-    "Pogoda i śnieg: gościnnie w Gdańsku w poszukiwaniu śniegu"
+    "Pogoda i śnieg: gościnnie w Gdańsku w poszukiwaniu śniegu",
+    "Testy zasięgu: czy odpowiedzi dolatują i test przed pierwszą"
    ]
   },
   {
@@ -2635,9 +2641,9 @@
    "repeatery": [],
    "opis": "Damian, znak SP8DM; wspominał, że szczęśliwie nie czeka go nocna zmiana.",
    "pewnosc": "Imię z nicku; SP8 to tylko region, miejscowość niepodana.",
-   "wiadomosci": 46,
+   "wiadomosci": 47,
    "pierwszy": "2026-12-15 06:57",
-   "ostatni": "2026-12-28 18:27",
+   "ostatni": "2026-12-31 00:04",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
@@ -2649,7 +2655,8 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-14",
@@ -3234,9 +3241,9 @@
    ],
    "opis": "Wystawił testowy repeater we Władysławowie, a 17 grudnia 2026 przeniósł go do wyższej lokalizacji i pytał o jego widoczność oraz ustawienie filtra NF przy dookólnej antenie 8 dBi.",
    "pewnosc": "Lokalizacja repeatera nie oznacza zamieszkania we Władysławowie.",
-   "wiadomosci": 36,
+   "wiadomosci": 38,
    "pierwszy": "2026-12-15 07:48",
-   "ostatni": "2026-12-30 16:41",
+   "ostatni": "2026-12-31 00:42",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-17",
@@ -3245,13 +3252,15 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
     "2026-12-18",
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "tematy": [
     "Lokalne węzły i repeatery: Władysławowo",
@@ -3267,7 +3276,8 @@
     "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru",
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy i test z Widlina",
     "Lokalne węzły i repeatery: cisza w odbiorze mimo Helu i Połchowa w zasięgu",
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
+    "Testy zasięgu: czy odpowiedzi dolatują i test przed pierwszą"
    ]
   },
   {
@@ -4000,19 +4010,22 @@
     "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego",
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
     "Wysyłanie i ponawianie wiadomości: podejrzana wiadomość spoza kanału",
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
+    "Testy zasięgu: czy odpowiedzi dolatują i test przed pierwszą"
    ],
-   "wiadomosci": 21,
+   "wiadomosci": 22,
    "pierwszy": "2026-12-26 12:18",
-   "ostatni": "2026-12-30 15:12",
+   "ostatni": "2026-12-31 00:46",
    "dni_aktywnosci": [
     "2026-12-26",
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-31"
    ]
   },
   {
@@ -4860,26 +4873,29 @@
    "repeatery": [],
    "opis": "Krzysztof; 23 grudnia potwierdzał zwaloną choinkę, 24 grudnia miał wrażenie, że nikt go nie słyszy, i życzył błogosławionej Chanuki.",
    "pewnosc": "Imię z podpisu we własnych wiadomościach; brak pewnych danych o miejscowości, pracy i hobby.",
-   "wiadomosci": 15,
+   "wiadomosci": 16,
    "pierwszy": "2026-12-23 16:15",
-   "ostatni": "2026-12-30 19:04",
+   "ostatni": "2026-12-31 00:52",
    "dni_aktywnosci": [
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-24",
     "2026-12-25",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "tematy": [
     "Testy zasięgu",
     "Święta i przygotowania: życzenia i bombki",
     "Święta i przygotowania: Kevin, prezenty i pojedzone",
     "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra",
-    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21"
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
+    "Rozrywka, żarty i linki: sekrety nieśpiących"
    ]
   },
   {
@@ -5307,20 +5323,22 @@
    "repeatery": [],
    "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
    "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
-   "wiadomosci": 13,
+   "wiadomosci": 14,
    "pierwszy": "2026-12-15 22:45",
-   "ostatni": "2026-12-30 18:00",
+   "ostatni": "2026-12-31 00:00",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
     "2026-12-18",
     "2026-12-23",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "tematy": [
     "Testy zasięgu",
@@ -9720,13 +9738,15 @@
    "opis": "Uczestnik kanału; 30.12.2026 ogłosił pierwsze uruchomienie sprzętu i pytał, czy ktoś go odbiera. Brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych z własnych wiadomości poza pierwszym uruchomieniem sprzętu.",
    "tematy": [
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i testy po dwudziestej pierwszej"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i testy po dwudziestej pierwszej",
+    "Testy zasięgu: czy odpowiedzi dolatują i test przed pierwszą"
    ],
-   "wiadomosci": 4,
+   "wiadomosci": 5,
    "pierwszy": "2026-12-30 19:06",
-   "ostatni": "2026-12-30 21:07",
+   "ostatni": "2026-12-31 00:39",
    "dni_aktywnosci": [
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": []
   },
