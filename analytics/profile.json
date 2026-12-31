@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 19:00 Europe/Warsaw",
+ "generated": "2026-12-31 20:00 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-31",
  "profiles": [
   {
@@ -4218,9 +4218,9 @@
    "repeatery": [],
    "opis": "Krzysztof; 23 grudnia potwierdzał zwaloną choinkę, 24 grudnia miał wrażenie, że nikt go nie słyszy, i życzył błogosławionej Chanuki.",
    "pewnosc": "Imię z podpisu we własnych wiadomościach; brak pewnych danych o miejscowości, pracy i hobby.",
-   "wiadomosci": 21,
+   "wiadomosci": 22,
    "pierwszy": "2026-12-23 16:15",
-   "ostatni": "2026-12-31 18:09",
+   "ostatni": "2026-12-31 19:42",
    "dni_aktywnosci": [
     "2026-12-23",
     "2026-12-24",
@@ -4399,13 +4399,14 @@
    "repeatery": [],
    "opis": "Uczestnik z Chełma; łapie tam repeatery z Rejowca i rozważał z Milesem ✨ węzeł u jego brata w Okszowie.",
    "pewnosc": "Miejscowość z własnych wiadomości (łapie w Chełmie repeatery z Rejowca).",
-   "wiadomosci": 20,
+   "wiadomosci": 21,
    "pierwszy": "2026-12-28 19:21",
-   "ostatni": "2026-12-30 21:44",
+   "ostatni": "2026-12-31 19:09",
    "dni_aktywnosci": [
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-29",
@@ -4422,7 +4423,8 @@
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
     "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony i mapa repeaterów",
-    "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test"
+    "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test",
+    "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra"
    ]
   },
   {
@@ -8697,9 +8699,9 @@
    "repeatery": [],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Potwierdza odbiór testów zasięgu.",
    "pewnosc": "Brak pewnych danych z własnych wiadomości.",
-   "wiadomosci": 5,
+   "wiadomosci": 6,
    "pierwszy": "2026-12-28 13:32",
-   "ostatni": "2026-12-31 15:39",
+   "ostatni": "2026-12-31 19:47",
    "dni_aktywnosci": [
     "2026-12-28",
     "2026-12-29",
@@ -8712,7 +8714,8 @@
    "tematy": [
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego i test przed dziesiątą",
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
-    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test"
+    "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
+    "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra"
    ]
   },
   {
@@ -9960,6 +9963,30 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
+   ]
+  },
+  {
+   "nick": "Pavelczi 🧯V4",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Pytał o plany sylwestrowe, wspomniał o darmowej imprezie w Stężycy i dopytywał, czy w okolicy są jakieś repeatery.",
+   "pewnosc": "Wzmianka o imprezie w Stężycy nie jest deklaracją zamieszkania.",
+   "wiadomosci": 5,
+   "pierwszy": "2026-12-31 18:06",
+   "ostatni": "2026-12-31 19:46",
+   "dni_aktywnosci": [
+    "2026-12-31"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-31"
+   ],
+   "tematy": [
+    "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
+    "Lokalne węzły i repeatery: czy są tu jakieś repeatery"
    ]
   }
  ]
