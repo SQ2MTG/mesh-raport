@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 01:59 Europe/Warsaw",
+  "generated": "2026-12-31 02:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-31",
   "profiles": [
     {
@@ -1273,9 +1273,9 @@
       "repeatery": [],
       "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
       "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-      "wiadomosci": 112,
+      "wiadomosci": 117,
       "pierwszy": "2026-12-12 22:40",
-      "ostatni": "2026-12-31 01:55",
+      "ostatni": "2026-12-31 02:24",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1322,7 +1322,8 @@
         "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
         "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
         "Życie codzienne, praca i kuchnia: cztery godziny do Chełma i zmiana kierunków",
-        "Społeczność MeshCore: napięta nocna wymiana, antena i życzenia noworoczne"
+        "Społeczność MeshCore: napięta nocna wymiana, antena i życzenia noworoczne",
+        "Testy zasięgu: nocne sprawdzanie obecności"
       ]
     },
     {
@@ -3298,9 +3299,9 @@
       "repeatery": [],
       "opis": "Prowadzi własną firmę i naprawia elektronikę w spokojnym tempie, ceniąc brak uwiązania i czas z rodziną w domu albo przy hobby. Ma inwestycje, które według niego zaczną zarabiać za około dziesięć lat.",
       "pewnosc": "Brak pewnych danych o imieniu i miejscowości w wiadomościach.",
-      "wiadomosci": 36,
+      "wiadomosci": 37,
       "pierwszy": "2026-12-20 23:45",
-      "ostatni": "2026-12-31 01:51",
+      "ostatni": "2026-12-31 01:59",
       "dni_aktywnosci": [
         "2026-12-20",
         "2026-12-21",
@@ -3317,7 +3318,8 @@
         "Święta i przygotowania: zakupy i choinka",
         "Testy zasięgu: pierwszy test z Gdańska-Morena",
         "Lokalne węzły i repeatery: repeatery w Rumi i węzeł w Norwegii",
-        "Testy zasięgu: nocne pingi z Gdańska, morza i w stronę Warszawy"
+        "Testy zasięgu: nocne pingi z Gdańska, morza i w stronę Warszawy",
+        "Testy zasięgu: nocne sprawdzanie obecności"
       ]
     },
     {
@@ -6467,13 +6469,14 @@
       "repeatery": [],
       "opis": "Aktywny na kanale od 24 grudnia 2026; zwraca uwagę innym użytkownikom na przejście z 1-bajtowych pakietów na 2-bajtowe, żeby nie zapychać sieci.",
       "pewnosc": "Brak pewnych danych o miejscowości, pracy i urządzeniach z własnych wiadomości.",
-      "wiadomosci": 9,
+      "wiadomosci": 10,
       "pierwszy": "2026-12-24 12:51",
-      "ostatni": "2026-12-29 07:58",
+      "ostatni": "2026-12-31 02:38",
       "dni_aktywnosci": [
         "2026-12-24",
         "2026-12-25",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-31"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-29"
@@ -6481,7 +6484,8 @@
       "tematy": [
         "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty i nowi użytkownicy",
         "Testy zasięgu",
-        "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza"
+        "Łączność awaryjna i blackout: zaniki prądu w okolicach Przywidza",
+        "Testy zasięgu: nocne sprawdzanie obecności"
       ]
     },
     {
