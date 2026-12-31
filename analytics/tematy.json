@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 23:59 Europe/Warsaw",
+ "generated": "2026-12-31 00:59 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -80,12 +80,16 @@
     {
      "date": "2026-12-30",
      "count": 1
+    },
+    {
+     "date": "2026-12-31",
+     "count": 1
     }
    ],
-   "total": 109,
-   "days": 19,
+   "total": 110,
+   "days": 20,
    "first": "2026-12-12",
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   {
    "name": "Życie codzienne, praca i kuchnia",
@@ -150,12 +154,16 @@
     {
      "date": "2026-12-30",
      "count": 6
+    },
+    {
+     "date": "2026-12-31",
+     "count": 1
     }
    ],
-   "total": 83,
-   "days": 15,
+   "total": 84,
+   "days": 16,
    "first": "2026-12-12",
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   {
    "name": "Rozrywka, żarty i linki",
@@ -220,12 +228,16 @@
     {
      "date": "2026-12-27",
      "count": 16
+    },
+    {
+     "date": "2026-12-31",
+     "count": 1
     }
    ],
-   "total": 69,
-   "days": 15,
+   "total": 70,
+   "days": 16,
    "first": "2026-12-13",
-   "last": "2026-12-27"
+   "last": "2026-12-31"
   },
   {
    "name": "Lokalne węzły i repeatery",
@@ -664,50 +676,16 @@
     {
      "date": "2026-12-30",
      "count": 1
+    },
+    {
+     "date": "2026-12-31",
+     "count": 1
     }
    ],
-   "total": 17,
-   "days": 14,
+   "total": 18,
+   "days": 15,
    "first": "2026-12-13",
-   "last": "2026-12-30"
-  },
-  {
-   "name": "Raport mesh-raport i publikacja rozmów",
-   "slug": "raport-mesh-raport-i-publikacja-rozmow",
-   "occurrences": [
-    {
-     "date": "2026-12-12",
-     "count": 1
-    },
-    {
-     "date": "2026-12-13",
-     "count": 1
-    },
-    {
-     "date": "2026-12-16",
-     "count": 1
-    },
-    {
-     "date": "2026-12-17",
-     "count": 4
-    },
-    {
-     "date": "2026-12-18",
-     "count": 2
-    },
-    {
-     "date": "2026-12-19",
-     "count": 2
-    },
-    {
-     "date": "2026-12-20",
-     "count": 5
-    }
-   ],
-   "total": 16,
-   "days": 7,
-   "first": "2026-12-12",
-   "last": "2026-12-20"
+   "last": "2026-12-31"
   },
   {
    "name": "Regiony MeshCore",
@@ -766,6 +744,44 @@
    "days": 12,
    "first": "2026-12-12",
    "last": "2026-12-30"
+  },
+  {
+   "name": "Raport mesh-raport i publikacja rozmów",
+   "slug": "raport-mesh-raport-i-publikacja-rozmow",
+   "occurrences": [
+    {
+     "date": "2026-12-12",
+     "count": 1
+    },
+    {
+     "date": "2026-12-13",
+     "count": 1
+    },
+    {
+     "date": "2026-12-16",
+     "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "count": 4
+    },
+    {
+     "date": "2026-12-18",
+     "count": 2
+    },
+    {
+     "date": "2026-12-19",
+     "count": 2
+    },
+    {
+     "date": "2026-12-20",
+     "count": 5
+    }
+   ],
+   "total": 16,
+   "days": 7,
+   "first": "2026-12-12",
+   "last": "2026-12-20"
   },
   {
    "name": "Anteny",
