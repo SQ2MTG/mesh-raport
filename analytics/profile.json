@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 13:58 Europe/Warsaw",
+ "generated": "2026-12-31 14:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-31",
  "profiles": [
   {
@@ -21,9 +21,9 @@
    ],
    "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
    "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-   "wiadomosci": 524,
+   "wiadomosci": 525,
    "pierwszy": "2026-12-12 08:24",
-   "ostatni": "2026-12-31 13:55",
+   "ostatni": "2026-12-31 14:35",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -168,7 +168,8 @@
     "Święta i przygotowania: ostatni dzień roku i śnieg w płynie",
     "Rozrywka, żarty i linki: nowy rok i nowe możliwości",
     "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
-    "Testy zasięgu: sprawdzanie repeatera i -2,6 dB"
+    "Testy zasięgu: sprawdzanie repeatera i -2,6 dB",
+    "Pogoda i śnieg: pytanie o pogodę"
    ]
   },
   {
@@ -1039,9 +1040,9 @@
    "repeatery": [],
    "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
    "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-   "wiadomosci": 124,
+   "wiadomosci": 126,
    "pierwszy": "2026-12-12 22:40",
-   "ostatni": "2026-12-31 10:36",
+   "ostatni": "2026-12-31 14:29",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1090,7 +1091,8 @@
     "Życie codzienne, praca i kuchnia: cztery godziny do Chełma i zmiana kierunków",
     "Społeczność MeshCore: napięta nocna wymiana, antena i życzenia noworoczne",
     "Testy zasięgu: nocne sprawdzanie obecności",
-    "Święta i przygotowania: ostatni dzień roku, urlop i wyjazd"
+    "Święta i przygotowania: ostatni dzień roku, urlop i wyjazd",
+    "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra"
    ]
   },
   {
@@ -5231,9 +5233,9 @@
    ],
    "opis": "Nowy użytkownik; 24.12.2026 uruchomił MeshCore jako companion i zapowiadał postawienie repeatera, a 27.12.2026 dostał instrukcję zmiany na 2 byte, nadawał z Jasienia i zapowiedział repeater w Redzie. Na Meshtasticu niewiele się u niego działo, a MeshCore go zaskakuje.",
    "pewnosc": "brak danych",
-   "wiadomosci": 14,
+   "wiadomosci": 15,
    "pierwszy": "2026-12-24 15:25",
-   "ostatni": "2026-12-31 11:38",
+   "ostatni": "2026-12-31 14:23",
    "dni_aktywnosci": [
     "2026-12-24",
     "2026-12-27",
@@ -7797,17 +7799,19 @@
    "pewnosc": "Brak pewnych danych z własnych wiadomości.",
    "tematy": [
     "Społeczność MeshCore: klimat IRC sprzed 26 lat i brak kanałów tematycznych",
-    "Społeczność MeshCore: klimat IRC sprzed 26 lat, kanały tematyczne i #survival"
+    "Społeczność MeshCore: klimat IRC sprzed 26 lat, kanały tematyczne i #survival",
+    "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-30"
    ],
-   "wiadomosci": 6,
+   "wiadomosci": 7,
    "pierwszy": "2026-12-29 20:10",
-   "ostatni": "2026-12-30 23:31",
+   "ostatni": "2026-12-31 14:24",
    "dni_aktywnosci": [
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ]
   },
   {
@@ -9906,6 +9910,31 @@
     "2026-12-30"
    ],
    "rozpoczete_rozmowy_dni": []
+  },
+  {
+   "nick": "dexu",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału; pytał, skąd nadają inni. Brak pewnych danych o miejscowości, pracy i urządzeniach.",
+   "pewnosc": "Brak pewnych danych z własnych wiadomości.",
+   "tematy": [
+    "Pogoda i śnieg: pytanie o pogodę"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-29"
+   ],
+   "wiadomosci": 4,
+   "pierwszy": "2026-12-29 15:37",
+   "ostatni": "2026-12-31 14:34",
+   "dni_aktywnosci": [
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ]
   }
  ]
 }
