@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 16:57 Europe/Warsaw",
+ "generated": "2026-12-31 17:57 Europe/Warsaw",
  "range": "2026-12-12 – 2026-12-31",
  "profiles": [
   {
@@ -1608,9 +1608,9 @@
    ],
    "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby. Ma Observera na JoMesh (30.12.2026).",
    "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-   "wiadomosci": 99,
+   "wiadomosci": 100,
    "pierwszy": "2026-12-22 13:01",
-   "ostatni": "2026-12-31 15:48",
+   "ostatni": "2026-12-31 17:27",
    "dni_aktywnosci": [
     "2026-12-22",
     "2026-12-23",
@@ -2100,9 +2100,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Gdańska (GDN w nicku).",
    "pewnosc": "Miejscowość tylko z nicku.",
-   "wiadomosci": 68,
+   "wiadomosci": 69,
    "pierwszy": "2026-12-12 05:12",
-   "ostatni": "2026-12-31 07:42",
+   "ostatni": "2026-12-31 17:19",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
