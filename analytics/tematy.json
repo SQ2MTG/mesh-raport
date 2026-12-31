@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 09:57 Europe/Warsaw",
+  "generated": "2026-12-31 10:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -314,12 +314,16 @@
         {
           "date": "2026-12-30",
           "count": 6
+        },
+        {
+          "date": "2026-12-31",
+          "count": 1
         }
       ],
-      "total": 64,
-      "days": 18,
+      "total": 65,
+      "days": 19,
       "first": "2026-12-12",
-      "last": "2026-12-30"
+      "last": "2026-12-31"
     },
     {
       "name": "Ustawienia 2-byte / ścieżki",
@@ -535,10 +539,10 @@
         },
         {
           "date": "2026-12-31",
-          "count": 1
+          "count": 2
         }
       ],
-      "total": 35,
+      "total": 36,
       "days": 12,
       "first": "2026-12-13",
       "last": "2026-12-31"
