@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 08:57 Europe/Warsaw",
+  "generated": "2026-12-31 09:57 Europe/Warsaw",
   "range": "2026-12-12 – 2026-12-31",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 518,
+      "wiadomosci": 520,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-31 07:43",
+      "ostatni": "2026-12-31 09:29",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -190,9 +190,9 @@
       ],
       "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
       "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-      "wiadomosci": 340,
+      "wiadomosci": 342,
       "pierwszy": "2026-12-18 16:56",
-      "ostatni": "2026-12-30 23:25",
+      "ostatni": "2026-12-31 09:52",
       "dni_aktywnosci": [
         "2026-12-18",
         "2026-12-19",
@@ -206,7 +206,8 @@
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-18",
@@ -220,7 +221,8 @@
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2026-12-31"
       ],
       "tematy": [
         "Lokalne węzły i repeatery",
@@ -1278,9 +1280,9 @@
       "repeatery": [],
       "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
       "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-      "wiadomosci": 119,
+      "wiadomosci": 120,
       "pierwszy": "2026-12-12 22:40",
-      "ostatni": "2026-12-31 02:58",
+      "ostatni": "2026-12-31 09:10",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -3215,9 +3217,9 @@
       ],
       "opis": "Wystawił testowy repeater we Władysławowie, a 17 grudnia 2026 przeniósł go do wyższej lokalizacji i pytał o jego widoczność oraz ustawienie filtra NF przy dookólnej antenie 8 dBi.",
       "pewnosc": "Lokalizacja repeatera nie oznacza zamieszkania we Władysławowie.",
-      "wiadomosci": 38,
+      "wiadomosci": 39,
       "pierwszy": "2026-12-15 07:48",
-      "ostatni": "2026-12-31 00:42",
+      "ostatni": "2026-12-31 09:51",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-17",
@@ -4811,9 +4813,9 @@
       "repeatery": [],
       "opis": "Krzysztof; 23 grudnia potwierdzał zwaloną choinkę, 24 grudnia miał wrażenie, że nikt go nie słyszy, i życzył błogosławionej Chanuki.",
       "pewnosc": "Imię z podpisu we własnych wiadomościach; brak pewnych danych o miejscowości, pracy i hobby.",
-      "wiadomosci": 16,
+      "wiadomosci": 17,
       "pierwszy": "2026-12-23 16:15",
-      "ostatni": "2026-12-31 00:52",
+      "ostatni": "2026-12-31 09:49",
       "dni_aktywnosci": [
         "2026-12-23",
         "2026-12-24",
@@ -6179,24 +6181,27 @@
       "repeatery": [],
       "opis": "brak danych",
       "pewnosc": null,
-      "wiadomosci": 10,
+      "wiadomosci": 11,
       "pierwszy": "2026-12-24 21:29",
-      "ostatni": "2026-12-28 16:58",
+      "ostatni": "2026-12-31 09:28",
       "dni_aktywnosci": [
         "2026-12-24",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-31"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-31"
       ],
       "tematy": [
         "Życie codzienne, praca i kuchnia: sałatka po świętach",
         "Lokalne węzły i repeatery: nadawanie z Jasienia i plan repeatera w Redzie",
         "Życie codzienne, praca i kuchnia: tydzień wolnego i Diuna",
         "Życie codzienne, praca i kuchnia: kapustka, szaleństwo przed sylwestrem i wolne",
-        "Życie codzienne, praca i kuchnia: praca, kawa i akwarium"
+        "Życie codzienne, praca i kuchnia: praca, kawa i akwarium",
+        "Życie codzienne, praca i kuchnia"
       ]
     },
     {
