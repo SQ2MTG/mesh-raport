@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 13:58 Europe/Warsaw",
+ "generated": "2026-12-31 14:57 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -622,12 +622,16 @@
     {
      "date": "2026-12-30",
      "count": 1
+    },
+    {
+     "date": "2026-12-31",
+     "count": 1
     }
    ],
-   "total": 34,
-   "days": 18,
+   "total": 35,
+   "days": 19,
    "first": "2026-12-12",
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   {
    "name": "Boty, adverty i moderacja",
