@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 03:57 Europe/Warsaw",
+  "generated": "2027-01-01 06:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -716,12 +716,16 @@
         {
           "date": "2026-12-31",
           "count": 2
+        },
+        {
+          "date": "2027-01-01",
+          "count": 1
         }
       ],
-      "total": 19,
-      "days": 15,
+      "total": 20,
+      "days": 16,
       "first": "2026-12-13",
-      "last": "2026-12-31"
+      "last": "2027-01-01"
     },
     {
       "name": "Regiony MeshCore",
