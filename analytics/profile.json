@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 09:57 Europe/Warsaw",
+  "generated": "2027-01-01 10:57 Europe/Warsaw",
   "range": "2026-12-12 – 2027-01-01",
   "profiles": [
     {
@@ -1062,9 +1062,9 @@
       ],
       "opis": "Uczestnik z gdańskiego Przymorza z własnym repeaterem SenseCAP; do pracy jeździ rowerem (szosówka). Wskazywał Nigerię jako najtańszą opcję YouTube Premium.",
       "pewnosc": "Przymorze z własnych wiadomości; SenseCAP z nicku.",
-      "wiadomosci": 127,
+      "wiadomosci": 128,
       "pierwszy": "2026-12-12 00:04",
-      "ostatni": "2026-12-31 15:05",
+      "ostatni": "2027-01-01 10:15",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1084,7 +1084,8 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -1363,73 +1364,6 @@
       ]
     },
     {
-      "nick": "🐺Krzyś Tczew 🇵🇱",
-      "imie": "Krzyś",
-      "miejscowosc": "Tczew (wg nicku)",
-      "praca": null,
-      "hobby": [
-        "rower miejski przerobiony na elektryka"
-      ],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Użytkownik kanału Public; imię i miejscowość wynikają z nicku.",
-      "pewnosc": "Imię i miejscowość wg nicku.",
-      "wiadomosci": 111,
-      "pierwszy": "2026-12-20 08:54",
-      "ostatni": "2027-01-01 00:52",
-      "dni_aktywnosci": [
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "tematy": [
-        "Rozrywka, żarty i linki",
-        "Sprzęt i oprogramowanie",
-        "Rozrywka, żarty i linki: powrót Pavelczi ◼️𓃠 po siedmiu tygodniach",
-        "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
-        "Rozrywka, żarty i linki: niedziela jak poniedziałek",
-        "Pogoda i śnieg: ciemny poranek, słońce i panele",
-        "Pogoda i śnieg: słoneczny Tczew a szary Gdańsk",
-        "Ciemność zamiast słońca i pakiet e-petów",
-        "Pogoda i śnieg: kolorowiej zamiast szarugi",
-        "Rozrywka, żarty i linki: żarty o ORMO i ZOMO",
-        "Rozrywka, żarty i linki: żarty i magazyn energii",
-        "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
-        "Testy zasięgu",
-        "Rozrywka, żarty i linki: plan postawienia",
-        "Życie codzienne, praca i kuchnia: sałatki, zrazy i naprawa lodówki",
-        "Życie codzienne, praca i kuchnia: pierogi i sałatki",
-        "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF",
-        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
-        "Rozrywka, żarty i linki: kac po świętach i pingwiny",
-        "Pogoda i śnieg: słońce za chmurami i ładowanie baterii",
-        "Rozrywka, żarty i linki: komendy i chemia",
-        "Życie codzienne, praca i kuchnia: święta, spacer i rower",
-        "Sprzęt i oprogramowanie: firmware 1.19 na Xiao NRF",
-        "Życie codzienne, praca i kuchnia: nocne czuwanie",
-        "Łączność awaryjna i blackout: przygotowanie na awarię internetu",
-        "Życie codzienne, praca i kuchnia: sałatka po świętach",
-        "Boty, adverty i moderacja: bot lotniczy i kanały gdańskiego lotniska",
-        "Rozrywka, żarty i linki: pytanie o Rumunię i spalinówkę",
-        "Święta i przygotowania: życzenia noworoczne po północy",
-        "Rozrywka, żarty i linki: fajerwerki zamiast pokazu laserów",
-        "Społeczność MeshCore: ile osób będzie za rok"
-      ]
-    },
-    {
       "nick": "Rigrep 🦆",
       "imie": null,
       "miejscowosc": null,
@@ -1443,9 +1377,9 @@
       ],
       "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby. Ma Observera na JoMesh (30.12.2026).",
       "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 109,
+      "wiadomosci": 113,
       "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2027-01-01 03:32",
+      "ostatni": "2027-01-01 10:56",
       "dni_aktywnosci": [
         "2026-12-22",
         "2026-12-23",
@@ -1509,6 +1443,74 @@
         "Lokalne węzły i repeatery: hasło do pokoju Gdacore",
         "Święta i przygotowania: życzenia noworoczne po północy",
         "Rozrywka, żarty i linki: kaczki i szampańska zabawa",
+        "Room servery i kanały: hasło loguje tylko w trybie view-only"
+      ]
+    },
+    {
+      "nick": "🐺Krzyś Tczew 🇵🇱",
+      "imie": "Krzyś",
+      "miejscowosc": "Tczew (wg nicku)",
+      "praca": null,
+      "hobby": [
+        "rower miejski przerobiony na elektryka"
+      ],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Użytkownik kanału Public; imię i miejscowość wynikają z nicku.",
+      "pewnosc": "Imię i miejscowość wg nicku.",
+      "wiadomosci": 112,
+      "pierwszy": "2026-12-20 08:54",
+      "ostatni": "2027-01-01 10:37",
+      "dni_aktywnosci": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "tematy": [
+        "Rozrywka, żarty i linki",
+        "Sprzęt i oprogramowanie",
+        "Rozrywka, żarty i linki: powrót Pavelczi ◼️𓃠 po siedmiu tygodniach",
+        "Sprzęt i oprogramowanie: wersja companion dnb8☕️ i awaria fakeTEC",
+        "Rozrywka, żarty i linki: niedziela jak poniedziałek",
+        "Pogoda i śnieg: ciemny poranek, słońce i panele",
+        "Pogoda i śnieg: słoneczny Tczew a szary Gdańsk",
+        "Ciemność zamiast słońca i pakiet e-petów",
+        "Pogoda i śnieg: kolorowiej zamiast szarugi",
+        "Rozrywka, żarty i linki: żarty o ORMO i ZOMO",
+        "Rozrywka, żarty i linki: żarty i magazyn energii",
+        "Święta i przygotowania: prezenty dla siebie, kolędy i sens świąt",
+        "Testy zasięgu",
+        "Rozrywka, żarty i linki: plan postawienia",
+        "Życie codzienne, praca i kuchnia: sałatki, zrazy i naprawa lodówki",
+        "Życie codzienne, praca i kuchnia: pierogi i sałatki",
+        "Sprzęt i oprogramowanie: aktualizacja RPT Xiao NRF",
+        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
+        "Rozrywka, żarty i linki: kac po świętach i pingwiny",
+        "Pogoda i śnieg: słońce za chmurami i ładowanie baterii",
+        "Rozrywka, żarty i linki: komendy i chemia",
+        "Życie codzienne, praca i kuchnia: święta, spacer i rower",
+        "Sprzęt i oprogramowanie: firmware 1.19 na Xiao NRF",
+        "Życie codzienne, praca i kuchnia: nocne czuwanie",
+        "Łączność awaryjna i blackout: przygotowanie na awarię internetu",
+        "Życie codzienne, praca i kuchnia: sałatka po świętach",
+        "Boty, adverty i moderacja: bot lotniczy i kanały gdańskiego lotniska",
+        "Rozrywka, żarty i linki: pytanie o Rumunię i spalinówkę",
+        "Święta i przygotowania: życzenia noworoczne po północy",
+        "Rozrywka, żarty i linki: fajerwerki zamiast pokazu laserów",
+        "Społeczność MeshCore: ile osób będzie za rok",
         "Room servery i kanały: hasło loguje tylko w trybie view-only"
       ]
     },
@@ -1625,9 +1627,9 @@
       ],
       "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-      "wiadomosci": 103,
+      "wiadomosci": 105,
       "pierwszy": "2026-12-15 11:30",
-      "ostatni": "2027-01-01 08:51",
+      "ostatni": "2027-01-01 10:42",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -1656,7 +1658,8 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2027-01-01"
       ],
       "tematy": [
         "Życie codzienne, praca i kuchnia: poranny start pracy",
@@ -1703,7 +1706,8 @@
         "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony i mapa repeaterów",
         "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test",
         "Święta i przygotowania: życzenia noworoczne po północy",
-        "Lokalne węzły i repeatery: repeater padł z braku słońca"
+        "Lokalne węzły i repeatery: repeater padł z braku słońca",
+        "Pomoc i poradniki dla użytkowników: brak powiadomień z kanału"
       ]
     },
     {
@@ -3543,6 +3547,42 @@
       ]
     },
     {
+      "nick": "ash TC1 🐵",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Tczew",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik z Tczewa (TC w nicku).",
+      "pewnosc": "Miejscowość tylko z oznaczenia TC w nicku.",
+      "wiadomosci": 31,
+      "pierwszy": "2026-12-12 09:23",
+      "ostatni": "2027-01-01 10:32",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Święta i przygotowania: życzenia noworoczne po północy"
+      ]
+    },
+    {
       "nick": "SP5KPL",
       "imie": null,
       "miejscowosc": null,
@@ -3575,42 +3615,6 @@
         "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
         "Testy zasięgu: sprawdzanie repeatera i -2,6 dB",
         "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra"
-      ]
-    },
-    {
-      "nick": "ash TC1 🐵",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Tczew",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik z Tczewa (TC w nicku).",
-      "pewnosc": "Miejscowość tylko z oznaczenia TC w nicku.",
-      "wiadomosci": 29,
-      "pierwszy": "2026-12-12 09:23",
-      "ostatni": "2027-01-01 00:42",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-14",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Święta i przygotowania: życzenia noworoczne po północy"
       ]
     },
     {
@@ -4193,6 +4197,49 @@
       ]
     },
     {
+      "nick": "Jarek LSW",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Chełm",
+        "zrodlo": "wiadomosci"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik z Chełma; łapie tam repeatery z Rejowca i rozważał z Milesem ✨ węzeł u jego brata w Okszowie.",
+      "pewnosc": "Miejscowość z własnych wiadomości (łapie w Chełmie repeatery z Rejowca).",
+      "wiadomosci": 22,
+      "pierwszy": "2026-12-28 19:21",
+      "ostatni": "2027-01-01 09:11",
+      "dni_aktywnosci": [
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "tematy": [
+        "Lokalne węzły i repeatery: możliwy węzeł u brata w Okszowie i zasięg Chełma",
+        "Testy zasięgu: sygnał w 11 hopach do Lublina",
+        "Testy zasięgu",
+        "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
+        "Loty i łączność z samolotu: pozdrowienia z powietrza nad Warszawą",
+        "Testy zasięgu: test i raport czterech hopów z Łaszczowa",
+        "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego",
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
+        "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony i mapa repeaterów",
+        "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test",
+        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
+        "Święta i przygotowania: życzenia noworoczne po północy"
+      ]
+    },
+    {
       "nick": "Marcho",
       "imie": null,
       "miejscowosc": null,
@@ -4311,49 +4358,6 @@
         "Ustawienia 2-byte / ścieżki",
         "Lokalne węzły i repeatery",
         "Room servery i kanały: kanały hashtagowe #test i #bot"
-      ]
-    },
-    {
-      "nick": "Jarek LSW",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Chełm",
-        "zrodlo": "wiadomosci"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik z Chełma; łapie tam repeatery z Rejowca i rozważał z Milesem ✨ węzeł u jego brata w Okszowie.",
-      "pewnosc": "Miejscowość z własnych wiadomości (łapie w Chełmie repeatery z Rejowca).",
-      "wiadomosci": 22,
-      "pierwszy": "2026-12-28 19:21",
-      "ostatni": "2027-01-01 09:11",
-      "dni_aktywnosci": [
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-29",
-        "2026-12-30"
-      ],
-      "tematy": [
-        "Lokalne węzły i repeatery: możliwy węzeł u brata w Okszowie i zasięg Chełma",
-        "Testy zasięgu: sygnał w 11 hopach do Lublina",
-        "Testy zasięgu",
-        "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
-        "Loty i łączność z samolotu: pozdrowienia z powietrza nad Warszawą",
-        "Testy zasięgu: test i raport czterech hopów z Łaszczowa",
-        "Testy zasięgu: nocny raport z Łaszczowa i poranna widoczność do Tomaszowa Lubelskiego",
-        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
-        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
-        "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony i mapa repeaterów",
-        "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test",
-        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
-        "Święta i przygotowania: życzenia noworoczne po północy"
       ]
     },
     {
@@ -7024,6 +7028,33 @@
       ]
     },
     {
+      "nick": "T0meqPr_micro☪️",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału Public; brak pewnych danych z własnych wiadomości.",
+      "pewnosc": "brak danych",
+      "wiadomosci": 8,
+      "pierwszy": "2026-12-29 21:09",
+      "ostatni": "2027-01-01 10:47",
+      "dni_aktywnosci": [
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-31"
+      ],
+      "tematy": [
+        "Testy zasięgu: dokąd doleciał sygnał z Chełma",
+        "Pomoc i poradniki dla użytkowników: brak powiadomień z kanału"
+      ]
+    },
+    {
       "nick": "SP5UGX-Stanley handy",
       "imie": "Stanley",
       "miejscowosc": {
@@ -7367,6 +7398,34 @@
       ]
     },
     {
+      "nick": "GKW _Andrzej",
+      "imie": "Andrzej",
+      "miejscowosc": {
+        "wartosc": "Kwidzyn",
+        "zrodlo": "nick"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Andrzej oznaczony prefiksem GKW (Kwidzyn); 23.12.2026 napisał, że po nadawaniu po direct jest już w domu.",
+      "pewnosc": "Imię i miejscowość wg nicku.",
+      "wiadomosci": 7,
+      "pierwszy": "2026-12-16 17:46",
+      "ostatni": "2027-01-01 09:43",
+      "dni_aktywnosci": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-22",
+        "2026-12-23",
+        "2027-01-01"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Życie codzienne, praca i kuchnia: direct i powrót do domu"
+      ]
+    },
+    {
       "nick": "ELB_TM3RTR66",
       "imie": null,
       "miejscowosc": {
@@ -7692,34 +7751,6 @@
       ]
     },
     {
-      "nick": "GKW _Andrzej",
-      "imie": "Andrzej",
-      "miejscowosc": {
-        "wartosc": "Kwidzyn",
-        "zrodlo": "nick"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Andrzej oznaczony prefiksem GKW (Kwidzyn); 23.12.2026 napisał, że po nadawaniu po direct jest już w domu.",
-      "pewnosc": "Imię i miejscowość wg nicku.",
-      "wiadomosci": 7,
-      "pierwszy": "2026-12-16 17:46",
-      "ostatni": "2027-01-01 09:43",
-      "dni_aktywnosci": [
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-22",
-        "2026-12-23",
-        "2027-01-01"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Życie codzienne, praca i kuchnia: direct i powrót do domu"
-      ]
-    },
-    {
       "nick": "DrLord",
       "imie": null,
       "miejscowosc": null,
@@ -7977,31 +8008,6 @@
       "tematy": [
         "Testy zasięgu",
         "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia"
-      ]
-    },
-    {
-      "nick": "T0meqPr_micro☪️",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik kanału Public; brak pewnych danych z własnych wiadomości.",
-      "pewnosc": "brak danych",
-      "wiadomosci": 6,
-      "pierwszy": "2026-12-29 21:09",
-      "ostatni": "2026-12-31 11:03",
-      "dni_aktywnosci": [
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-31"
-      ],
-      "tematy": [
-        "Testy zasięgu: dokąd doleciał sygnał z Chełma"
       ]
     },
     {
@@ -8920,6 +8926,28 @@
         "2027-01-01"
       ],
       "rozpoczete_rozmowy_dni": []
+    },
+    {
+      "nick": "Rob2☮️",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Składał życzenia noworoczne i żartował o Sylwestrze.",
+      "pewnosc": null,
+      "wiadomosci": 5,
+      "pierwszy": "2026-12-31 17:16",
+      "ostatni": "2027-01-01 10:33",
+      "dni_aktywnosci": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Święta i przygotowania: życzenia noworoczne po północy"
+      ]
     },
     {
       "nick": "Gc",
@@ -10107,28 +10135,6 @@
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-23",
-        "2027-01-01"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Święta i przygotowania: życzenia noworoczne po północy"
-      ]
-    },
-    {
-      "nick": "Rob2☮️",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Składał życzenia noworoczne i żartował o Sylwestrze.",
-      "pewnosc": null,
-      "wiadomosci": 4,
-      "pierwszy": "2026-12-31 17:16",
-      "ostatni": "2027-01-01 00:07",
-      "dni_aktywnosci": [
-        "2026-12-31",
         "2027-01-01"
       ],
       "rozpoczete_rozmowy_dni": [],
