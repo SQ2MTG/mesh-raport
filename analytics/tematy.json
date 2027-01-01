@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 13:00 Europe/Warsaw",
+ "generated": "2027-01-01 14:00 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -420,12 +420,16 @@
     {
      "date": "2026-12-31",
      "count": 2
+    },
+    {
+     "date": "2027-01-01",
+     "count": 1
     }
    ],
-   "total": 54,
-   "days": 19,
+   "total": 55,
+   "days": 20,
    "first": "2026-12-13",
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   {
    "name": "Sprzęt i oprogramowanie",
@@ -646,12 +650,16 @@
     {
      "date": "2026-12-31",
      "count": 1
+    },
+    {
+     "date": "2027-01-01",
+     "count": 1
     }
    ],
-   "total": 35,
-   "days": 19,
+   "total": 36,
+   "days": 20,
    "first": "2026-12-12",
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   {
    "name": "Boty, adverty i moderacja",
@@ -866,12 +874,16 @@
     {
      "date": "2026-12-29",
      "count": 1
+    },
+    {
+     "date": "2027-01-01",
+     "count": 1
     }
    ],
-   "total": 14,
-   "days": 10,
+   "total": 15,
+   "days": 11,
    "first": "2026-12-12",
-   "last": "2026-12-29"
+   "last": "2027-01-01"
   },
   {
    "name": "Repeater na Helu",
@@ -980,12 +992,16 @@
     {
      "date": "2026-12-27",
      "count": 1
+    },
+    {
+     "date": "2027-01-01",
+     "count": 1
     }
    ],
-   "total": 10,
-   "days": 7,
+   "total": 11,
+   "days": 8,
    "first": "2026-12-13",
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   {
    "name": "Pomoc i poradniki dla użytkowników",
