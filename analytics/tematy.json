@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 10:57 Europe/Warsaw",
+  "generated": "2027-01-01 12:00 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -719,10 +719,10 @@
         },
         {
           "date": "2027-01-01",
-          "count": 1
+          "count": 2
         }
       ],
-      "total": 20,
+      "total": 21,
       "days": 16,
       "first": "2026-12-13",
       "last": "2027-01-01"
@@ -1067,10 +1067,10 @@
         },
         {
           "date": "2027-01-01",
-          "count": 1
+          "count": 2
         }
       ],
-      "total": 10,
+      "total": 11,
       "days": 10,
       "first": "2026-12-13",
       "last": "2027-01-01"
