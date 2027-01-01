@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 17:00 Europe/Warsaw",
+ "generated": "2027-01-01 18:00 Europe/Warsaw",
  "range": "2026-12-12 – 2027-01-01",
  "profiles": [
   {
@@ -696,9 +696,9 @@
    "repeatery": [],
    "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
    "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-   "wiadomosci": 174,
+   "wiadomosci": 176,
    "pierwszy": "2026-12-12 00:55",
-   "ostatni": "2027-01-01 13:57",
+   "ostatni": "2027-01-01 17:50",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -887,9 +887,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
    "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-   "wiadomosci": 136,
+   "wiadomosci": 138,
    "pierwszy": "2026-12-12 07:11",
-   "ostatni": "2027-01-01 14:34",
+   "ostatni": "2027-01-01 17:50",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -970,9 +970,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
    "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 135,
+   "wiadomosci": 138,
    "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2027-01-01 15:51",
+   "ostatni": "2027-01-01 17:34",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -1049,7 +1049,8 @@
     "Życie codzienne, praca i kuchnia: poranny posiłek, suchy chleb dla konia i środa",
     "Święta i przygotowania: życzenia noworoczne po północy",
     "Rozrywka, żarty i linki: kaczki i szampańska zabawa",
-    "Pomoc i poradniki dla użytkowników: powiadomienia i ustawienia sieciowe"
+    "Pomoc i poradniki dla użytkowników: powiadomienia i ustawienia sieciowe",
+    "Życie codzienne, praca i kuchnia: asterka w dieslu do kupienia"
    ]
   },
   {
@@ -7516,6 +7517,33 @@
    ]
   },
   {
+   "nick": "🇵🇱ELB_xiao_Michal",
+   "imie": "Michał",
+   "miejscowosc": {
+    "wartosc": "Elbląg",
+    "zrodlo": "nick"
+   },
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [
+    "Xiao"
+   ],
+   "repeatery": [],
+   "opis": "Michał oznaczony prefiksem ELB (Elbląg), użytkownik Xiao.",
+   "pewnosc": "brak danych",
+   "wiadomosci": 7,
+   "pierwszy": "2026-12-12 02:02",
+   "ostatni": "2027-01-01 17:51",
+   "dni_aktywnosci": [
+    "2026-12-12",
+    "2027-01-01"
+   ],
+   "rozpoczete_rozmowy_dni": [],
+   "tematy": [
+    "Raport mesh-raport i publikacja rozmów"
+   ]
+  },
+  {
    "nick": "ELB_TM3RTR66",
    "imie": null,
    "miejscowosc": {
@@ -9278,32 +9306,6 @@
    ],
    "rozpoczete_rozmowy_dni": [],
    "tematy": []
-  },
-  {
-   "nick": "🇵🇱ELB_xiao_Michal",
-   "imie": "Michał",
-   "miejscowosc": {
-    "wartosc": "Elbląg",
-    "zrodlo": "nick"
-   },
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [
-    "Xiao"
-   ],
-   "repeatery": [],
-   "opis": "Michał oznaczony prefiksem ELB (Elbląg), użytkownik Xiao.",
-   "pewnosc": "brak danych",
-   "wiadomosci": 4,
-   "pierwszy": "2026-12-12 02:02",
-   "ostatni": "2026-12-12 02:26",
-   "dni_aktywnosci": [
-    "2026-12-12"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Raport mesh-raport i publikacja rozmów"
-   ]
   },
   {
    "nick": "KBR-PL-Tymowa",
