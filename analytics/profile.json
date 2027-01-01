@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 16:00 Europe/Warsaw",
+ "generated": "2027-01-01 17:00 Europe/Warsaw",
  "range": "2026-12-12 – 2027-01-01",
  "profiles": [
   {
@@ -199,9 +199,9 @@
    ],
    "opis": "Uczestnik kanału, który wrócił po 7 tygodniach pracy przy projekcie ESMC; ma solarny repeater, w tym repeater w Warznie, i planuje aktualizację swojego węzła po restarcie ze złą datą. Na święta wziął auto żony, bo jego Astra jest niesprawna, i w tym roku ma sztuczną choinkę. 20.12.2026 naprawił lodówkę zepsutą dwa miesiące temu i czeka na interline horizona do urządzenia 1 W.",
    "pewnosc": "Praca przy projekcie ESMC i repeatery z własnych wiadomości; miejscowość zamieszkania niepotwierdzona.",
-   "wiadomosci": 365,
+   "wiadomosci": 367,
    "pierwszy": "2026-12-18 16:56",
-   "ostatni": "2027-01-01 15:07",
+   "ostatni": "2027-01-01 16:49",
    "dni_aktywnosci": [
     "2026-12-18",
     "2026-12-19",
@@ -232,7 +232,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "tematy": [
     "Lokalne węzły i repeatery",
@@ -340,7 +341,8 @@
     "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
     "Życie codzienne, praca i kuchnia: śniadanie i poranne pobudki",
     "Lokalne węzły i repeatery: słońce, akumulatory i zalany kabel",
-    "Życie codzienne, praca i kuchnia: noworoczny spacer"
+    "Życie codzienne, praca i kuchnia: noworoczny spacer",
+    "Życie codzienne, praca i kuchnia: asterka w dieslu do kupienia"
    ]
   },
   {
@@ -3563,6 +3565,44 @@
    ]
   },
   {
+   "nick": "SP5KPL",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Uczestnik kanału Public; pytał o interwał rozgłaszania repeatera i raportował odbiór testu w sześciu hopach do Ciechanowa. Brak pewnych danych o miejscowości, pracy, hobby i urządzeniach.",
+   "pewnosc": "brak danych",
+   "wiadomosci": 32,
+   "pierwszy": "2026-12-28 17:24",
+   "ostatni": "2027-01-01 16:36",
+   "dni_aktywnosci": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2026-12-28",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "tematy": [
+    "Testy zasięgu",
+    "Boty, adverty i moderacja: częstotliwość advertów repeaterów",
+    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
+    "Życie codzienne, praca i kuchnia: życzenia powodzenia przed nocnym wyjazdem",
+    "Lokalne węzły i repeatery: pytanie o uruchomiony repeater",
+    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
+    "Testy zasięgu: sprawdzanie repeatera i -2,6 dB",
+    "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
+    "Pomoc i poradniki dla użytkowników: powiadomienia i ustawienia sieciowe",
+    "Życie codzienne, praca i kuchnia: asterka w dieslu do kupienia"
+   ]
+  },
+  {
    "nick": "ash TC1 🐵",
    "imie": null,
    "miejscowosc": {
@@ -3596,43 +3636,6 @@
    "rozpoczete_rozmowy_dni": [],
    "tematy": [
     "Święta i przygotowania: życzenia noworoczne po północy"
-   ]
-  },
-  {
-   "nick": "SP5KPL",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Uczestnik kanału Public; pytał o interwał rozgłaszania repeatera i raportował odbiór testu w sześciu hopach do Ciechanowa. Brak pewnych danych o miejscowości, pracy, hobby i urządzeniach.",
-   "pewnosc": "brak danych",
-   "wiadomosci": 31,
-   "pierwszy": "2026-12-28 17:24",
-   "ostatni": "2027-01-01 15:11",
-   "dni_aktywnosci": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
-   ],
-   "rozpoczete_rozmowy_dni": [
-    "2026-12-28",
-    "2026-12-30",
-    "2026-12-31"
-   ],
-   "tematy": [
-    "Testy zasięgu",
-    "Boty, adverty i moderacja: częstotliwość advertów repeaterów",
-    "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN",
-    "Życie codzienne, praca i kuchnia: życzenia powodzenia przed nocnym wyjazdem",
-    "Lokalne węzły i repeatery: pytanie o uruchomiony repeater",
-    "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
-    "Testy zasięgu: sprawdzanie repeatera i -2,6 dB",
-    "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
-    "Pomoc i poradniki dla użytkowników: powiadomienia i ustawienia sieciowe"
    ]
   },
   {
@@ -6543,6 +6546,35 @@
    "rozpoczete_rozmowy_dni": []
   },
   {
+   "nick": "Jenot 🛖",
+   "imie": null,
+   "miejscowosc": null,
+   "praca": null,
+   "hobby": [],
+   "urzadzenia": [],
+   "repeatery": [],
+   "opis": "Użytkownik kanału; podał link do generatora regionów, wspomniał szybką Wigilię i dyżur od 22:00 oraz że jest za bardzo na północ względem okolic Hrubieszowa.",
+   "pewnosc": "Tylko dane z własnych wiadomości; miejscowość niepodana.",
+   "wiadomosci": 10,
+   "pierwszy": "2026-12-22 18:57",
+   "ostatni": "2027-01-01 16:25",
+   "dni_aktywnosci": [
+    "2026-12-22",
+    "2026-12-24",
+    "2026-12-26",
+    "2027-01-01"
+   ],
+   "rozpoczete_rozmowy_dni": [
+    "2027-01-01"
+   ],
+   "tematy": [
+    "Regiony MeshCore",
+    "Łączność awaryjna i blackout: alarm w Tomaszowie Lubelskim i zdarzenie koło Mircza",
+    "Życie codzienne, praca i kuchnia: nocne czuwanie",
+    "Lokalne węzły i repeatery: słońce, akumulatory i zalany kabel"
+   ]
+  },
+  {
    "nick": "SP04AIO",
    "imie": null,
    "miejscowosc": null,
@@ -6700,31 +6732,6 @@
     "Testy zasięgu: widoczność nowego użytkownika i rady 2-byte",
     "Testy zasięgu",
     "Ustawienia 2-byte / ścieżki: pakiety i potwierdzenia",
-    "Życie codzienne, praca i kuchnia: nocne czuwanie"
-   ]
-  },
-  {
-   "nick": "Jenot 🛖",
-   "imie": null,
-   "miejscowosc": null,
-   "praca": null,
-   "hobby": [],
-   "urzadzenia": [],
-   "repeatery": [],
-   "opis": "Użytkownik kanału; podał link do generatora regionów, wspomniał szybką Wigilię i dyżur od 22:00 oraz że jest za bardzo na północ względem okolic Hrubieszowa.",
-   "pewnosc": "Tylko dane z własnych wiadomości; miejscowość niepodana.",
-   "wiadomosci": 9,
-   "pierwszy": "2026-12-22 18:57",
-   "ostatni": "2026-12-26 21:34",
-   "dni_aktywnosci": [
-    "2026-12-22",
-    "2026-12-24",
-    "2026-12-26"
-   ],
-   "rozpoczete_rozmowy_dni": [],
-   "tematy": [
-    "Regiony MeshCore",
-    "Łączność awaryjna i blackout: alarm w Tomaszowie Lubelskim i zdarzenie koło Mircza",
     "Życie codzienne, praca i kuchnia: nocne czuwanie"
    ]
   },
