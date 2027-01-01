@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 06:57 Europe/Warsaw",
+  "generated": "2027-01-01 07:57 Europe/Warsaw",
   "range": "2026-12-12 – 2027-01-01",
   "profiles": [
     {
@@ -1160,9 +1160,9 @@
       "repeatery": [],
       "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
       "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-      "wiadomosci": 126,
+      "wiadomosci": 127,
       "pierwszy": "2026-12-12 22:40",
-      "ostatni": "2026-12-31 14:29",
+      "ostatni": "2027-01-01 07:35",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1177,7 +1177,8 @@
         "2026-12-27",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-23",
@@ -1429,6 +1430,89 @@
       ]
     },
     {
+      "nick": "Rigrep 🦆",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [
+        "DIY / własnoręczne konstrukcje"
+      ],
+      "urzadzenia": [],
+      "repeatery": [
+        "własny repeater"
+      ],
+      "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby. Ma Observera na JoMesh (30.12.2026).",
+      "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
+      "wiadomosci": 109,
+      "pierwszy": "2026-12-22 13:01",
+      "ostatni": "2027-01-01 03:32",
+      "dni_aktywnosci": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "tematy": [
+        "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct",
+        "Prywatne wiadomości i kontakt: companion, wizytówka i kontakty",
+        "Ustawienia 2-byte / ścieżki",
+        "Testy zasięgu",
+        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony",
+        "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty i nowi użytkownicy",
+        "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych",
+        "Regiony MeshCore: Lubelszczyzna, generator regionów i repeater SOP_DW_RPT",
+        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
+        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
+        "Lokalne węzły i repeatery: moc pod 1 W, Olszynki i łączność z Krakowem",
+        "Ustawienia 2-byte / ścieżki: test i zmiana na 2-byte",
+        "Lokalne węzły i repeatery: kontakt do GDYNIA Witomino RPT",
+        "Ustawienia 2-byte / ścieżki: połączenie z Gdańskiem i rada 2 Byte",
+        "Ustawienia 2-byte / ścieżki: dlaczego domyślnie 1 byte",
+        "Regiony MeshCore: brak regionów na SOP DW RPT",
+        "Życie codzienne, praca i kuchnia: boja nawigacyjna znaleziona w Sopocie",
+        "Społeczność MeshCore: zmieniający się adres",
+        "Lokalne węzły i repeatery: nowy repeater OMNI i room server",
+        "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
+        "Sprzęt i oprogramowanie: własny bin dla użytkowników mesh",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
+        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie",
+        "Room servery i kanały: zaproszenie do RG SOPOT",
+        "Ustawienia 2-byte / ścieżki: podejrzenie pętli i zalecenie zmiany na 2 byte",
+        "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru",
+        "Sprzęt i oprogramowanie: propozycja otwartego standardu czatu MeshCore",
+        "Sprzęt i oprogramowanie: Observer do JoMesh i token do brokera MQTT",
+        "Sprzęt i oprogramowanie: poluzowane złącze IPX i UPS z lodówką",
+        "Pogoda i śnieg: gościnnie w Gdańsku w poszukiwaniu śniegu",
+        "Ustawienia 2-byte / ścieżki: prośba o zmianę hasha na 2 byte",
+        "Społeczność MeshCore: napięta nocna wymiana, antena i życzenia noworoczne",
+        "Ustawienia 2-byte / ścieżki: ponowna prośba o zmianę hasha na 2 byte",
+        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
+        "Lokalne węzły i repeatery: hasło do pokoju Gdacore",
+        "Święta i przygotowania: życzenia noworoczne po północy",
+        "Rozrywka, żarty i linki: kaczki i szampańska zabawa",
+        "Room servery i kanały: hasło loguje tylko w trybie view-only"
+      ]
+    },
+    {
       "nick": "igor-GND🐳",
       "imie": "Igor",
       "miejscowosc": {
@@ -1524,89 +1608,6 @@
         "Testy zasięgu: sygnał do Rzeszowa i scope",
         "Testy zasięgu: wieczorny test, hopy i niedziałający priv",
         "Życie codzienne, praca i kuchnia: wolny tydzień kontra praca w poniedziałek"
-      ]
-    },
-    {
-      "nick": "Rigrep 🦆",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [
-        "DIY / własnoręczne konstrukcje"
-      ],
-      "urzadzenia": [],
-      "repeatery": [
-        "własny repeater"
-      ],
-      "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby. Ma Observera na JoMesh (30.12.2026).",
-      "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-      "wiadomosci": 109,
-      "pierwszy": "2026-12-22 13:01",
-      "ostatni": "2027-01-01 03:32",
-      "dni_aktywnosci": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "tematy": [
-        "Lokalne węzły i repeatery: repeater Hel w sąsiadach, ale bez pakietów direct",
-        "Prywatne wiadomości i kontakt: companion, wizytówka i kontakty",
-        "Ustawienia 2-byte / ścieżki",
-        "Testy zasięgu",
-        "Ustawienia 2-byte / ścieżki: Wio Tracker L2 Pro, 1B zamiast 2B i spór o regiony",
-        "Ustawienia 2-byte / ścieżki: przestawienie na 2 bajty i nowi użytkownicy",
-        "Boty, adverty i moderacja: prośba o advert i testy na kanałach testowych",
-        "Regiony MeshCore: Lubelszczyzna, generator regionów i repeater SOP_DW_RPT",
-        "Sprzęt i oprogramowanie: zasilanie repeatera, panel 3 W i akumulatory",
-        "Zasilanie solarne i akumulatory: DIY repeater, panel z Action i ramki 3D",
-        "Lokalne węzły i repeatery: moc pod 1 W, Olszynki i łączność z Krakowem",
-        "Ustawienia 2-byte / ścieżki: test i zmiana na 2-byte",
-        "Lokalne węzły i repeatery: kontakt do GDYNIA Witomino RPT",
-        "Ustawienia 2-byte / ścieżki: połączenie z Gdańskiem i rada 2 Byte",
-        "Ustawienia 2-byte / ścieżki: dlaczego domyślnie 1 byte",
-        "Regiony MeshCore: brak regionów na SOP DW RPT",
-        "Życie codzienne, praca i kuchnia: boja nawigacyjna znaleziona w Sopocie",
-        "Społeczność MeshCore: zmieniający się adres",
-        "Lokalne węzły i repeatery: nowy repeater OMNI i room server",
-        "Lokalne węzły i repeatery: nowy repeater OMNI i sens room servera",
-        "Sprzęt i oprogramowanie: własny bin dla użytkowników mesh",
-        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
-        "Sprzęt i oprogramowanie: malinka, radio po USB i zasilanie",
-        "Room servery i kanały: zaproszenie do RG SOPOT",
-        "Ustawienia 2-byte / ścieżki: podejrzenie pętli i zalecenie zmiany na 2 byte",
-        "Lokalne węzły i repeatery: podniesiony repeater we Władysławowie i raporty odbioru",
-        "Sprzęt i oprogramowanie: propozycja otwartego standardu czatu MeshCore",
-        "Sprzęt i oprogramowanie: Observer do JoMesh i token do brokera MQTT",
-        "Sprzęt i oprogramowanie: poluzowane złącze IPX i UPS z lodówką",
-        "Pogoda i śnieg: gościnnie w Gdańsku w poszukiwaniu śniegu",
-        "Ustawienia 2-byte / ścieżki: prośba o zmianę hasha na 2 byte",
-        "Społeczność MeshCore: napięta nocna wymiana, antena i życzenia noworoczne",
-        "Ustawienia 2-byte / ścieżki: ponowna prośba o zmianę hasha na 2 byte",
-        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
-        "Lokalne węzły i repeatery: hasło do pokoju Gdacore",
-        "Święta i przygotowania: życzenia noworoczne po północy",
-        "Rozrywka, żarty i linki: kaczki i szampańska zabawa",
-        "Room servery i kanały: hasło loguje tylko w trybie view-only"
       ]
     },
     {
@@ -2402,9 +2403,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
-      "wiadomosci": 61,
+      "wiadomosci": 62,
       "pierwszy": "2026-12-12 08:08",
-      "ostatni": "2026-12-31 07:58",
+      "ostatni": "2027-01-01 07:33",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -2424,7 +2425,8 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
@@ -4763,48 +4765,6 @@
       ]
     },
     {
-      "nick": "EPOK🇵🇱",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
-      "pewnosc": "brak danych",
-      "wiadomosci": 18,
-      "pierwszy": "2026-12-12 13:49",
-      "ostatni": "2026-12-23 16:25",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-20",
-        "2026-12-23"
-      ],
-      "tematy": [
-        "Pogoda i śnieg: 7°C, Kartuzy i słońce",
-        "Pogoda i śnieg: deszcz, breja i ocieplenie",
-        "Pogoda i śnieg",
-        "Rozrywka, żarty i linki",
-        "Życie codzienne, praca i kuchnia",
-        "Pogoda i śnieg: ciepły i wietrzny niedzielny poranek, mgła w GDA i u EPOK🇵🇱 oraz słońce u Jenot",
-        "Sprzęt i oprogramowanie: YouTube Premium po taniości",
-        "Boty, adverty i moderacja: spór o lokalizację GPS i przeprosiny"
-      ]
-    },
-    {
       "nick": "AM",
       "imie": null,
       "miejscowosc": null,
@@ -4849,6 +4809,86 @@
         "Życie codzienne, praca i kuchnia: bazarek kupię/sprzedam",
         "Pogoda i śnieg: śnieg w płynie i Elbląg",
         "Święta i przygotowania: życzenia noworoczne po północy"
+      ]
+    },
+    {
+      "nick": "EPOK🇵🇱",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
+      "pewnosc": "brak danych",
+      "wiadomosci": 18,
+      "pierwszy": "2026-12-12 13:49",
+      "ostatni": "2026-12-23 16:25",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-20",
+        "2026-12-23"
+      ],
+      "tematy": [
+        "Pogoda i śnieg: 7°C, Kartuzy i słońce",
+        "Pogoda i śnieg: deszcz, breja i ocieplenie",
+        "Pogoda i śnieg",
+        "Rozrywka, żarty i linki",
+        "Życie codzienne, praca i kuchnia",
+        "Pogoda i śnieg: ciepły i wietrzny niedzielny poranek, mgła w GDA i u EPOK🇵🇱 oraz słońce u Jenot",
+        "Sprzęt i oprogramowanie: YouTube Premium po taniości",
+        "Boty, adverty i moderacja: spór o lokalizację GPS i przeprosiny"
+      ]
+    },
+    {
+      "nick": "Koszmar-ny-GWE",
+      "imie": null,
+      "miejscowosc": {
+        "wartosc": "Wejherowo",
+        "zrodlo": "wg nicku"
+      },
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
+      "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
+      "wiadomosci": 18,
+      "pierwszy": "2026-12-15 22:45",
+      "ostatni": "2027-01-01 06:00",
+      "dni_aktywnosci": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-23",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "tematy": [
+        "Testy zasięgu",
+        "Łączność awaryjna i blackout",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
       ]
     },
     {
@@ -4929,44 +4969,6 @@
         "Testy zasięgu: odbiór ROB SP2RZ",
         "Testy zasięgu: łączność w dzikości",
         "Testy zasięgu: popołudniowy test i potwierdzenia odbioru"
-      ]
-    },
-    {
-      "nick": "Koszmar-ny-GWE",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Wejherowo",
-        "zrodlo": "wg nicku"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
-      "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
-      "wiadomosci": 18,
-      "pierwszy": "2026-12-15 22:45",
-      "ostatni": "2027-01-01 06:00",
-      "dni_aktywnosci": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-18",
-        "2026-12-23",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "tematy": [
-        "Testy zasięgu",
-        "Łączność awaryjna i blackout",
-        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert"
       ]
     },
     {
@@ -6475,6 +6477,35 @@
       "rozpoczete_rozmowy_dni": []
     },
     {
+      "nick": "Pavelczi 🧯V4",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Pytał o plany sylwestrowe, wspomniał o darmowej imprezie w Stężycy i dopytywał, czy w okolicy są jakieś repeatery.",
+      "pewnosc": "Wzmianka o imprezie w Stężycy nie jest deklaracją zamieszkania.",
+      "wiadomosci": 10,
+      "pierwszy": "2026-12-31 18:06",
+      "ostatni": "2027-01-01 01:19",
+      "dni_aktywnosci": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "tematy": [
+        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
+        "Lokalne węzły i repeatery: czy są tu jakieś repeatery",
+        "Święta i przygotowania: życzenia noworoczne po północy",
+        "Rozrywka, żarty i linki: fajerwerki zamiast pokazu laserów",
+        "Życie codzienne, praca i kuchnia: popalone płytki w drukarce"
+      ]
+    },
+    {
       "nick": "SP04AIO",
       "imie": null,
       "miejscowosc": null,
@@ -6690,35 +6721,6 @@
         "Lokalne węzły i repeatery: Sierakowice i Kraków",
         "Anteny",
         "Święta i przygotowania: przedświąteczne szaleństwo"
-      ]
-    },
-    {
-      "nick": "Pavelczi 🧯V4",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby. Pytał o plany sylwestrowe, wspomniał o darmowej imprezie w Stężycy i dopytywał, czy w okolicy są jakieś repeatery.",
-      "pewnosc": "Wzmianka o imprezie w Stężycy nie jest deklaracją zamieszkania.",
-      "wiadomosci": 10,
-      "pierwszy": "2026-12-31 18:06",
-      "ostatni": "2027-01-01 01:19",
-      "dni_aktywnosci": [
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-31",
-        "2027-01-01"
-      ],
-      "tematy": [
-        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
-        "Lokalne węzły i repeatery: czy są tu jakieś repeatery",
-        "Święta i przygotowania: życzenia noworoczne po północy",
-        "Rozrywka, żarty i linki: fajerwerki zamiast pokazu laserów",
-        "Życie codzienne, praca i kuchnia: popalone płytki w drukarce"
       ]
     },
     {
