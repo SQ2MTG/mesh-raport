@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 01:56 Europe/Warsaw",
+ "generated": "2027-01-01 02:57 Europe/Warsaw",
  "range": "2026-12-12 – 2027-01-01",
  "profiles": [
   {
@@ -962,9 +962,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
    "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 128,
+   "wiadomosci": 131,
    "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2026-12-31 08:53",
+   "ostatni": "2027-01-01 02:54",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -985,7 +985,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-15",
@@ -1037,7 +1038,9 @@
     "Ustawienia 2-byte / ścieżki: instrukcja dla nowego użytkownika",
     "Ustawienia 2-byte / ścieżki: wdrożenie nowego użytkownika",
     "Życie codzienne, praca i kuchnia: przygotowania do Sylwestra i nocny wyjazd",
-    "Życie codzienne, praca i kuchnia: poranny posiłek, suchy chleb dla konia i środa"
+    "Życie codzienne, praca i kuchnia: poranny posiłek, suchy chleb dla konia i środa",
+    "Święta i przygotowania: życzenia noworoczne po północy",
+    "Rozrywka, żarty i linki: kaczki i szampańska zabawa"
    ]
   },
   {
@@ -1537,9 +1540,9 @@
    ],
    "opis": "Posiada własny repeater, który widzi repeater Hel w sąsiadach z bardzo dobrym sygnałem, choć pakiety nie idą przez niego bezpośrednio; 22 grudnia pytał o przyczynę i wspomniał o flashowaniu dzień wcześniej. Brak pewnych danych o miejscowości, pracy i hobby. Ma Observera na JoMesh (30.12.2026).",
    "pewnosc": "Własny repeater z własnych wiadomości; brak deklaracji miejscowości.",
-   "wiadomosci": 106,
+   "wiadomosci": 108,
    "pierwszy": "2026-12-22 13:01",
-   "ostatni": "2027-01-01 00:50",
+   "ostatni": "2027-01-01 02:15",
    "dni_aktywnosci": [
     "2026-12-22",
     "2026-12-23",
@@ -1600,7 +1603,8 @@
     "Ustawienia 2-byte / ścieżki: ponowna prośba o zmianę hasha na 2 byte",
     "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
     "Lokalne węzły i repeatery: hasło do pokoju Gdacore",
-    "Święta i przygotowania: życzenia noworoczne po północy"
+    "Święta i przygotowania: życzenia noworoczne po północy",
+    "Rozrywka, żarty i linki: kaczki i szampańska zabawa"
    ]
   },
   {
@@ -1613,12 +1617,14 @@
     "Seeed Studio XIAO nRF52 WIO",
     "Antena QOLTEC LoRa 57024"
    ],
-   "repeatery": [],
+   "repeatery": [
+    "własny repeater"
+   ],
    "opis": "Uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
    "pewnosc": "Brak pewnych danych w własnych wiadomościach.",
-   "wiadomosci": 100,
+   "wiadomosci": 102,
    "pierwszy": "2026-12-15 11:30",
-   "ostatni": "2026-12-31 11:24",
+   "ostatni": "2027-01-01 02:50",
    "dni_aktywnosci": [
     "2026-12-15",
     "2026-12-16",
@@ -1635,7 +1641,8 @@
     "2026-12-27",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-17",
@@ -1691,7 +1698,9 @@
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń i popołudniowe testy",
     "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i wieczorny test",
     "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony i mapa repeaterów",
-    "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test"
+    "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test",
+    "Święta i przygotowania: życzenia noworoczne po północy",
+    "Lokalne węzły i repeatery: repeater padł z braku słońca"
    ]
   },
   {
@@ -1782,9 +1791,9 @@
    "repeatery": [],
    "opis": "Witek z powiatu grudziądzkiego (CGR w nicku).",
    "pewnosc": "Imię i miejscowość z nicku.",
-   "wiadomosci": 85,
+   "wiadomosci": 86,
    "pierwszy": "2026-12-12 14:25",
-   "ostatni": "2026-12-31 22:43",
+   "ostatni": "2027-01-01 02:38",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-14",
@@ -1802,7 +1811,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "rozpoczete_rozmowy_dni": [
     "2026-12-22",
@@ -1836,7 +1846,8 @@
     "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach i byle do sylwestra",
     "Życie codzienne, praca i kuchnia: wieczorna cisza, galerie, powrót z pracy, odpoczynek po świętach, byle do sylwestra i praca jutro do 21",
     "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test",
-    "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra"
+    "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
+    "Święta i przygotowania: życzenia noworoczne po północy"
    ]
   },
   {
