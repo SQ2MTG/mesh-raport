@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 19:00 Europe/Warsaw",
+  "generated": "2027-01-01 20:00 Europe/Warsaw",
   "range": "2026-12-12 – 2027-01-01",
   "profiles": [
     {
@@ -970,9 +970,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
       "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-      "wiadomosci": 138,
+      "wiadomosci": 140,
       "pierwszy": "2026-12-12 01:47",
-      "ostatni": "2027-01-01 17:34",
+      "ostatni": "2027-01-01 19:14",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1050,7 +1050,8 @@
         "Święta i przygotowania: życzenia noworoczne po północy",
         "Rozrywka, żarty i linki: kaczki i szampańska zabawa",
         "Pomoc i poradniki dla użytkowników: powiadomienia i ustawienia sieciowe",
-        "Życie codzienne, praca i kuchnia: asterka w dieslu do kupienia"
+        "Życie codzienne, praca i kuchnia: asterka w dieslu do kupienia",
+        "Boty, adverty i moderacja: przypomnienie o interwale Flood Advert"
       ]
     },
     {
@@ -2964,9 +2965,9 @@
       "repeatery": [],
       "opis": "brak danych",
       "pewnosc": "brak danych",
-      "wiadomosci": 43,
+      "wiadomosci": 45,
       "pierwszy": "2026-12-20 15:09",
-      "ostatni": "2027-01-01 15:48",
+      "ostatni": "2027-01-01 19:15",
       "dni_aktywnosci": [
         "2026-12-20",
         "2026-12-23",
@@ -2998,7 +2999,8 @@
         "Życie codzienne, praca i kuchnia: popalone płytki w drukarce",
         "Społeczność MeshCore: ile osób będzie za rok",
         "Lokalne węzły i repeatery: słońce, akumulatory i zalany kabel",
-        "Pomoc i poradniki dla użytkowników: powiadomienia i ustawienia sieciowe"
+        "Pomoc i poradniki dla użytkowników: powiadomienia i ustawienia sieciowe",
+        "Boty, adverty i moderacja: przypomnienie o interwale Flood Advert"
       ]
     },
     {
