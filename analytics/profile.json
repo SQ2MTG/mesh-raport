@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 03:57 Europe/Warsaw",
+  "generated": "2027-01-01 06:57 Europe/Warsaw",
   "range": "2026-12-12 – 2027-01-01",
   "profiles": [
     {
@@ -4944,9 +4944,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
       "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
-      "wiadomosci": 17,
+      "wiadomosci": 18,
       "pierwszy": "2026-12-15 22:45",
-      "ostatni": "2026-12-31 18:00",
+      "ostatni": "2027-01-01 06:00",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -4954,12 +4954,14 @@
         "2026-12-23",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "tematy": [
         "Testy zasięgu",
