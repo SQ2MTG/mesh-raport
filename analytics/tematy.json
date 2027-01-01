@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 09:57 Europe/Warsaw",
+  "generated": "2027-01-01 10:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -912,44 +912,6 @@
       "last": "2026-12-22"
     },
     {
-      "name": "Zasilanie solarne i akumulatory",
-      "slug": "zasilanie-solarne-i-akumulatory",
-      "occurrences": [
-        {
-          "date": "2026-12-13",
-          "count": 1
-        },
-        {
-          "date": "2026-12-14",
-          "count": 1
-        },
-        {
-          "date": "2026-12-15",
-          "count": 1
-        },
-        {
-          "date": "2026-12-16",
-          "count": 1
-        },
-        {
-          "date": "2026-12-17",
-          "count": 3
-        },
-        {
-          "date": "2026-12-26",
-          "count": 2
-        },
-        {
-          "date": "2026-12-27",
-          "count": 1
-        }
-      ],
-      "total": 10,
-      "days": 7,
-      "first": "2026-12-13",
-      "last": "2026-12-27"
-    },
-    {
       "name": "Łączność awaryjna i blackout",
       "slug": "lacznosc-awaryjna-i-blackout",
       "occurrences": [
@@ -988,42 +950,42 @@
       "last": "2026-12-31"
     },
     {
-      "name": "Propagacja i anomalie sieci",
-      "slug": "propagacja-i-anomalie-sieci",
+      "name": "Zasilanie solarne i akumulatory",
+      "slug": "zasilanie-solarne-i-akumulatory",
       "occurrences": [
         {
           "date": "2026-12-13",
           "count": 1
         },
         {
-          "date": "2026-12-19",
+          "date": "2026-12-14",
           "count": 1
         },
         {
-          "date": "2026-12-20",
+          "date": "2026-12-15",
           "count": 1
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-16",
+          "count": 1
+        },
+        {
+          "date": "2026-12-17",
           "count": 3
         },
         {
-          "date": "2026-12-24",
-          "count": 1
-        },
-        {
           "date": "2026-12-26",
-          "count": 1
+          "count": 2
         },
         {
-          "date": "2026-12-28",
+          "date": "2026-12-27",
           "count": 1
         }
       ],
-      "total": 9,
+      "total": 10,
       "days": 7,
       "first": "2026-12-13",
-      "last": "2026-12-28"
+      "last": "2026-12-27"
     },
     {
       "name": "Pomoc i poradniki dla użytkowników",
@@ -1052,12 +1014,16 @@
         {
           "date": "2026-12-29",
           "count": 1
+        },
+        {
+          "date": "2027-01-01",
+          "count": 1
         }
       ],
-      "total": 9,
-      "days": 6,
+      "total": 10,
+      "days": 7,
       "first": "2026-12-14",
-      "last": "2026-12-29"
+      "last": "2027-01-01"
     },
     {
       "name": "Room servery i kanały",
@@ -1138,6 +1104,44 @@
       "days": 5,
       "first": "2026-12-27",
       "last": "2027-01-01"
+    },
+    {
+      "name": "Propagacja i anomalie sieci",
+      "slug": "propagacja-i-anomalie-sieci",
+      "occurrences": [
+        {
+          "date": "2026-12-13",
+          "count": 1
+        },
+        {
+          "date": "2026-12-19",
+          "count": 1
+        },
+        {
+          "date": "2026-12-20",
+          "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 3
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1
+        },
+        {
+          "date": "2026-12-28",
+          "count": 1
+        }
+      ],
+      "total": 9,
+      "days": 7,
+      "first": "2026-12-13",
+      "last": "2026-12-28"
     },
     {
       "name": "Prywatne wiadomości i kontakt",
