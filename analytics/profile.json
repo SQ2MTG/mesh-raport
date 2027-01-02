@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 12:57 Europe/Warsaw",
+ "generated": "2027-01-02 13:57 Europe/Warsaw",
  "range": "2026-12-12 – 2027-01-02",
  "profiles": [
   {
@@ -790,9 +790,9 @@
    "repeatery": [],
    "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
    "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-   "wiadomosci": 153,
+   "wiadomosci": 155,
    "pierwszy": "2026-12-12 01:47",
-   "ostatni": "2027-01-02 12:18",
+   "ostatni": "2027-01-02 13:44",
    "dni_aktywnosci": [
     "2026-12-12",
     "2026-12-13",
@@ -876,7 +876,8 @@
     "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel i zardzewiałe śrubki ThinkNode M6",
     "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel, zardzewiałe śrubki ThinkNode M6 i zasilanie solarne",
     "Testy zasięgu: testy nocny i poranne oraz sprawdzenie słyszalności przed południem",
-    "Regiony MeshCore i połączenie z repeaterami: słaby sygnał i poprawa po przestawieniu urządzenia"
+    "Regiony MeshCore i połączenie z repeaterami: słaby sygnał i poprawa po przestawieniu urządzenia",
+    "Anteny: miniaturowe anteny kierunkowe do companiona"
    ]
   },
   {
