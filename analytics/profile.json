@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 01:00 Europe/Warsaw",
+  "generated": "2027-01-02 02:00 Europe/Warsaw",
   "range": "2026-12-12 – 2027-01-02",
   "profiles": [
     {
@@ -785,9 +785,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Grudziądza (prefiks CG w nicku), aktywny w dyskusjach o regionach MeshCore.",
       "pewnosc": "Miejscowość tylko z prefiksu CG w nicku.",
-      "wiadomosci": 148,
+      "wiadomosci": 149,
       "pierwszy": "2026-12-12 01:47",
-      "ostatni": "2027-01-01 22:40",
+      "ostatni": "2027-01-02 01:20",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -809,7 +809,8 @@
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
@@ -4292,6 +4293,38 @@
       ]
     },
     {
+      "nick": "GDN-CMP-33-Wildhog",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału; 30.12.2026 porównał klimat kanału do IRC sprzed 26 lat i zauważył brak kanałów tematycznych. Brak pewnych danych o miejscowości, pracy i urządzeniach.",
+      "pewnosc": "Brak pewnych danych z własnych wiadomości.",
+      "tematy": [
+        "Społeczność MeshCore: klimat IRC sprzed 26 lat i brak kanałów tematycznych",
+        "Społeczność MeshCore: klimat IRC sprzed 26 lat, kanały tematyczne i #survival",
+        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
+        "Pogoda i śnieg: słońce na pomyślność i ciekawy rok",
+        "Pomoc i poradniki dla użytkowników: powiadomienia i ustawienia sieciowe",
+        "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel i zardzewiałe śrubki ThinkNode M6",
+        "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel, zardzewiałe śrubki ThinkNode M6 i zasilanie solarne"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-30"
+      ],
+      "wiadomosci": 22,
+      "pierwszy": "2026-12-29 20:10",
+      "ostatni": "2027-01-01 23:19",
+      "dni_aktywnosci": [
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ]
+    },
+    {
       "nick": "Marcho",
       "imie": null,
       "miejscowosc": null,
@@ -4413,35 +4446,44 @@
       ]
     },
     {
-      "nick": "GDN-CMP-33-Wildhog",
+      "nick": "Koszmar-ny-GWE",
       "imie": null,
-      "miejscowosc": null,
+      "miejscowosc": {
+        "wartosc": "Wejherowo",
+        "zrodlo": "wg nicku"
+      },
       "praca": null,
       "hobby": [],
       "urzadzenia": [],
       "repeatery": [],
-      "opis": "Uczestnik kanału; 30.12.2026 porównał klimat kanału do IRC sprzed 26 lat i zauważył brak kanałów tematycznych. Brak pewnych danych o miejscowości, pracy i urządzeniach.",
-      "pewnosc": "Brak pewnych danych z własnych wiadomości.",
-      "tematy": [
-        "Społeczność MeshCore: klimat IRC sprzed 26 lat i brak kanałów tematycznych",
-        "Społeczność MeshCore: klimat IRC sprzed 26 lat, kanały tematyczne i #survival",
-        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
-        "Pogoda i śnieg: słońce na pomyślność i ciekawy rok",
-        "Pomoc i poradniki dla użytkowników: powiadomienia i ustawienia sieciowe",
-        "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel i zardzewiałe śrubki ThinkNode M6",
-        "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel, zardzewiałe śrubki ThinkNode M6 i zasilanie solarne"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-30"
-      ],
-      "wiadomosci": 22,
-      "pierwszy": "2026-12-29 20:10",
-      "ostatni": "2027-01-01 23:19",
+      "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
+      "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
+      "wiadomosci": 21,
+      "pierwszy": "2026-12-15 22:45",
+      "ostatni": "2027-01-02 00:00",
       "dni_aktywnosci": [
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-18",
+        "2026-12-23",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "tematy": [
+        "Testy zasięgu",
+        "Łączność awaryjna i blackout",
+        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
+        "Boty, adverty i moderacja"
       ]
     },
     {
@@ -4583,47 +4625,6 @@
         "Poranek i testy zasięgu",
         "Święta i przygotowania: życzenia i bombki",
         "Życie codzienne, praca i kuchnia: nocne czuwanie"
-      ]
-    },
-    {
-      "nick": "Koszmar-ny-GWE",
-      "imie": null,
-      "miejscowosc": {
-        "wartosc": "Wejherowo",
-        "zrodlo": "wg nicku"
-      },
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
-      "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
-      "wiadomosci": 21,
-      "pierwszy": "2026-12-15 22:45",
-      "ostatni": "2027-01-02 00:00",
-      "dni_aktywnosci": [
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-18",
-        "2026-12-23",
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-29",
-        "2026-12-30",
-        "2026-12-31",
-        "2027-01-01",
-        "2027-01-02"
-      ],
-      "tematy": [
-        "Testy zasięgu",
-        "Łączność awaryjna i blackout",
-        "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
-        "Boty, adverty i moderacja"
       ]
     },
     {
@@ -5774,6 +5775,37 @@
       ]
     },
     {
+      "nick": "itek_gda",
+      "imie": null,
+      "miejscowosc": "Gdańsk (wg nicku)",
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "brak danych",
+      "pewnosc": "Miejscowość wyłącznie wg nicku (GDA = Gdańsk); brak deklaracji w wiadomościach.",
+      "wiadomosci": 13,
+      "pierwszy": "2026-12-12 12:09",
+      "ostatni": "2027-01-02 00:44",
+      "dni_aktywnosci": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-19",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "rozpoczete_rozmowy_dni": [],
+      "tematy": [
+        "Święta i przygotowania: życzenia i bombki",
+        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra"
+      ]
+    },
+    {
       "nick": "Torun_Fuse",
       "imie": null,
       "miejscowosc": {
@@ -5979,37 +6011,6 @@
         "Testy zasięgu",
         "Boty, adverty i moderacja: bot przypominający o interwale Flood Advert",
         "Testy zasięgu: sygnał w 11 hopach do Lublina i odbiór u RJS-KUN"
-      ]
-    },
-    {
-      "nick": "itek_gda",
-      "imie": null,
-      "miejscowosc": "Gdańsk (wg nicku)",
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "brak danych",
-      "pewnosc": "Miejscowość wyłącznie wg nicku (GDA = Gdańsk); brak deklaracji w wiadomościach.",
-      "wiadomosci": 13,
-      "pierwszy": "2026-12-12 12:09",
-      "ostatni": "2027-01-02 00:44",
-      "dni_aktywnosci": [
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-19",
-        "2026-12-24",
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-28",
-        "2026-12-31",
-        "2027-01-02"
-      ],
-      "rozpoczete_rozmowy_dni": [],
-      "tematy": [
-        "Święta i przygotowania: życzenia i bombki",
-        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra"
       ]
     },
     {
@@ -7670,6 +7671,31 @@
       ]
     },
     {
+      "nick": "SQ5FR",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Uczestnik kanału Public; brak pewnych danych z własnych wiadomości.",
+      "pewnosc": "brak danych",
+      "wiadomosci": 7,
+      "pierwszy": "2026-12-31 00:41",
+      "ostatni": "2027-01-02 00:30",
+      "dni_aktywnosci": [
+        "2026-12-31",
+        "2027-01-02"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2026-12-31"
+      ],
+      "tematy": [
+        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
+        "Testy zasięgu: nocne sprawdzanie obecności"
+      ]
+    },
+    {
       "nick": "ELB_TM3RTR66",
       "imie": null,
       "miejscowosc": {
@@ -8229,31 +8255,6 @@
       "tematy": [
         "Testy zasięgu",
         "Testy zasięgu i ustawienie 2-byte: wieczorne wyjaśnienia"
-      ]
-    },
-    {
-      "nick": "SQ5FR",
-      "imie": null,
-      "miejscowosc": null,
-      "praca": null,
-      "hobby": [],
-      "urzadzenia": [],
-      "repeatery": [],
-      "opis": "Uczestnik kanału Public; brak pewnych danych z własnych wiadomości.",
-      "pewnosc": "brak danych",
-      "wiadomosci": 7,
-      "pierwszy": "2026-12-31 00:41",
-      "ostatni": "2027-01-02 00:30",
-      "dni_aktywnosci": [
-        "2026-12-31",
-        "2027-01-02"
-      ],
-      "rozpoczete_rozmowy_dni": [
-        "2026-12-31"
-      ],
-      "tematy": [
-        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
-        "Testy zasięgu: nocne sprawdzanie obecności"
       ]
     },
     {
@@ -9115,6 +9116,30 @@
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
         "Święta i przygotowania: życzenia noworoczne po północy"
+      ]
+    },
+    {
+      "nick": "Sławek",
+      "imie": null,
+      "miejscowosc": null,
+      "praca": null,
+      "hobby": [],
+      "urzadzenia": [],
+      "repeatery": [],
+      "opis": "Na kanale odzywał się dotąd głównie z noworocznymi pozdrowieniami i krótkimi reakcjami.",
+      "pewnosc": "Brak pewnych danych z własnych wiadomości poza krótkimi pozdrowieniami.",
+      "wiadomosci": 5,
+      "pierwszy": "2027-01-01 11:57",
+      "ostatni": "2027-01-02 01:30",
+      "dni_aktywnosci": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "rozpoczete_rozmowy_dni": [
+        "2027-01-01"
+      ],
+      "tematy": [
+        "Święta i przygotowania"
       ]
     },
     {
