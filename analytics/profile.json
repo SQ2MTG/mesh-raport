@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 06:57 Europe/Warsaw",
+  "generated": "2027-01-02 07:57 Europe/Warsaw",
   "range": "2026-12-12 – 2027-01-02",
   "profiles": [
     {
@@ -1250,9 +1250,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
       "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-      "wiadomosci": 126,
+      "wiadomosci": 128,
       "pierwszy": "2026-12-13 07:30",
-      "ostatni": "2027-01-02 06:41",
+      "ostatni": "2027-01-02 07:30",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -1314,7 +1314,8 @@
         "Testy zasięgu: poranne sprawdzenie słyszalności",
         "Testy zasięgu: test i odesłanie na #test",
         "Społeczność MeshCore: pozdrowienia ze Słowacji i łączność bezpośrednia",
-        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i testy po dwudziestej pierwszej"
+        "Testy zasięgu: nocny raport z Łaszczowa, poranna widoczność do Tomaszowa Lubelskiego, testy przed jedenastą, raporty z krakowskich Błoń, popołudniowe testy, test z Widlina, pierwsze uruchomienie sprzętu i testy po dwudziestej pierwszej",
+        "Testy zasięgu: testy nocny i poranne oraz odesłanie na kanały testowe"
       ]
     },
     {
@@ -2248,9 +2249,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Gdańska (GDN w nicku).",
       "pewnosc": "Miejscowość tylko z nicku.",
-      "wiadomosci": 69,
+      "wiadomosci": 70,
       "pierwszy": "2026-12-12 05:12",
-      "ostatni": "2026-12-31 17:19",
+      "ostatni": "2027-01-02 07:53",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -2267,7 +2268,8 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13",
@@ -2437,9 +2439,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Raportuje odbiór z Gdyni i Tuchomia, bez deklaracji zamieszkania.",
-      "wiadomosci": 62,
+      "wiadomosci": 65,
       "pierwszy": "2026-12-12 08:08",
-      "ostatni": "2027-01-01 07:33",
+      "ostatni": "2027-01-02 07:54",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -2460,7 +2462,8 @@
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
@@ -2745,9 +2748,9 @@
       "repeatery": [],
       "opis": "brak danych",
       "pewnosc": "brak danych",
-      "wiadomosci": 53,
+      "wiadomosci": 54,
       "pierwszy": "2026-12-20 15:09",
-      "ostatni": "2027-01-01 22:28",
+      "ostatni": "2027-01-02 07:52",
       "dni_aktywnosci": [
         "2026-12-20",
         "2026-12-23",
@@ -2758,7 +2761,8 @@
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-25",
@@ -3253,9 +3257,9 @@
       ],
       "opis": "Michael z Mielca, używa ThinkNode M1; ma własny repeater z płytki pod zasilaczem z anteną ok. 12 cm zmierzoną pod SWR i planuje solarny repeater łączący Mielec z Sandomierzem.",
       "pewnosc": "Imię z nicku; Mielec z własnych powitań i raportów.",
-      "wiadomosci": 41,
+      "wiadomosci": 43,
       "pierwszy": "2026-12-12 09:29",
-      "ostatni": "2026-12-28 12:57",
+      "ostatni": "2027-01-02 07:44",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-14",
@@ -3270,13 +3274,15 @@
         "2026-12-24",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-14",
         "2026-12-15",
         "2026-12-19",
-        "2026-12-27"
+        "2026-12-27",
+        "2027-01-02"
       ],
       "tematy": [
         "Anteny: moc companiona",
@@ -3297,7 +3303,8 @@
         "Lot do Tromsø",
         "Testy zasięgu",
         "Łączność awaryjna i blackout: zbieranie pomysłu w #emergency",
-        "Życie codzienne, praca i kuchnia: poświąteczny poniedziałkowy poranek"
+        "Życie codzienne, praca i kuchnia: poświąteczny poniedziałkowy poranek",
+        "Krótkie wiadomości bez kontekstu"
       ]
     },
     {
@@ -4265,9 +4272,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Chełma; łapie tam repeatery z Rejowca i rozważał z Milesem ✨ węzeł u jego brata w Okszowie.",
       "pewnosc": "Miejscowość z własnych wiadomości (łapie w Chełmie repeatery z Rejowca).",
-      "wiadomosci": 23,
+      "wiadomosci": 24,
       "pierwszy": "2026-12-28 19:21",
-      "ostatni": "2027-01-02 06:42",
+      "ostatni": "2027-01-02 07:14",
       "dni_aktywnosci": [
         "2026-12-28",
         "2026-12-29",
@@ -4293,7 +4300,8 @@
         "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony i mapa repeaterów",
         "Regiony MeshCore: czy kanał dolatuje tylko do Lubelskiego, rejony, mapa repeaterów, łańcuch repeaterów i kanał #test",
         "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
-        "Święta i przygotowania: życzenia noworoczne po północy"
+        "Święta i przygotowania: życzenia noworoczne po północy",
+        "Testy zasięgu: testy nocny i poranne oraz odesłanie na kanały testowe"
       ]
     },
     {
