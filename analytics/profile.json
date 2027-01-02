@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 08:57 Europe/Warsaw",
+  "generated": "2027-01-02 09:57 Europe/Warsaw",
   "range": "2026-12-12 – 2027-01-02",
   "profiles": [
     {
@@ -21,9 +21,9 @@
       ],
       "opis": "Operator repeatera RED-01 SOLAR-YAGI, bardzo aktywny w dyskusjach o sieci i regionach; gotuje w domu (mielone, krupnik). Woli ognisko od grilla i chciałby mieć pszczoły. Ma IC735 do doprowadzenia do porządku (końcówka chrypi powyżej 50 W na SSB).",
       "pewnosc": "Miejscowość niepewna: pisze z Gdańska-Żabianki i wspomina Redę, brak deklaracji zamieszkania.",
-      "wiadomosci": 530,
+      "wiadomosci": 531,
       "pierwszy": "2026-12-12 08:24",
-      "ostatni": "2026-12-31 18:20",
+      "ostatni": "2027-01-02 09:55",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -44,7 +44,8 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -63,7 +64,8 @@
         "2026-12-27",
         "2026-12-28",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-02"
       ],
       "tematy": [
         "Anteny",
@@ -174,7 +176,8 @@
         "Życie codzienne, praca i kuchnia: powrót z pracy i kilka companionów",
         "Testy zasięgu: popołudniowy test i potwierdzenia odbioru",
         "Lokalne węzły i repeatery: hasło do pokoju Gdacore",
-        "Życie codzienne, praca i kuchnia: śniadanie i poranne pobudki"
+        "Życie codzienne, praca i kuchnia: śniadanie i poranne pobudki",
+        "Sprzęt i oprogramowanie: powrót po awariach sprzętu"
       ]
     },
     {
@@ -3617,9 +3620,9 @@
       "repeatery": [],
       "opis": "Wielokrotnie raportował Kościerzynę jako swoją lokalizację odbioru (6 hopów).",
       "pewnosc": "Powtarzalne zgłoszenia Kościerzyny 14–16.12; brak wprost „mieszkam”.",
-      "wiadomosci": 35,
+      "wiadomosci": 36,
       "pierwszy": "2026-12-14 16:43",
-      "ostatni": "2027-01-02 08:55",
+      "ostatni": "2027-01-02 09:00",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
