@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 11:57 Europe/Warsaw",
+ "generated": "2027-01-02 12:57 Europe/Warsaw",
  "topics": [
   {
    "name": "Testy zasięgu",
@@ -338,12 +338,16 @@
     {
      "date": "2027-01-01",
      "count": 1
+    },
+    {
+     "date": "2027-01-02",
+     "count": 1
     }
    ],
-   "total": 69,
-   "days": 20,
+   "total": 70,
+   "days": 21,
    "first": "2026-12-12",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   {
    "name": "Ustawienia 2-byte / ścieżki",
@@ -806,12 +810,16 @@
     {
      "date": "2026-12-30",
      "count": 2
+    },
+    {
+     "date": "2027-01-02",
+     "count": 1
     }
    ],
-   "total": 17,
-   "days": 12,
+   "total": 18,
+   "days": 13,
    "first": "2026-12-12",
-   "last": "2026-12-30"
+   "last": "2027-01-02"
   },
   {
    "name": "Raport mesh-raport i publikacja rozmów",
@@ -898,12 +906,16 @@
     {
      "date": "2027-01-01",
      "count": 1
+    },
+    {
+     "date": "2027-01-02",
+     "count": 1
     }
    ],
-   "total": 15,
-   "days": 11,
+   "total": 16,
+   "days": 12,
    "first": "2026-12-12",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   {
    "name": "Zasilanie solarne i akumulatory",
