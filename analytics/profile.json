@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 07:57 Europe/Warsaw",
+  "generated": "2027-01-02 08:57 Europe/Warsaw",
   "range": "2026-12-12 – 2027-01-02",
   "profiles": [
     {
@@ -1181,9 +1181,9 @@
       "repeatery": [],
       "opis": "Maniek z Ostródy, regularnie raportuje zasięg z Ostródy.",
       "pewnosc": "Imię i miejscowość z nicku; Ostróda też w własnych powitaniach.",
-      "wiadomosci": 128,
+      "wiadomosci": 129,
       "pierwszy": "2026-12-12 22:40",
-      "ostatni": "2027-01-01 11:06",
+      "ostatni": "2027-01-02 08:50",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1199,7 +1199,8 @@
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-23",
@@ -1234,7 +1235,8 @@
         "Społeczność MeshCore: napięta nocna wymiana, antena i życzenia noworoczne",
         "Testy zasięgu: nocne sprawdzanie obecności",
         "Święta i przygotowania: ostatni dzień roku, urlop i wyjazd",
-        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra"
+        "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
+        "Loty i łączność z samolotu: lot nad Polską z powrotem do Finlandii"
       ]
     },
     {
@@ -1250,9 +1252,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Rzeszowa (RZE w nicku); w badanym okresie pisał m.in. z Mielca i Stalowej Woli.",
       "pewnosc": "Miejscowość z nicku; Mielec/Stalowa to miejsca chwilowego pobytu.",
-      "wiadomosci": 128,
+      "wiadomosci": 129,
       "pierwszy": "2026-12-13 07:30",
-      "ostatni": "2027-01-02 07:30",
+      "ostatni": "2027-01-02 08:03",
       "dni_aktywnosci": [
         "2026-12-13",
         "2026-12-14",
@@ -1331,9 +1333,9 @@
       "repeatery": [],
       "opis": "Uczestnik z okolic Gorlic, lubi gotować (bigos, krokiety z barszczem).",
       "pewnosc": "Gorlice w własnych raportach zasięgu; prefiks KGR w nicku to powiat gorlicki.",
-      "wiadomosci": 123,
+      "wiadomosci": 124,
       "pierwszy": "2026-12-12 06:12",
-      "ostatni": "2026-12-29 06:50",
+      "ostatni": "2027-01-02 08:48",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1345,7 +1347,8 @@
         "2026-12-24",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-12",
@@ -1355,7 +1358,8 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-27"
+        "2026-12-27",
+        "2027-01-02"
       ],
       "tematy": [
         "Najaktywniejsi",
@@ -1383,7 +1387,8 @@
         "Sprzęt i oprogramowanie: wykrzykniki w aplikacji po podłączeniu",
         "Życie codzienne, praca i kuchnia: u teścia i urwany zasięg",
         "Życie codzienne, praca i kuchnia: teść i zasięgi",
-        "Anteny: uszczelnianie anteny i złącza N"
+        "Anteny: uszczelnianie anteny i złącza N",
+        "Pogoda i śnieg: wiatr i sprawdzenie szklarni"
       ]
     },
     {
@@ -2748,9 +2753,9 @@
       "repeatery": [],
       "opis": "brak danych",
       "pewnosc": "brak danych",
-      "wiadomosci": 54,
+      "wiadomosci": 55,
       "pierwszy": "2026-12-20 15:09",
-      "ostatni": "2027-01-02 07:52",
+      "ostatni": "2027-01-02 08:31",
       "dni_aktywnosci": [
         "2026-12-20",
         "2026-12-23",
@@ -2766,7 +2771,8 @@
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-25",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "tematy": [
         "Boty, adverty i moderacja: prośba o advert",
@@ -2786,7 +2792,8 @@
         "Pomoc i poradniki dla użytkowników: powiadomienia i ustawienia sieciowe",
         "Boty, adverty i moderacja: przypomnienie o interwale Flood Advert",
         "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel i zardzewiałe śrubki ThinkNode M6",
-        "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel, zardzewiałe śrubki ThinkNode M6 i zasilanie solarne"
+        "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel, zardzewiałe śrubki ThinkNode M6 i zasilanie solarne",
+        "Ustawienia 2-byte / ścieżki: przypomnienie o przełączeniu compana"
       ]
     },
     {
@@ -3610,9 +3617,9 @@
       "repeatery": [],
       "opis": "Wielokrotnie raportował Kościerzynę jako swoją lokalizację odbioru (6 hopów).",
       "pewnosc": "Powtarzalne zgłoszenia Kościerzyny 14–16.12; brak wprost „mieszkam”.",
-      "wiadomosci": 33,
+      "wiadomosci": 35,
       "pierwszy": "2026-12-14 16:43",
-      "ostatni": "2027-01-01 22:25",
+      "ostatni": "2027-01-02 08:55",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
@@ -3622,7 +3629,8 @@
         "2026-12-25",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
@@ -3651,7 +3659,8 @@
         "Święta i przygotowania: życzenia noworoczne i plany na Sylwestra",
         "Święta i przygotowania: życzenia noworoczne po północy",
         "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel i zardzewiałe śrubki ThinkNode M6",
-        "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel, zardzewiałe śrubki ThinkNode M6 i zasilanie solarne"
+        "Lokalne węzły i repeatery: słońce, akumulatory, zalany kabel, zardzewiałe śrubki ThinkNode M6 i zasilanie solarne",
+        "Loty i łączność z samolotu: lot nad Polską z powrotem do Finlandii"
       ]
     },
     {
@@ -8204,20 +8213,23 @@
         "T-Echo Plus (wg nicku)"
       ],
       "repeatery": [],
-      "opis": "Nadawał z samolotu lecącego na wysokości 33 tysięcy stóp do Alicante; urządzenie T-Echo Plus wynika z nicku.",
+      "opis": "Nadawał z samolotu lecącego do Alicante, a 2 stycznia 2027 z lotu nad Polską z powrotem do Finlandii; Sylwestra w Alicante opisał jako słonecznego i ciepłego. Urządzenie T-Echo Plus wynika z nicku.",
       "pewnosc": "Urządzenie tylko z nicku; trasy z Helsinek i typu maszyny nie uznano za dane profilowe, bo podała je inna osoba.",
-      "wiadomosci": 6,
+      "wiadomosci": 14,
       "pierwszy": "2026-12-30 12:29",
-      "ostatni": "2026-12-30 12:37",
+      "ostatni": "2027-01-02 08:56",
       "dni_aktywnosci": [
-        "2026-12-30"
+        "2026-12-30",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
-        "2026-12-30"
+        "2026-12-30",
+        "2027-01-02"
       ],
       "tematy": [
         "Loty i łączność z samolotu: lot na wysokości 33 tysięcy stóp do Alicante",
-        "Loty i łączność z samolotu"
+        "Loty i łączność z samolotu",
+        "Loty i łączność z samolotu: lot nad Polską z powrotem do Finlandii"
       ]
     },
     {
