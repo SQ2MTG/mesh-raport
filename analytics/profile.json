@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02 00:00 Europe/Warsaw",
-  "range": "2026-12-12 – 2027-01-01",
+  "generated": "2027-01-02 01:00 Europe/Warsaw",
+  "range": "2026-12-12 – 2027-01-02",
   "profiles": [
     {
       "nick": "RED-01 SOLAR-YAGI",
@@ -591,9 +591,9 @@
       "repeatery": [],
       "opis": "Aktywny uczestnik kanału; brak pewnych danych o miejscowości, pracy i hobby.",
       "pewnosc": "Wspomina Rzeszów i Łańcut, ale bez deklaracji zamieszkania.",
-      "wiadomosci": 184,
+      "wiadomosci": 185,
       "pierwszy": "2026-12-12 18:56",
-      "ostatni": "2026-12-29 03:02",
+      "ostatni": "2027-01-02 00:50",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -611,7 +611,8 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-29"
+        "2026-12-29",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-15",
@@ -622,7 +623,8 @@
         "2026-12-24",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-29"
+        "2026-12-29",
+        "2027-01-02"
       ],
       "tematy": [
         "Najaktywniejsi",
@@ -696,9 +698,9 @@
       "repeatery": [],
       "opis": "Uczestniczka z Tczewa (Gtc w nicku), pracuje w handlu, w sklepie Dino, także na 12-godzinnych zmianach.",
       "pewnosc": "Praca z własnych wiadomości; miejscowość z nicku, potwierdzana raportami z Tczewa.",
-      "wiadomosci": 178,
+      "wiadomosci": 179,
       "pierwszy": "2026-12-12 00:55",
-      "ostatni": "2027-01-01 20:04",
+      "ostatni": "2027-01-02 00:44",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -718,7 +720,8 @@
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13",
@@ -986,9 +989,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Grudziądza (prefiks CG w nicku); 18.12.2026 napisał, że jest domofonowcem i spotyka różnych ludzi.",
       "pewnosc": "Miejscowość tylko z nicku; praca z własnej wiadomości.",
-      "wiadomosci": 139,
+      "wiadomosci": 141,
       "pierwszy": "2026-12-12 07:11",
-      "ostatni": "2027-01-01 18:52",
+      "ostatni": "2027-01-02 00:47",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -1006,7 +1009,8 @@
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-13",
@@ -3135,9 +3139,9 @@
       "repeatery": [],
       "opis": "Uczestnik z Sierakowic, pracuje w Gdańsku (wyjazd o 5, powrót po 18); ma drona DJI Neo 2 i testuje zasięg z okolic Sierakowic.",
       "pewnosc": "Sierakowice i praca w Gdańsku z własnych wiadomości.",
-      "wiadomosci": 42,
+      "wiadomosci": 43,
       "pierwszy": "2026-12-14 10:45",
-      "ostatni": "2026-12-28 07:27",
+      "ostatni": "2027-01-02 00:30",
       "dni_aktywnosci": [
         "2026-12-14",
         "2026-12-15",
@@ -3149,7 +3153,8 @@
         "2026-12-23",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-28"
+        "2026-12-28",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-14",
@@ -4593,9 +4598,9 @@
       "repeatery": [],
       "opis": "Uczestnik kanału raportujący łączności; 18.12.2026 zgłosił odbiór 7 h z Rumi.",
       "pewnosc": "Miejscowość wg nicku (GWE = Wejherowo, powiat wejherowski); Rumia z własnego raportu łączności.",
-      "wiadomosci": 20,
+      "wiadomosci": 21,
       "pierwszy": "2026-12-15 22:45",
-      "ostatni": "2027-01-01 18:00",
+      "ostatni": "2027-01-02 00:00",
       "dni_aktywnosci": [
         "2026-12-15",
         "2026-12-16",
@@ -4604,13 +4609,15 @@
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "tematy": [
         "Testy zasięgu",
@@ -5984,9 +5991,9 @@
       "repeatery": [],
       "opis": "brak danych",
       "pewnosc": "Miejscowość wyłącznie wg nicku (GDA = Gdańsk); brak deklaracji w wiadomościach.",
-      "wiadomosci": 12,
+      "wiadomosci": 13,
       "pierwszy": "2026-12-12 12:09",
-      "ostatni": "2026-12-31 22:02",
+      "ostatni": "2027-01-02 00:44",
       "dni_aktywnosci": [
         "2026-12-12",
         "2026-12-13",
@@ -5996,7 +6003,8 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [],
       "tematy": [
@@ -8233,11 +8241,12 @@
       "repeatery": [],
       "opis": "Uczestnik kanału Public; brak pewnych danych z własnych wiadomości.",
       "pewnosc": "brak danych",
-      "wiadomosci": 6,
+      "wiadomosci": 7,
       "pierwszy": "2026-12-31 00:41",
-      "ostatni": "2026-12-31 21:54",
+      "ostatni": "2027-01-02 00:30",
       "dni_aktywnosci": [
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-02"
       ],
       "rozpoczete_rozmowy_dni": [
         "2026-12-31"
