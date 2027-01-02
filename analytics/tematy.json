@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 00:00 Europe/Warsaw",
+  "generated": "2027-01-02 01:00 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -88,12 +88,16 @@
         {
           "date": "2027-01-01",
           "count": 1
+        },
+        {
+          "date": "2027-01-02",
+          "count": 1
         }
       ],
-      "total": 116,
-      "days": 21,
+      "total": 117,
+      "days": 22,
       "first": "2026-12-12",
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "name": "Życie codzienne, praca i kuchnia",
@@ -728,12 +732,16 @@
         {
           "date": "2027-01-01",
           "count": 2
+        },
+        {
+          "date": "2027-01-02",
+          "count": 1
         }
       ],
-      "total": 21,
-      "days": 16,
+      "total": 22,
+      "days": 17,
       "first": "2026-12-13",
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "name": "Regiony MeshCore",
