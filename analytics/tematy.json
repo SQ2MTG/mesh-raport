@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 08:57 Europe/Warsaw",
+  "generated": "2027-01-02 09:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -510,12 +510,16 @@
         {
           "date": "2026-12-30",
           "count": 3
+        },
+        {
+          "date": "2027-01-02",
+          "count": 1
         }
       ],
-      "total": 52,
-      "days": 17,
+      "total": 53,
+      "days": 18,
       "first": "2026-12-14",
-      "last": "2026-12-30"
+      "last": "2027-01-02"
     },
     {
       "name": "Święta i przygotowania",
