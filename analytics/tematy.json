@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 07:57 Europe/Warsaw",
+  "generated": "2027-01-02 08:57 Europe/Warsaw",
   "topics": [
     {
       "name": "Testy zasięgu",
@@ -428,12 +428,16 @@
         {
           "date": "2027-01-01",
           "count": 1
+        },
+        {
+          "date": "2027-01-02",
+          "count": 1
         }
       ],
       "total": 55,
       "days": 20,
       "first": "2026-12-13",
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "name": "Sprzęt i oprogramowanie",
@@ -658,12 +662,16 @@
         {
           "date": "2027-01-01",
           "count": 2
+        },
+        {
+          "date": "2027-01-02",
+          "count": 1
         }
       ],
       "total": 37,
       "days": 20,
       "first": "2026-12-12",
-      "last": "2027-01-01"
+      "last": "2027-01-02"
     },
     {
       "name": "Boty, adverty i moderacja",
@@ -1276,12 +1284,16 @@
         {
           "date": "2026-12-30",
           "count": 1
+        },
+        {
+          "date": "2027-01-02",
+          "count": 1
         }
       ],
       "total": 5,
       "days": 5,
       "first": "2026-12-12",
-      "last": "2026-12-30"
+      "last": "2027-01-02"
     },
     {
       "name": "Home Assistant",
